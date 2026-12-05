@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T19:24:52Z",
+ "updatedAt": "2026-12-05T02:01:57Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
@@ -7,267 +7,37 @@
  },
  "campaigns": [
   {
-   "id": "54597357-b9fb-4bea-beaa-0c5add1682c1",
-   "name": "December Drops ",
+   "id": "f0dd27f6-2248-4315-b086-ac6a2ec94977",
+   "name": "Community Drops #235",
    "status": "ACTIVE",
-   "startAt": "2026-12-04T15:30:00Z",
-   "endAt": "2026-12-04T19:29:59.999Z",
-   "description": "Coryphaeus Winter Drops",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/1cc759ad-c3be-4e04-91ba-8cd1d99ca4b0.png",
-   "detailsURL": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
-   "linkURL": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
-   "owner": "Coryphaeus Corp",
+   "startAt": "2026-12-05T00:00:00Z",
+   "endAt": "2026-12-05T01:59:59.999Z",
+   "description": "Watch ViceroyCyndr for 30 minutes to receive a Glyph Display decoration!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/6633c8a0-4b20-45ae-8ba1-d6fbe20b3f51.jpeg",
+   "detailsURL": "https://forums.warframe.com/topic/1533917-community-stream-schedule-november-30-december-5-2026/",
+   "linkURL": "https://www.warframe.com/user",
+   "owner": "Digital Extremes",
    "game": {
-    "id": "707002701",
-    "name": "Coryphaeus Championships",
-    "slug": "coryphaeus-championships",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/707002701_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-coryphaeus-championships"
+    "id": "66170",
+    "name": "Warframe",
+    "slug": "warframe",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/66170_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-warframe"
    },
    "channels": [
-    "coryphaeuschampionships"
+    "viceroycyndr"
    ],
    "channelCount": 1,
    "drops": [
     {
-     "name": "c",
-     "minutes": 90,
-     "startAt": "2026-12-04T15:30:00Z",
-     "endAt": "2026-12-04T19:29:59.999Z",
-     "rewards": [
-      {
-       "name": "💰 500 C-Coins ",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/08aec75b-fc8a-4460-8929-1a9f49a0ad0c.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "0207c973-503f-46ec-979f-0dcc8a99e235",
-   "name": "WM 2026 LS R3",
-   "status": "ACTIVE",
-   "startAt": "2026-12-04T17:00:00Z",
-   "endAt": "2026-12-04T19:29:59.999Z",
-   "description": "Watch Tanki Online eSports match livestreams and get Epic Keys in Tanki Online",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/fe06ed0e-faeb-4735-a48e-97d2067a4e8b.jpeg",
-   "detailsURL": "https://tankionline.com/",
-   "linkURL": "https://tankionline.com/play/",
-   "owner": "APL Publishing Ltd",
-   "game": {
-    "id": "417810",
-    "name": "Tanki Online",
-    "slug": "tanki-online",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/417810_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-tanki-online"
-   },
-   "channels": [
-    "tankisport_ru",
-    "tankisport_en",
-    "tankisport_ru_2",
-    "tankisport_en_2"
-   ],
-   "channelCount": 4,
-   "drops": [
-    {
-     "name": "Drop 1",
+     "name": "Glyph Display",
      "minutes": 30,
-     "startAt": "2026-12-04T17:00:00Z",
-     "endAt": "2026-12-04T19:29:59.999Z",
+     "startAt": "2026-12-05T00:00:00Z",
+     "endAt": "2026-12-05T01:59:59.999Z",
      "rewards": [
       {
-       "name": "Epic Key",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e7e439fb-4418-4b0e-8d06-2f0390149f18.png"
-      }
-     ]
-    },
-    {
-     "name": "Drop 2",
-     "minutes": 60,
-     "startAt": "2026-12-04T17:00:00Z",
-     "endAt": "2026-12-04T19:29:59.999Z",
-     "rewards": [
-      {
-       "name": "Epic Key",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e7e439fb-4418-4b0e-8d06-2f0390149f18.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "46e0509d-06d3-4907-8240-e89ea17b9f0d",
-   "name": "15.11 Czech Xmas Drop",
-   "status": "ACTIVE",
-   "startAt": "2026-12-04T17:00:00Z",
-   "endAt": "2026-12-04T19:59:59.999Z",
-   "description": "Your stomach grows a new lining every few days. Stomach acid is strong enough to start dissolving metal, so the cells lining your stomach are constantly being damaged. Your body handles this by replacing the surface layer every 3 to 5 days and covering it in a thick layer of protective mucus. If that turnover stopped, your stomach would slowly start digesting itself.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/f0607a57-59ad-45ab-9dcd-789ff361d3c1.png",
-   "detailsURL": "https://worldofwarships.com/en/news/community/community-drops-december-26/",
-   "linkURL": "https://wargaming.net/personal/",
-   "owner": "Wargaming",
-   "game": {
-    "id": "32502",
-    "name": "World of Warships",
-    "slug": "world-of-warships",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/32502_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-world-of-warships"
-   },
-   "channels": [
-    "worldofwarships"
-   ],
-   "channelCount": 1,
-   "drops": [
-    {
-     "name": "15.11 Czech Stream's Santa Container",
-     "minutes": 60,
-     "startAt": "2026-12-04T17:00:00Z",
-     "endAt": "2026-12-04T19:59:59.999Z",
-     "rewards": [
-      {
-       "name": "15.11 Santa's Gift",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e641ceff-e973-4526-814b-49ee75c6dd3b.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "0215f3a9-122b-460c-b0f5-a1310cbb61b5",
-   "name": "EOTU Global Test Day1",
-   "status": "ACTIVE",
-   "startAt": "2026-12-04T12:00:00Z",
-   "endAt": "2026-12-04T22:59:59.999Z",
-   "description": "Watch Embers of the Uncrowned live streams during the Steam Playtest and earn in-game rewards! \n\nLink your Twitch account to your Steam account, then watch any Embers of the Uncrowned stream with Drops enabled. Campaign period: Dec 4, 2026, 12:00 UTC – Dec 11, 2026, 14:59 UTC Earn rewards at 15, 30, 60 and 120 minutes of watch time each day from Day 1 to Day 8. Watch progress resets daily at 23:00 UTC. \n\nClaim your rewards in your Twitch Drops Inventory, then log in to the game with your linked Steam account by Dec 11, 2026, 14:59 UTC, when the Steam Playtest ends. Rewards can’t be delivered after the playtest ends.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/default.png",
-   "detailsURL": "https://embersoftheuncrowned.nexon.com/drops/twitch",
-   "linkURL": "https://embersoftheuncrowned.nexon.com/drops/twitch",
-   "owner": "Nexon",
-   "game": {
-    "id": "488001825",
-    "name": "Embers of the Uncrowned",
-    "slug": "embers-of-the-uncrowned",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/488001825_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-embers-of-the-uncrowned"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Day1 Watch 15min",
-     "minutes": 15,
-     "startAt": "2026-12-04T12:00:00Z",
-     "endAt": "2026-12-04T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Drops Gift 1st",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/97e1efe9-fa86-4d49-90ee-ade371b59100.png"
-      }
-     ]
-    },
-    {
-     "name": "Day1 Watch 30min",
-     "minutes": 30,
-     "startAt": "2026-12-04T12:00:00Z",
-     "endAt": "2026-12-04T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Drops Gift 2nd",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e617dccc-552c-4f6a-bbee-8ba11326a190.png"
-      }
-     ]
-    },
-    {
-     "name": "Day1 Watch 60min",
-     "minutes": 60,
-     "startAt": "2026-12-04T12:00:00Z",
-     "endAt": "2026-12-04T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Drops Gift 3rd",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9c97a3dc-d494-46e1-bad3-e7ba1f51a01e.png"
-      }
-     ]
-    },
-    {
-     "name": "Day1 Watch 120min",
-     "minutes": 120,
-     "startAt": "2026-12-04T12:00:00Z",
-     "endAt": "2026-12-04T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Drops Gift Final",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c1ec44c8-7f72-4e23-8b37-9c2cda0c8150.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "e37bb17e-d1ea-4001-9fb6-210771ed63ef",
-   "name": "Viewer Box 1.94 - D9",
-   "status": "ACTIVE",
-   "startAt": "2026-12-03T23:00:00Z",
-   "endAt": "2026-12-04T22:59:59.999Z",
-   "description": "Les Bellaphones arrivent… Et cela tombe bien, car non seulement vos streamers préférés vont tout vous expliquer sur le sujet, mais en plus, les regarder vous permettra peut-être de gagner une Viewer Box 1.94 !",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/0a9b50b2-ed0d-4a37-b6b5-c59105c5f489.png",
-   "detailsURL": "https://account.ankama.com/fr/twitch",
-   "linkURL": "https://account.ankama.com/fr/twitch",
-   "owner": "ANKAMA Games",
-   "game": {
-    "id": "21136",
-    "name": "WAKFU",
-    "slug": "wakfu",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/21136_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-wakfu"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Viewer Box 1.94",
-     "minutes": 120,
-     "startAt": "2026-12-03T23:00:00Z",
-     "endAt": "2026-12-04T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Viewer Box 1.94",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/16f0f3e2-cfd6-4313-a802-87dd093fb31c.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "3bae9c70-f09c-4303-825a-f088653d7fd3",
-   "name": "November Drops",
-   "status": "ACTIVE",
-   "startAt": "2026-12-04T00:00:00Z",
-   "endAt": "2026-12-04T23:59:59.999Z",
-   "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/e360e515-70b6-4de9-bfc2-57811d5bb9cf.png",
-   "detailsURL": "https://www.quinfall.com/twitch-drops",
-   "linkURL": "https://www.quinfall.com/twitch-drops",
-   "owner": "Vawraek Technology",
-   "game": {
-    "id": "2128139746",
-    "name": "The Quinfall",
-    "slug": "the-quinfall",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-the-quinfall"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Twitch Reward Chest",
-     "minutes": 180,
-     "startAt": "2026-12-04T00:00:00Z",
-     "endAt": "2026-12-04T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Reward Chest",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
+       "name": "Display - Glyph",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/58f707ff-6528-49bb-8c1f-6954ea412de2.jpeg"
       }
      ]
     }
@@ -1687,6 +1457,159 @@
    ]
   },
   {
+   "id": "b38c78de-a95b-439a-a254-1b193d0ffe05",
+   "name": "Viewer Box 1.94 - D10",
+   "status": "ACTIVE",
+   "startAt": "2026-12-04T23:00:00Z",
+   "endAt": "2026-12-05T22:59:59.999Z",
+   "description": "Les Bellaphones arrivent… Et cela tombe bien, car non seulement vos streamers préférés vont tout vous expliquer sur le sujet, mais en plus, les regarder vous permettra peut-être de gagner une Viewer Box 1.94 !",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/239e48b2-1ddf-48e0-bdcc-81a7b2886d00.png",
+   "detailsURL": "https://account.ankama.com/fr/twitch",
+   "linkURL": "https://account.ankama.com/fr/twitch",
+   "owner": "ANKAMA Games",
+   "game": {
+    "id": "21136",
+    "name": "WAKFU",
+    "slug": "wakfu",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/21136_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-wakfu"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Viewer Box 1.94",
+     "minutes": 120,
+     "startAt": "2026-12-04T23:00:00Z",
+     "endAt": "2026-12-05T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Viewer Box 1.94",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/16f0f3e2-cfd6-4313-a802-87dd093fb31c.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b0d54606-f4d1-4af4-b6c6-bd2486bcebff",
+   "name": "EOTU Global Test Day2",
+   "status": "ACTIVE",
+   "startAt": "2026-12-04T23:00:00Z",
+   "endAt": "2026-12-05T22:59:59.999Z",
+   "description": "Watch Embers of the Uncrowned live streams during the Steam Playtest and earn in-game rewards! \n\nLink your Twitch account to your Steam account, then watch any Embers of the Uncrowned stream with Drops enabled. Campaign period: Dec 4, 2026, 12:00 UTC – Dec 11, 2026, 14:59 UTC Earn rewards at 15, 30, 60 and 120 minutes of watch time each day from Day 1 to Day 8. Watch progress resets daily at 23:00 UTC. \n\nClaim your rewards in your Twitch Drops Inventory, then log in to the game with your linked Steam account by Dec 11, 2026, 14:59 UTC, when the Steam Playtest ends. Rewards can’t be delivered after the playtest ends.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/default.png",
+   "detailsURL": "https://embersoftheuncrowned.nexon.com/drops/twitch",
+   "linkURL": "https://embersoftheuncrowned.nexon.com/drops/twitch",
+   "owner": "Nexon",
+   "game": {
+    "id": "488001825",
+    "name": "Embers of the Uncrowned",
+    "slug": "embers-of-the-uncrowned",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/488001825_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-embers-of-the-uncrowned"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Day2 Watch 15min",
+     "minutes": 15,
+     "startAt": "2026-12-04T23:00:00Z",
+     "endAt": "2026-12-05T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Drops Gift 1st",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/3ddef7c6-cb98-4865-b82a-309adc274209.png"
+      }
+     ]
+    },
+    {
+     "name": "Day2 Watch 30min",
+     "minutes": 30,
+     "startAt": "2026-12-04T23:00:00Z",
+     "endAt": "2026-12-05T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Drops Gift 2nd",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ac6b5617-c38f-4c8c-b221-7a9df49a3aa1.png"
+      }
+     ]
+    },
+    {
+     "name": "Day2 Watch 60min",
+     "minutes": 60,
+     "startAt": "2026-12-04T23:00:00Z",
+     "endAt": "2026-12-05T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Drops Gift 3rd",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/40ff3c52-6ede-410e-926a-325e690994e1.png"
+      }
+     ]
+    },
+    {
+     "name": "Day2 Watch 120min",
+     "minutes": 120,
+     "startAt": "2026-12-04T23:00:00Z",
+     "endAt": "2026-12-05T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Drops Gift Final",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/4e7ef5cc-739c-4827-b70b-34de4ad3d895.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d07d8d09-4ec8-4571-8676-762eaad5950a",
+   "name": "November Drops",
+   "status": "ACTIVE",
+   "startAt": "2026-12-05T00:00:00Z",
+   "endAt": "2026-12-05T23:59:59.999Z",
+   "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/be51c18a-e6ec-463e-9b85-8c97de00d3fc.png",
+   "detailsURL": "https://www.quinfall.com/twitch-drops",
+   "linkURL": "https://www.quinfall.com/twitch-drops",
+   "owner": "Vawraek Technology",
+   "game": {
+    "id": "2128139746",
+    "name": "The Quinfall",
+    "slug": "the-quinfall",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-the-quinfall"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Twitch Reward Chest",
+     "minutes": 150,
+     "startAt": "2026-12-05T00:00:00Z",
+     "endAt": "2026-12-05T23:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Reward Chest",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
+      }
+     ]
+    },
+    {
+     "name": "Twitch Reward Chest",
+     "minutes": 300,
+     "startAt": "2026-12-05T00:00:00Z",
+     "endAt": "2026-12-05T23:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Reward Chest",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "0b897fcc-ef98-4cc4-b227-77d469bd0521",
    "name": "Winter Drops - Stage 1",
    "status": "ACTIVE",
@@ -2474,6 +2397,92 @@
    ]
   },
   {
+   "id": "d000fd38-45c4-4d75-abae-bd6041005c37",
+   "name": "GlobalMasters'26 PlayOffs",
+   "status": "ACTIVE",
+   "startAt": "2026-12-05T00:00:00Z",
+   "endAt": "2026-12-06T23:29:59.999Z",
+   "description": "Get ready for a new Twitch Drops campaign dedicated to the Global Masters 2026 PlayOffs!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/42c297f0-ab3c-4389-b342-e2762ac7bc9c.png",
+   "detailsURL": "https://artstorm.com/en-US/news/global-masters-2026-tournament",
+   "linkURL": "https://artstorm.com/cabinet/connect-twitch",
+   "owner": "Artstorm FZE",
+   "game": {
+    "id": "423797288",
+    "name": "Modern Warships",
+    "slug": "modern-warships",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/423797288_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-modern-warships"
+   },
+   "channels": [
+    "modernwarships",
+    "modernwarships_ru"
+   ],
+   "channelCount": 2,
+   "drops": [
+    {
+     "name": "3 Days of Premium",
+     "minutes": 60,
+     "startAt": "2026-12-05T00:00:00Z",
+     "endAt": "2026-12-06T23:29:59.999Z",
+     "rewards": [
+      {
+       "name": "3 Days of Premium",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e66f62ae-9473-4595-be80-05538319c3db.png"
+      }
+     ]
+    },
+    {
+     "name": "500 UP's",
+     "minutes": 120,
+     "startAt": "2026-12-05T00:00:00Z",
+     "endAt": "2026-12-06T23:29:59.999Z",
+     "rewards": [
+      {
+       "name": "500 Upgrade Points",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a708bc00-a847-4125-b247-0c5ed90f1986.png"
+      }
+     ]
+    },
+    {
+     "name": "Smoke Consumable x50",
+     "minutes": 180,
+     "startAt": "2026-12-05T00:00:00Z",
+     "endAt": "2026-12-06T23:29:59.999Z",
+     "rewards": [
+      {
+       "name": "Smoke Consumable x50",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ea8e35b5-caed-4a84-bcd7-5ada90056f08.png"
+      }
+     ]
+    },
+    {
+     "name": "1 Master Container Key",
+     "minutes": 300,
+     "startAt": "2026-12-05T00:00:00Z",
+     "endAt": "2026-12-06T23:29:59.999Z",
+     "rewards": [
+      {
+       "name": "1 Master Container Key",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b1a21742-9b9f-4f63-84bf-ef7dac25006c.png"
+      }
+     ]
+    },
+    {
+     "name": "Tsunami Camouflage",
+     "minutes": 360,
+     "startAt": "2026-12-05T00:00:00Z",
+     "endAt": "2026-12-06T23:29:59.999Z",
+     "rewards": [
+      {
+       "name": "Tsunami Camouflage",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b400833f-3ede-4a2e-9691-27443ec3fd17.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "df64b5df-3b87-44ef-a962-0e159a43673e",
    "name": "Weekly Supply Drops #44",
    "status": "ACTIVE",
@@ -2965,13 +2974,13 @@
    ]
   },
   {
-   "id": "b6b81fed-6b2e-40b8-8886-6a3bd8cda86d",
-   "name": "Official 30",
+   "id": "ea47faea-d976-4f41-854a-9a0b0ba44050",
+   "name": "Official 30a",
    "status": "ACTIVE",
-   "startAt": "2026-11-30T14:00:00Z",
+   "startAt": "2026-12-04T14:00:00Z",
    "endAt": "2026-12-07T13:59:59.999Z",
    "description": "Win a free Perfect Team Card Pack while you watch us stream Out of the Park Baseball 27! Get up to five (5) packs per day!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/10f5adec-fc3f-428a-849d-44c19889251f.png",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/default.png",
    "detailsURL": "https://forums.ootpdevelopments.com/showpost.php?p=5246508&postcount=1",
    "linkURL": "https://pt27.ootpdevelopments.com/twitch",
    "owner": "Out of the Park Developments",
@@ -2990,7 +2999,7 @@
     {
      "name": "1",
      "minutes": 90,
-     "startAt": "2026-11-30T14:00:00Z",
+     "startAt": "2026-12-04T14:00:00Z",
      "endAt": "2026-12-07T13:59:59.999Z",
      "rewards": [
       {
@@ -3002,7 +3011,7 @@
     {
      "name": "2",
      "minutes": 180,
-     "startAt": "2026-11-30T14:00:00Z",
+     "startAt": "2026-12-04T14:00:00Z",
      "endAt": "2026-12-07T13:59:59.999Z",
      "rewards": [
       {
@@ -3014,55 +3023,7 @@
     {
      "name": "3",
      "minutes": 270,
-     "startAt": "2026-11-30T14:00:00Z",
-     "endAt": "2026-12-07T13:59:59.999Z",
-     "rewards": [
-      {
-       "name": "PT27 Drop Bundle",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b28d880a-6871-431d-b7a4-3d8a18233468.png"
-      }
-     ]
-    },
-    {
-     "name": "4",
-     "minutes": 360,
-     "startAt": "2026-11-30T14:00:00Z",
-     "endAt": "2026-12-07T13:59:59.999Z",
-     "rewards": [
-      {
-       "name": "PT27 Drop Bundle",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b28d880a-6871-431d-b7a4-3d8a18233468.png"
-      }
-     ]
-    },
-    {
-     "name": "5",
-     "minutes": 450,
-     "startAt": "2026-11-30T14:00:00Z",
-     "endAt": "2026-12-07T13:59:59.999Z",
-     "rewards": [
-      {
-       "name": "PT27 Drop Bundle",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b28d880a-6871-431d-b7a4-3d8a18233468.png"
-      }
-     ]
-    },
-    {
-     "name": "6",
-     "minutes": 540,
-     "startAt": "2026-11-30T14:00:00Z",
-     "endAt": "2026-12-07T13:59:59.999Z",
-     "rewards": [
-      {
-       "name": "PT27 Drop Bundle",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b28d880a-6871-431d-b7a4-3d8a18233468.png"
-      }
-     ]
-    },
-    {
-     "name": "7",
-     "minutes": 630,
-     "startAt": "2026-11-30T14:00:00Z",
+     "startAt": "2026-12-04T14:00:00Z",
      "endAt": "2026-12-07T13:59:59.999Z",
      "rewards": [
       {
@@ -3841,43 +3802,6 @@
    ]
   },
   {
-   "id": "bf206882-937d-489d-83e8-6fd0ce4beedd",
-   "name": "15.11 Mystery Drop",
-   "status": "ACTIVE",
-   "startAt": "2026-12-02T23:00:00Z",
-   "endAt": "2026-12-08T22:59:59.999Z",
-   "description": "Your stomach grows a new lining every few days. Stomach acid is strong enough to start dissolving metal, so the cells lining your stomach are constantly being damaged. Your body handles this by replacing the surface layer every 3 to 5 days and covering it in a thick layer of protective mucus. If that turnover stopped, your stomach would slowly start digesting itself.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/e54c947c-2d3e-4c81-b05b-a31a6d3b4a3c.png",
-   "detailsURL": "https://worldofwarships.com/en/news/community/community-drops-december-26/",
-   "linkURL": "https://wargaming.net/personal/",
-   "owner": "Wargaming",
-   "game": {
-    "id": "32502",
-    "name": "World of Warships",
-    "slug": "world-of-warships",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/32502_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-world-of-warships"
-   },
-   "channels": [
-    "worldofwarships"
-   ],
-   "channelCount": 1,
-   "drops": [
-    {
-     "name": "15.11 Mystery Drop",
-     "minutes": 90,
-     "startAt": "2026-12-02T23:00:00Z",
-     "endAt": "2026-12-08T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "15.11 Mystery Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0e5ae433-54df-4af1-84e2-68feef502536.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "19dca767-724a-4117-ab36-c04f05018a80",
    "name": "Brawl Esport New Legend",
    "status": "ACTIVE",
@@ -4240,6 +4164,43 @@
       {
        "name": "Superhero Title",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/417ff9c6-7ed1-4fc6-b0be-49104b1c5668.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bf206882-937d-489d-83e8-6fd0ce4beedd",
+   "name": "15.11 Mystery Drop",
+   "status": "ACTIVE",
+   "startAt": "2026-12-02T23:00:00Z",
+   "endAt": "2026-12-08T22:59:59.999Z",
+   "description": "Your stomach grows a new lining every few days. Stomach acid is strong enough to start dissolving metal, so the cells lining your stomach are constantly being damaged. Your body handles this by replacing the surface layer every 3 to 5 days and covering it in a thick layer of protective mucus. If that turnover stopped, your stomach would slowly start digesting itself.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/e54c947c-2d3e-4c81-b05b-a31a6d3b4a3c.png",
+   "detailsURL": "https://worldofwarships.com/en/news/community/community-drops-december-26/",
+   "linkURL": "https://wargaming.net/personal/",
+   "owner": "Wargaming",
+   "game": {
+    "id": "32502",
+    "name": "World of Warships",
+    "slug": "world-of-warships",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/32502_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-world-of-warships"
+   },
+   "channels": [
+    "worldofwarships"
+   ],
+   "channelCount": 1,
+   "drops": [
+    {
+     "name": "15.11 Mystery Drop",
+     "minutes": 90,
+     "startAt": "2026-12-02T23:00:00Z",
+     "endAt": "2026-12-08T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "15.11 Mystery Drop",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0e5ae433-54df-4af1-84e2-68feef502536.png"
       }
      ]
     }
@@ -4877,6 +4838,41 @@
       {
        "name": "3 Hour Reward",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b2701477-2a9d-4918-9d06-b79bad971bf2.gif"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8c296bbf-0a33-4368-bdfe-2f3fbb5654b8",
+   "name": "MRM Streamer Wars Round 5",
+   "status": "ACTIVE",
+   "startAt": "2026-12-04T12:00:00Z",
+   "endAt": "2026-12-10T11:59:59.999Z",
+   "description": "Think you can spot the winner before the first turn? Pick a marble and cheer it on in a participating Marble Racing Manager stream on Twitch. Even if your pick rolls in last, your watch time still counts toward free loot. When your Drop unlocks, claim it on Twitch, link that Twitch account to Marble Manager, and collect your reward under Account → Drops.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/5586a519-6c9f-48a7-b37e-6f612c3b8af2.png",
+   "detailsURL": "https://marblemanager.fun/drops",
+   "linkURL": "https://marblemanager.fun/drops",
+   "owner": "Pixel by Pixel Studios",
+   "game": {
+    "id": "1292861145",
+    "name": "Marble Racing Manager",
+    "slug": "marble-racing-manager",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1292861145_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-marble-racing-manager"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Drop 1",
+     "minutes": 20,
+     "startAt": "2026-12-04T12:00:00Z",
+     "endAt": "2026-12-10T11:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Resource Chest",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/05f50f79-0407-4ef6-b3bf-74fc155faa14.png"
       }
      ]
     }
@@ -7322,6 +7318,41 @@
       {
        "name": "Jeff-Pool",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9e04424d-260f-4855-afb0-00420cf286f2.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4bec7bbe-d891-4fc2-b1e2-eb37ccb92e9a",
+   "name": "Mega Man",
+   "status": "ACTIVE",
+   "startAt": "2026-12-04T08:00:00Z",
+   "endAt": "2026-12-19T07:59:59.999Z",
+   "description": "This badge was earned by subscribing or gifting a sub to a streamer in select Capcom categories during Winter Drops Fest 2026!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/00203af8-baa7-45bf-9d43-f90b9a34f1cd.png",
+   "detailsURL": "https://help.twitch.tv/s/article/twitch-chat-badges-guide",
+   "linkURL": "https://www.twitch.tv/",
+   "owner": "Twitch Gaming",
+   "game": {
+    "id": "55453844",
+    "name": "Street Fighter 6",
+    "slug": "street-fighter-6",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/55453844_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-street-fighter-6"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Mega Man",
+     "minutes": 0,
+     "startAt": "2026-12-04T08:00:00Z",
+     "endAt": "2026-12-19T07:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Mega Man",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d6a3b28c-e68c-4887-9c13-229d3f734999.png"
       }
      ]
     }
