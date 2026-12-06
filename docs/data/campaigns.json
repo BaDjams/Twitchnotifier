@@ -1,201 +1,11 @@
 {
- "updatedAt": "2026-12-05T18:55:32Z",
+ "updatedAt": "2026-12-06T00:54:58Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
   "newGames": "twitchnotifier-dz7n7k-nouveaux-jeux"
  },
  "campaigns": [
-  {
-   "id": "5b78df2e-2f25-4f6b-b494-370886b6fefa",
-   "name": "December Drops ",
-   "status": "ACTIVE",
-   "startAt": "2026-12-05T16:30:00Z",
-   "endAt": "2026-12-05T20:29:59.999Z",
-   "description": "Coryphaeus Winter Drops",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/5baddbf6-d34f-48d7-8391-f9d968498bce.png",
-   "detailsURL": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
-   "linkURL": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
-   "owner": "Coryphaeus Corp",
-   "game": {
-    "id": "707002701",
-    "name": "Coryphaeus Championships",
-    "slug": "coryphaeus-championships",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/707002701_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-coryphaeus-championships"
-   },
-   "channels": [
-    "coryphaeuschampionships"
-   ],
-   "channelCount": 1,
-   "drops": [
-    {
-     "name": "c",
-     "minutes": 90,
-     "startAt": "2026-12-05T16:30:00Z",
-     "endAt": "2026-12-05T20:29:59.999Z",
-     "rewards": [
-      {
-       "name": "💰 500 C-Coins ",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/08aec75b-fc8a-4460-8929-1a9f49a0ad0c.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "b38c78de-a95b-439a-a254-1b193d0ffe05",
-   "name": "Viewer Box 1.94 - D10",
-   "status": "ACTIVE",
-   "startAt": "2026-12-04T23:00:00Z",
-   "endAt": "2026-12-05T22:59:59.999Z",
-   "description": "Les Bellaphones arrivent… Et cela tombe bien, car non seulement vos streamers préférés vont tout vous expliquer sur le sujet, mais en plus, les regarder vous permettra peut-être de gagner une Viewer Box 1.94 !",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/239e48b2-1ddf-48e0-bdcc-81a7b2886d00.png",
-   "detailsURL": "https://account.ankama.com/fr/twitch",
-   "linkURL": "https://account.ankama.com/fr/twitch",
-   "owner": "ANKAMA Games",
-   "game": {
-    "id": "21136",
-    "name": "WAKFU",
-    "slug": "wakfu",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/21136_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-wakfu"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Viewer Box 1.94",
-     "minutes": 120,
-     "startAt": "2026-12-04T23:00:00Z",
-     "endAt": "2026-12-05T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Viewer Box 1.94",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/16f0f3e2-cfd6-4313-a802-87dd093fb31c.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "b0d54606-f4d1-4af4-b6c6-bd2486bcebff",
-   "name": "EOTU Global Test Day2",
-   "status": "ACTIVE",
-   "startAt": "2026-12-04T23:00:00Z",
-   "endAt": "2026-12-05T22:59:59.999Z",
-   "description": "Watch Embers of the Uncrowned live streams during the Steam Playtest and earn in-game rewards! \n\nLink your Twitch account to your Steam account, then watch any Embers of the Uncrowned stream with Drops enabled. Campaign period: Dec 4, 2026, 12:00 UTC – Dec 11, 2026, 14:59 UTC Earn rewards at 15, 30, 60 and 120 minutes of watch time each day from Day 1 to Day 8. Watch progress resets daily at 23:00 UTC. \n\nClaim your rewards in your Twitch Drops Inventory, then log in to the game with your linked Steam account by Dec 11, 2026, 14:59 UTC, when the Steam Playtest ends. Rewards can’t be delivered after the playtest ends.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/default.png",
-   "detailsURL": "https://embersoftheuncrowned.nexon.com/drops/twitch",
-   "linkURL": "https://embersoftheuncrowned.nexon.com/drops/twitch",
-   "owner": "Nexon",
-   "game": {
-    "id": "488001825",
-    "name": "Embers of the Uncrowned",
-    "slug": "embers-of-the-uncrowned",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/488001825_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-embers-of-the-uncrowned"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Day2 Watch 15min",
-     "minutes": 15,
-     "startAt": "2026-12-04T23:00:00Z",
-     "endAt": "2026-12-05T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Drops Gift 1st",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/3ddef7c6-cb98-4865-b82a-309adc274209.png"
-      }
-     ]
-    },
-    {
-     "name": "Day2 Watch 30min",
-     "minutes": 30,
-     "startAt": "2026-12-04T23:00:00Z",
-     "endAt": "2026-12-05T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Drops Gift 2nd",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ac6b5617-c38f-4c8c-b221-7a9df49a3aa1.png"
-      }
-     ]
-    },
-    {
-     "name": "Day2 Watch 60min",
-     "minutes": 60,
-     "startAt": "2026-12-04T23:00:00Z",
-     "endAt": "2026-12-05T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Drops Gift 3rd",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/40ff3c52-6ede-410e-926a-325e690994e1.png"
-      }
-     ]
-    },
-    {
-     "name": "Day2 Watch 120min",
-     "minutes": 120,
-     "startAt": "2026-12-04T23:00:00Z",
-     "endAt": "2026-12-05T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Drops Gift Final",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/4e7ef5cc-739c-4827-b70b-34de4ad3d895.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d07d8d09-4ec8-4571-8676-762eaad5950a",
-   "name": "November Drops",
-   "status": "ACTIVE",
-   "startAt": "2026-12-05T00:00:00Z",
-   "endAt": "2026-12-05T23:59:59.999Z",
-   "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/be51c18a-e6ec-463e-9b85-8c97de00d3fc.png",
-   "detailsURL": "https://www.quinfall.com/twitch-drops",
-   "linkURL": "https://www.quinfall.com/twitch-drops",
-   "owner": "Vawraek Technology",
-   "game": {
-    "id": "2128139746",
-    "name": "The Quinfall",
-    "slug": "the-quinfall",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-the-quinfall"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Twitch Reward Chest",
-     "minutes": 150,
-     "startAt": "2026-12-05T00:00:00Z",
-     "endAt": "2026-12-05T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Reward Chest",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
-      }
-     ]
-    },
-    {
-     "name": "Twitch Reward Chest",
-     "minutes": 300,
-     "startAt": "2026-12-05T00:00:00Z",
-     "endAt": "2026-12-05T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Reward Chest",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
-      }
-     ]
-    }
-   ]
-  },
   {
    "id": "694ea622-d01a-4fce-9a03-527662299f6d",
    "name": "World Finals Day 4",
@@ -1939,6 +1749,112 @@
    ]
   },
   {
+   "id": "c45ae0e6-cd30-4f70-97e0-dec34d820762",
+   "name": "EOTU Global Test Day3",
+   "status": "ACTIVE",
+   "startAt": "2026-12-05T23:00:00Z",
+   "endAt": "2026-12-06T22:59:59.999Z",
+   "description": "Watch Embers of the Uncrowned live streams during the Steam Playtest and earn in-game rewards! \n\nLink your Twitch account to your Steam account, then watch any Embers of the Uncrowned stream with Drops enabled. Campaign period: Dec 4, 2026, 12:00 UTC – Dec 11, 2026, 14:59 UTC Earn rewards at 15, 30, 60 and 120 minutes of watch time each day from Day 1 to Day 8. Watch progress resets daily at 23:00 UTC. \n\nClaim your rewards in your Twitch Drops Inventory, then log in to the game with your linked Steam account by Dec 11, 2026, 14:59 UTC, when the Steam Playtest ends. Rewards can’t be delivered after the playtest ends.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/default.png",
+   "detailsURL": "https://embersoftheuncrowned.nexon.com/drops/twitch",
+   "linkURL": "https://embersoftheuncrowned.nexon.com/drops/twitch",
+   "owner": "Nexon",
+   "game": {
+    "id": "488001825",
+    "name": "Embers of the Uncrowned",
+    "slug": "embers-of-the-uncrowned",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/488001825_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-embers-of-the-uncrowned"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Day3 Watch 15min",
+     "minutes": 15,
+     "startAt": "2026-12-05T23:00:00Z",
+     "endAt": "2026-12-06T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Drops Gift 1st",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c286710b-3c13-4b74-8e62-c3082c5f9df8.png"
+      }
+     ]
+    },
+    {
+     "name": "Day3 Watch 30min",
+     "minutes": 30,
+     "startAt": "2026-12-05T23:00:00Z",
+     "endAt": "2026-12-06T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Drops Gift 2nd",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c39877be-e7e8-4972-945b-76e06b409b44.png"
+      }
+     ]
+    },
+    {
+     "name": "Day3 Watch 60min",
+     "minutes": 60,
+     "startAt": "2026-12-05T23:00:00Z",
+     "endAt": "2026-12-06T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Drops Gift 3rd",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0de53d44-3252-4c0b-83ac-737c74cb5bd5.png"
+      }
+     ]
+    },
+    {
+     "name": "Day3 Watch 120min",
+     "minutes": 120,
+     "startAt": "2026-12-05T23:00:00Z",
+     "endAt": "2026-12-06T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Drops Gift Final",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/93db85ba-cefa-4f79-8829-9e14b4675ea3.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1d911b7d-781b-451d-a63f-4387d3c6d3d2",
+   "name": "Viewer Box 1.94 - D11",
+   "status": "ACTIVE",
+   "startAt": "2026-12-05T23:00:00Z",
+   "endAt": "2026-12-06T22:59:59.999Z",
+   "description": "Les Bellaphones arrivent… Et cela tombe bien, car non seulement vos streamers préférés vont tout vous expliquer sur le sujet, mais en plus, les regarder vous permettra peut-être de gagner une Viewer Box 1.94 !",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/9ac80332-1aaa-4481-84bf-2d92942a5cfc.png",
+   "detailsURL": "https://account.ankama.com/fr/twitch",
+   "linkURL": "https://account.ankama.com/fr/twitch",
+   "owner": "ANKAMA Games",
+   "game": {
+    "id": "21136",
+    "name": "WAKFU",
+    "slug": "wakfu",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/21136_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-wakfu"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Viewer Box 1.94",
+     "minutes": 120,
+     "startAt": "2026-12-05T23:00:00Z",
+     "endAt": "2026-12-06T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Viewer Box 1.94",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/16f0f3e2-cfd6-4313-a802-87dd093fb31c.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "200f19a9-482e-4f49-96f9-89d0f7354d26",
    "name": "Ebony Token - Bellaphones",
    "status": "ACTIVE",
@@ -2397,6 +2313,53 @@
       {
        "name": "C Card - Best Partner",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9ac25e4b-4a11-425d-85e1-47f41bde4812.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "da628eac-65b3-422a-84c2-f9e5868092de",
+   "name": "November Drops",
+   "status": "ACTIVE",
+   "startAt": "2026-12-06T00:00:00Z",
+   "endAt": "2026-12-06T23:59:59.999Z",
+   "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/73632e60-b643-4b62-abc7-39a2b4d8af8c.png",
+   "detailsURL": "https://www.quinfall.com/twitch-drops",
+   "linkURL": "https://www.quinfall.com/twitch-drops",
+   "owner": "Vawraek Technology",
+   "game": {
+    "id": "2128139746",
+    "name": "The Quinfall",
+    "slug": "the-quinfall",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-the-quinfall"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Twitch Reward Chest",
+     "minutes": 150,
+     "startAt": "2026-12-06T00:00:00Z",
+     "endAt": "2026-12-06T23:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Reward Chest",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
+      }
+     ]
+    },
+    {
+     "name": "Twitch Reward Chest",
+     "minutes": 300,
+     "startAt": "2026-12-06T00:00:00Z",
+     "endAt": "2026-12-06T23:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Reward Chest",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
       }
      ]
     }
@@ -3023,6 +2986,154 @@
    ]
   },
   {
+   "id": "6ace5d17-89eb-409d-9393-abc612a2954d",
+   "name": "2026 Creator Awards",
+   "status": "ACTIVE",
+   "startAt": "2026-12-05T19:00:00Z",
+   "endAt": "2026-12-07T18:59:59.999Z",
+   "description": "Celebrate the best of the Marvel Rivals community and unlock exclusive Twitch Drops",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/bc0d6a5a-68b0-46e6-b4c9-4b546e772c2c.png",
+   "detailsURL": "https://www.marvelrivals.com/twitchdrops/",
+   "linkURL": "https://www.marvelrivals.com/twitchdrops/",
+   "owner": "Marvel Rivals",
+   "game": {
+    "id": "1264310518",
+    "name": "Marvel Rivals",
+    "slug": "marvel-rivals",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1264310518_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-marvel-rivals"
+   },
+   "channels": [
+    "vanexxofficial",
+    "smittystone",
+    "luketheninja",
+    "vodible",
+    "bencerr_",
+    "nautilifts",
+    "tap_",
+    "jonvlogs",
+    "neu_row",
+    "patonicio",
+    "starhabit",
+    "hellodesi",
+    "crazykitty33",
+    "lunarcece",
+    "safiro_fk",
+    "allylikeschickn",
+    "gumiakichan",
+    "larissarochefort",
+    "pixuy",
+    "maxdudx",
+    "marvelrivalsjp",
+    "marvelrivalsasia",
+    "marvelrivalsemea",
+    "03_desu",
+    "monteiroytb",
+    "persixo",
+    "blair0nline",
+    "japanesecurry",
+    "justmichiko",
+    "snakecase2",
+    "cece_fps",
+    "gale",
+    "fiveby",
+    "shaneoshea",
+    "jubby",
+    "gammasaurusrex",
+    "aldo_geo",
+    "sophy",
+    "darlingdollcraft",
+    "spartan_tano",
+    "hadi_ow",
+    "kira_hoeru",
+    "shpeediry",
+    "quela3232",
+    "starrslinger",
+    "hoshizorattv",
+    "tiojarston",
+    "mykanexp",
+    "rhyme",
+    "imkitsuki",
+    "theamazingspiderfan31",
+    "hanzothagod",
+    "aquaburstr",
+    "clever__ghosts",
+    "knuten",
+    "andtgro",
+    "trvbis",
+    "averagejonas",
+    "egylou",
+    "kragiee",
+    "rakattack",
+    "luckyzeal",
+    "rvotaenota",
+    "lariex",
+    "lanteha",
+    "captainrocket685",
+    "legallex",
+    "crystalmolly",
+    "tk_keem",
+    "sisotarou3",
+    "nektagg",
+    "purpzuki",
+    "jpenumbra",
+    "mokeymr",
+    "twotaptony",
+    "coachdsr",
+    "bhops",
+    "necros",
+    "cousingamerstv",
+    "chicknbros",
+    "diables",
+    "dmitry_bale",
+    "yoojin",
+    "aomi_matcha",
+    "bedtime5tory",
+    "jko_fps",
+    "marvelrivalsamer",
+    "froggerow",
+    "thebestlandshark",
+    "mystic_mynx",
+    "adhdash1",
+    "sjam",
+    "larem1n",
+    "maplexmocha",
+    "jay3",
+    "multiverso_rivals",
+    "championggs",
+    "eyyydavs",
+    "marvelobz",
+    "vicisity"
+   ],
+   "channelCount": 635,
+   "drops": [
+    {
+     "name": "Jeff of the Waterfall Emoji",
+     "minutes": 30,
+     "startAt": "2026-12-05T19:00:00Z",
+     "endAt": "2026-12-07T18:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Jeff Waterfall Emoji",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e113e17e-5a83-4256-a8f7-da0332288ea7.png"
+      }
+     ]
+    },
+    {
+     "name": "Wait a Fin-ute... Spray",
+     "minutes": 60,
+     "startAt": "2026-12-05T19:00:00Z",
+     "endAt": "2026-12-07T18:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Wait a Fin-ute... Spray",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b9e32a36-60e3-4135-951b-4b02ffc5191b.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "716e6743-2a6b-43d5-ac93-dcac90d35a5b",
    "name": "MSF | Dec Week 1",
    "status": "ACTIVE",
@@ -3219,6 +3330,7 @@
     "takuyagogiko",
     "talkinginstations",
     "tenshi_x",
+    "x_thundercat6_x",
     "nastramoonlight",
     "vanlenlindsao",
     "troublesandstrife",
@@ -3257,10 +3369,9 @@
     "shyt33",
     "chloroken",
     "ikarosfaln",
-    "joelost1",
-    "bondrjr"
+    "joelost1"
    ],
-   "channelCount": 372,
+   "channelCount": 373,
    "drops": [
     {
      "name": "Bifrost Halcyon Dawn SKIN",
@@ -7314,41 +7425,6 @@
    ]
   },
   {
-   "id": "691adb5d-30e9-4a7d-9698-db8dbc247a64",
-   "name": "Aion 2 Badge",
-   "status": "ACTIVE",
-   "startAt": "2026-12-04T08:00:00Z",
-   "endAt": "2026-12-19T07:58:59.999Z",
-   "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Aion 2 category during the Season 2 launch!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/114549f0-c39c-4c98-b5aa-f3d94fc08e50.png",
-   "detailsURL": "https://help.twitch.tv/s/article/twitch-chat-badges-guide ",
-   "linkURL": "https://www.twitch.tv/",
-   "owner": "Twitch Gaming",
-   "game": {
-    "id": "771448419",
-    "name": "AION 2",
-    "slug": "aion-2",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/771448419_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-aion-2"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Aion 2 Badge",
-     "minutes": 0,
-     "startAt": "2026-12-04T08:00:00Z",
-     "endAt": "2026-12-19T07:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Aion2",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/30bb5e71-cb26-4b8b-8dc6-ab0b5a9c46cc.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "d11a2587-5c67-401e-b7d6-562e58b38f87",
    "name": "Jeff-Pool Badge",
    "status": "ACTIVE",
@@ -7378,6 +7454,41 @@
       {
        "name": "Jeff-Pool",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9e04424d-260f-4855-afb0-00420cf286f2.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "691adb5d-30e9-4a7d-9698-db8dbc247a64",
+   "name": "Aion 2 Badge",
+   "status": "ACTIVE",
+   "startAt": "2026-12-04T08:00:00Z",
+   "endAt": "2026-12-19T07:58:59.999Z",
+   "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Aion 2 category during the Season 2 launch!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/114549f0-c39c-4c98-b5aa-f3d94fc08e50.png",
+   "detailsURL": "https://help.twitch.tv/s/article/twitch-chat-badges-guide ",
+   "linkURL": "https://www.twitch.tv/",
+   "owner": "Twitch Gaming",
+   "game": {
+    "id": "771448419",
+    "name": "AION 2",
+    "slug": "aion-2",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/771448419_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-aion-2"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Aion 2 Badge",
+     "minutes": 0,
+     "startAt": "2026-12-04T08:00:00Z",
+     "endAt": "2026-12-19T07:58:59.999Z",
+     "rewards": [
+      {
+       "name": "Aion2",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/30bb5e71-cb26-4b8b-8dc6-ab0b5a9c46cc.png"
       }
      ]
     }
