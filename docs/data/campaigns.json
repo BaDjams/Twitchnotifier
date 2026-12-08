@@ -1,221 +1,11 @@
 {
- "updatedAt": "2026-12-07T21:45:48Z",
+ "updatedAt": "2026-12-08T07:35:57Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
   "newGames": "twitchnotifier-dz7n7k-nouveaux-jeux"
  },
  "campaigns": [
-  {
-   "id": "be2b5dd9-cb17-43aa-b959-d2e3318df986",
-   "name": "EOTU Global Test Day4",
-   "status": "ACTIVE",
-   "startAt": "2026-12-06T23:00:00Z",
-   "endAt": "2026-12-07T22:59:59.999Z",
-   "description": "Watch Embers of the Uncrowned live streams during the Steam Playtest and earn in-game rewards! \n\nLink your Twitch account to your Steam account, then watch any Embers of the Uncrowned stream with Drops enabled. Campaign period: Dec 4, 2026, 12:00 UTC – Dec 11, 2026, 14:59 UTC Earn rewards at 15, 30, 60 and 120 minutes of watch time each day from Day 1 to Day 8. Watch progress resets daily at 23:00 UTC. \n\nClaim your rewards in your Twitch Drops Inventory, then log in to the game with your linked Steam account by Dec 11, 2026, 14:59 UTC, when the Steam Playtest ends. Rewards can’t be delivered after the playtest ends.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/default.png",
-   "detailsURL": "https://embersoftheuncrowned.nexon.com/drops/twitch",
-   "linkURL": "https://embersoftheuncrowned.nexon.com/drops/twitch",
-   "owner": "Nexon",
-   "game": {
-    "id": "488001825",
-    "name": "Embers of the Uncrowned",
-    "slug": "embers-of-the-uncrowned",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/488001825_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-embers-of-the-uncrowned"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Day4 Watch 15min",
-     "minutes": 15,
-     "startAt": "2026-12-06T23:00:00Z",
-     "endAt": "2026-12-07T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Drops Gift 1st",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f1041c9a-c1bc-45a4-b447-3f54fc2d37af.png"
-      }
-     ]
-    },
-    {
-     "name": "Day4 Watch 30min",
-     "minutes": 30,
-     "startAt": "2026-12-06T23:00:00Z",
-     "endAt": "2026-12-07T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Drops Gift 2nd",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/878fb49b-cb7d-4ddb-83b3-11d684e16cfd.png"
-      }
-     ]
-    },
-    {
-     "name": "Day4 Watch 60min",
-     "minutes": 60,
-     "startAt": "2026-12-06T23:00:00Z",
-     "endAt": "2026-12-07T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Drops Gift 3rd",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b68dcf89-0f95-4a2d-a11e-8d1bf5e065d5.png"
-      }
-     ]
-    },
-    {
-     "name": "Day4 Watch 120min",
-     "minutes": 120,
-     "startAt": "2026-12-06T23:00:00Z",
-     "endAt": "2026-12-07T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Drops Gift Final",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/3f517446-1d6b-40b2-abc9-4dd04e45d3ca.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "9634794e-a907-43b5-acd9-21422b111318",
-   "name": "Final Call",
-   "status": "ACTIVE",
-   "startAt": "2026-12-07T18:00:00Z",
-   "endAt": "2026-12-07T22:59:59.999Z",
-   "description": "To celebrate Ankama's 25th anniversary, we made sure to treat you with some exclusive gifts… And the great news is… we've got more for this grand finale! On Monday, December 7, from 7:00 p.m. (Paris time) until the end of the livestream, take part in the 25th Anniversary Quiz and our big season retrospective to receive these gifts!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/4dfc5307-6461-4990-809a-ef0da0cdc652.jpeg",
-   "detailsURL": "https://account.ankama.com/fr/twitch",
-   "linkURL": "https://account.ankama.com/fr/twitch",
-   "owner": "ANKAMA Games",
-   "game": {
-    "id": "20596",
-    "name": "Dofus",
-    "slug": "dofus",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/20596_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-dofus"
-   },
-   "channels": [
-    "ankamalive",
-    "dofusaocubo",
-    "crouler",
-    "spraggyfly",
-    "annag4meplay"
-   ],
-   "channelCount": 5,
-   "drops": [
-    {
-     "name": "Final Call",
-     "minutes": 30,
-     "startAt": "2026-12-07T18:00:00Z",
-     "endAt": "2026-12-07T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Dragonvention",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/1eb63e7a-7c6b-42cc-83cb-8dcdda198d51.png"
-      },
-      {
-       "name": "Quarter-of-a-Century Cape",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0b8e74a6-e508-4339-bcf3-07fbc24830cb.png"
-      },
-      {
-       "name": "AnkaHelm",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a0d1d9fc-58b0-42c1-869c-c16bc9683207.png"
-      },
-      {
-       "name": "Krosmic Star Cape",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0db861c3-6704-454c-a256-04f0d6ceda92.png"
-      },
-      {
-       "name": "Anchor Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e01cf004-653c-4ce0-a801-a283ab9e7c68.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "3b5efb8c-82eb-4d65-8464-28fb779b27c3",
-   "name": "November Drops",
-   "status": "ACTIVE",
-   "startAt": "2026-12-07T00:00:00Z",
-   "endAt": "2026-12-07T23:59:59.999Z",
-   "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/c6e23103-5627-4eee-a241-e8486ce8eb27.png",
-   "detailsURL": "https://www.quinfall.com/twitch-drops",
-   "linkURL": "https://www.quinfall.com/twitch-drops",
-   "owner": "Vawraek Technology",
-   "game": {
-    "id": "2128139746",
-    "name": "The Quinfall",
-    "slug": "the-quinfall",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-the-quinfall"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Twitch Reward Chest",
-     "minutes": 180,
-     "startAt": "2026-12-07T00:00:00Z",
-     "endAt": "2026-12-07T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Reward Chest",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a6057a3f-d616-4530-8bf5-0a25d4eb7bcc",
-   "name": "Madden 27 Zero Chill 12/7",
-   "status": "ACTIVE",
-   "startAt": "2026-12-07T05:00:00Z",
-   "endAt": "2026-12-08T04:59:59.999Z",
-   "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/b9d453f1-cbe4-4783-a491-0760aac495cd.png",
-   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
-   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
-   "owner": "Electronic Arts",
-   "game": {
-    "id": "670138298",
-    "name": "Madden NFL 27",
-    "slug": "madden-nfl-27",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-madden-nfl-27"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Madden Twitch Pack",
-     "minutes": 15,
-     "startAt": "2026-12-07T05:00:00Z",
-     "endAt": "2026-12-08T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Madden Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/370baae9-07b4-4151-827c-81fdb2973c1d.png"
-      }
-     ]
-    },
-    {
-     "name": "Madden Twitch Pack",
-     "minutes": 30,
-     "startAt": "2026-12-07T05:00:00Z",
-     "endAt": "2026-12-08T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Madden Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c56f4fe3-1ed1-4223-b1aa-e69fc5e3eb97.png"
-      }
-     ]
-    }
-   ]
-  },
   {
    "id": "ade435a6-7e3f-4b13-a118-8f7691b280de",
    "name": "Reign of Talon S5: Drives",
@@ -1951,6 +1741,77 @@
    ]
   },
   {
+   "id": "ad65141f-2e7c-48d0-b104-2ec938999d21",
+   "name": "EOTU Global Test Day5",
+   "status": "ACTIVE",
+   "startAt": "2026-12-07T23:00:00Z",
+   "endAt": "2026-12-08T22:59:59.999Z",
+   "description": "Watch Embers of the Uncrowned live streams during the Steam Playtest and earn in-game rewards! \n\nLink your Twitch account to your Steam account, then watch any Embers of the Uncrowned stream with Drops enabled. Campaign period: Dec 4, 2026, 12:00 UTC – Dec 11, 2026, 14:59 UTC Earn rewards at 15, 30, 60 and 120 minutes of watch time each day from Day 1 to Day 8. Watch progress resets daily at 23:00 UTC. \n\nClaim your rewards in your Twitch Drops Inventory, then log in to the game with your linked Steam account by Dec 11, 2026, 14:59 UTC, when the Steam Playtest ends. Rewards can’t be delivered after the playtest ends.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/default.png",
+   "detailsURL": "https://embersoftheuncrowned.nexon.com/drops/twitch",
+   "linkURL": "https://embersoftheuncrowned.nexon.com/drops/twitch",
+   "owner": "Nexon",
+   "game": {
+    "id": "488001825",
+    "name": "Embers of the Uncrowned",
+    "slug": "embers-of-the-uncrowned",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/488001825_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-embers-of-the-uncrowned"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Day5 Watch 15min",
+     "minutes": 15,
+     "startAt": "2026-12-07T23:00:00Z",
+     "endAt": "2026-12-08T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Drops Gift 1st",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e3dd125b-683c-4526-9274-316c053ca4bc.png"
+      }
+     ]
+    },
+    {
+     "name": "Day5 Watch 30min",
+     "minutes": 30,
+     "startAt": "2026-12-07T23:00:00Z",
+     "endAt": "2026-12-08T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Drops Gift 2nd",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c635f7d7-1d60-4d5f-8bd4-f04df4ba09ea.png"
+      }
+     ]
+    },
+    {
+     "name": "Day5 Watch 60min",
+     "minutes": 60,
+     "startAt": "2026-12-07T23:00:00Z",
+     "endAt": "2026-12-08T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Drops Gift 3rd",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a934232f-643a-4f83-bb72-c6c10dd36fc4.png"
+      }
+     ]
+    },
+    {
+     "name": "Day5 Watch 120min",
+     "minutes": 120,
+     "startAt": "2026-12-07T23:00:00Z",
+     "endAt": "2026-12-08T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Drops Gift Final",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/923cdb39-7747-424d-b308-23fed3b21fd4.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "bf206882-937d-489d-83e8-6fd0ce4beedd",
    "name": "15.11 Mystery Drop",
    "status": "ACTIVE",
@@ -1982,6 +1843,41 @@
       {
        "name": "15.11 Mystery Drop",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0e5ae433-54df-4af1-84e2-68feef502536.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fb0a86cd-fc17-47b1-8e75-e176388a0b5f",
+   "name": "November Drops",
+   "status": "ACTIVE",
+   "startAt": "2026-12-08T00:00:00Z",
+   "endAt": "2026-12-08T23:59:59.999Z",
+   "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/e0423987-62e7-4e6a-ad25-3c315864b43d.png",
+   "detailsURL": "https://www.quinfall.com/twitch-drops",
+   "linkURL": "https://www.quinfall.com/twitch-drops",
+   "owner": "Vawraek Technology",
+   "game": {
+    "id": "2128139746",
+    "name": "The Quinfall",
+    "slug": "the-quinfall",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-the-quinfall"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Twitch Reward Chest",
+     "minutes": 180,
+     "startAt": "2026-12-08T00:00:00Z",
+     "endAt": "2026-12-08T23:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Reward Chest",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
       }
      ]
     }
@@ -2065,6 +1961,53 @@
       {
        "name": "Stellar Jade*30",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/35243e27-46dd-438a-b460-7bfafe547f18.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f46990b2-320f-4999-9d6b-a27a900adbcc",
+   "name": "Madden 27 Zero Chill 12/8",
+   "status": "ACTIVE",
+   "startAt": "2026-12-08T05:00:00Z",
+   "endAt": "2026-12-09T04:59:59.999Z",
+   "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/9031bfe1-4549-4ff6-83d2-ab4ba809739e.png",
+   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
+   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
+   "owner": "Electronic Arts",
+   "game": {
+    "id": "670138298",
+    "name": "Madden NFL 27",
+    "slug": "madden-nfl-27",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-madden-nfl-27"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Madden Twitch Pack",
+     "minutes": 15,
+     "startAt": "2026-12-08T05:00:00Z",
+     "endAt": "2026-12-09T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Madden Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e6caa732-b57e-46af-b3c4-3f756021457c.png"
+      }
+     ]
+    },
+    {
+     "name": "Madden Twitch Pack",
+     "minutes": 30,
+     "startAt": "2026-12-08T05:00:00Z",
+     "endAt": "2026-12-09T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Madden Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d2154b74-29ea-4fce-9b4c-d40ae595af83.png"
       }
      ]
     }
@@ -4131,53 +4074,6 @@
    ]
   },
   {
-   "id": "322d474e-d992-4c06-b906-81623587422f",
-   "name": "Final Call - DOFUS",
-   "status": "ACTIVE",
-   "startAt": "2026-12-07T11:00:00Z",
-   "endAt": "2026-12-13T22:59:59.999Z",
-   "description": "From 12 p.m. (Paris time) on Monday, December 7, to 11:59 p.m. on Sunday, December 13, log in to Twitch to get your Ebony tokens!  The idea is simple: Watch 1 hour of streaming in the DOFUS, DOFUS Touch or WAKFU categories to get an Ebony Token. You can get up to two per category during the week.  That's up to 6 Ebony Tokens to be claimed!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/e4c52faa-ef58-446a-b33c-7566839c3226.png",
-   "detailsURL": "https://account.ankama.com/fr/twitch",
-   "linkURL": "https://account.ankama.com/fr/twitch",
-   "owner": "ANKAMA Games",
-   "game": {
-    "id": "20596",
-    "name": "Dofus",
-    "slug": "dofus",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/20596_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-dofus"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Ebony Token",
-     "minutes": 60,
-     "startAt": "2026-12-07T11:00:00Z",
-     "endAt": "2026-12-13T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Ebony Token DOFUS",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d539fcfb-eecc-4127-ba9d-13ca55499eb6.png"
-      }
-     ]
-    },
-    {
-     "name": "Ebony Token",
-     "minutes": 120,
-     "startAt": "2026-12-07T11:00:00Z",
-     "endAt": "2026-12-13T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Ebony Token DOFUS",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d539fcfb-eecc-4127-ba9d-13ca55499eb6.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "e13d208b-37ec-4876-b8dd-3d86396885c5",
    "name": "Final Call - DOFUS Touch",
    "status": "ACTIVE",
@@ -4339,6 +4235,53 @@
       {
        "name": "200 PocoPoints · W50",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/eacc36e9-ad39-481f-a2ea-945f90dd0eec.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "322d474e-d992-4c06-b906-81623587422f",
+   "name": "Final Call - DOFUS",
+   "status": "ACTIVE",
+   "startAt": "2026-12-07T11:00:00Z",
+   "endAt": "2026-12-13T22:59:59.999Z",
+   "description": "From 12 p.m. (Paris time) on Monday, December 7, to 11:59 p.m. on Sunday, December 13, log in to Twitch to get your Ebony tokens!  The idea is simple: Watch 1 hour of streaming in the DOFUS, DOFUS Touch or WAKFU categories to get an Ebony Token. You can get up to two per category during the week.  That's up to 6 Ebony Tokens to be claimed!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/e4c52faa-ef58-446a-b33c-7566839c3226.png",
+   "detailsURL": "https://account.ankama.com/fr/twitch",
+   "linkURL": "https://account.ankama.com/fr/twitch",
+   "owner": "ANKAMA Games",
+   "game": {
+    "id": "20596",
+    "name": "Dofus",
+    "slug": "dofus",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/20596_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-dofus"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Ebony Token",
+     "minutes": 60,
+     "startAt": "2026-12-07T11:00:00Z",
+     "endAt": "2026-12-13T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Ebony Token DOFUS",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d539fcfb-eecc-4127-ba9d-13ca55499eb6.png"
+      }
+     ]
+    },
+    {
+     "name": "Ebony Token",
+     "minutes": 120,
+     "startAt": "2026-12-07T11:00:00Z",
+     "endAt": "2026-12-13T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Ebony Token DOFUS",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d539fcfb-eecc-4127-ba9d-13ca55499eb6.png"
       }
      ]
     }
@@ -5152,6 +5095,41 @@
       {
        "name": "PT27 Drop Bundle",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b28d880a-6871-431d-b7a4-3d8a18233468.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "057f9d8a-8ec2-436e-9fd1-8723e7f27eb2",
+   "name": "First Loop Beta Test",
+   "status": "ACTIVE",
+   "startAt": "2026-12-08T01:00:00Z",
+   "endAt": "2026-12-14T15:59:59.999Z",
+   "description": "First Loop Beta Test",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/b78d4b8b-bd13-4136-beed-d3db63c448fe.jpeg",
+   "detailsURL": "https://rewindingcadence.com/act/drops.html#bind",
+   "linkURL": "https://rewindingcadence.com/act/drops.html#bind",
+   "owner": "Saroasis Studios",
+   "game": {
+    "id": "551863622",
+    "name": "Rewinding Cadence",
+    "slug": "rewinding-cadence",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/551863622_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-rewinding-cadence"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Closed Beta Raffle Ticket",
+     "minutes": 15,
+     "startAt": "2026-12-08T01:00:00Z",
+     "endAt": "2026-12-14T15:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Closed Beta Raffle Ticket",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/04800dc0-9f06-42f1-acce-7dfd0f08fc88.jpeg"
       }
      ]
     }
@@ -8766,6 +8744,77 @@
       {
        "name": "WoTSteve",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6e0493de-4834-43e0-979b-f2d65726076d.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b46bee93-d30a-459c-b004-a8a7f44a93cd",
+   "name": "SAB - Y3S3",
+   "status": "ACTIVE",
+   "startAt": "2026-12-08T07:00:00Z",
+   "endAt": "2027-01-04T21:29:59.999Z",
+   "description": "Y3S3",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/default.png",
+   "detailsURL": "https://www.ubisoft.com/help/article/000065532",
+   "linkURL": "https://drops-register.ubi.com/",
+   "owner": "Ubisoft",
+   "game": {
+    "id": "497431",
+    "name": "Skull and Bones",
+    "slug": "skull-and-bones",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/497431_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-skull-and-bones"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Ashen Husk",
+     "minutes": 30,
+     "startAt": "2026-12-08T07:00:00Z",
+     "endAt": "2027-01-04T21:29:59.999Z",
+     "rewards": [
+      {
+       "name": "Ashen Husk",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/default.png"
+      }
+     ]
+    },
+    {
+     "name": "Clotweave",
+     "minutes": 60,
+     "startAt": "2026-12-08T07:00:00Z",
+     "endAt": "2027-01-04T21:29:59.999Z",
+     "rewards": [
+      {
+       "name": "Clotweave",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/default.png"
+      }
+     ]
+    },
+    {
+     "name": "Agony's Reach",
+     "minutes": 120,
+     "startAt": "2026-12-08T07:00:00Z",
+     "endAt": "2027-01-04T21:29:59.999Z",
+     "rewards": [
+      {
+       "name": "Agony's Reach",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/default.png"
+      }
+     ]
+    },
+    {
+     "name": "Jawrend",
+     "minutes": 180,
+     "startAt": "2026-12-08T07:00:00Z",
+     "endAt": "2027-01-04T21:29:59.999Z",
+     "rewards": [
+      {
+       "name": "Jawrend",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/default.png"
       }
      ]
     }
