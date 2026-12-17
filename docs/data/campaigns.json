@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T18:52:07Z",
+ "updatedAt": "2026-12-17T00:52:55Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
@@ -7,13 +7,13 @@
  },
  "campaigns": [
   {
-   "id": "9ddd2115-1f8f-42c1-a6d7-baf99690a9c8",
+   "id": "d313a7c5-328e-4457-a3b9-c5497241e3fa",
    "name": "December Drops ",
    "status": "ACTIVE",
-   "startAt": "2026-12-16T15:30:00Z",
-   "endAt": "2026-12-16T18:59:59.999Z",
+   "startAt": "2026-12-16T22:34:23Z",
+   "endAt": "2026-12-17T01:29:59.999Z",
    "description": "Coryphaeus Winter Drops",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/426c60be-24c0-4c5a-a0af-72004425aff4.png",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/76814b53-0009-4f11-8541-9bc29b92623b.png",
    "detailsURL": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
    "linkURL": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
    "owner": "Coryphaeus Corp",
@@ -31,9 +31,9 @@
    "drops": [
     {
      "name": "c",
-     "minutes": 90,
-     "startAt": "2026-12-16T15:30:00Z",
-     "endAt": "2026-12-16T18:59:59.999Z",
+     "minutes": 60,
+     "startAt": "2026-12-16T22:34:23Z",
+     "endAt": "2026-12-17T01:29:59.999Z",
      "rewards": [
       {
        "name": "💰 500 C-Coins ",
@@ -44,102 +44,13 @@
    ]
   },
   {
-   "id": "2f57768c-48ba-4a8d-8dca-7539818b3abd",
-   "name": "WM 2026 ChS 1/2 WB",
+   "id": "5240306f-ea7f-4b66-94a6-f0069666092b",
+   "name": "MCS Pro League Playoffs",
    "status": "ACTIVE",
-   "startAt": "2026-12-16T17:00:00Z",
-   "endAt": "2026-12-16T19:29:59.999Z",
-   "description": "Watch Tanki Online eSports match livestreams and get Epic Keys in Tanki Online",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/41e4219b-8e21-419f-b637-2f1d35f7d436.jpeg",
-   "detailsURL": "https://tankionline.com/",
-   "linkURL": "https://tankionline.com/play/",
-   "owner": "APL Publishing Ltd",
-   "game": {
-    "id": "417810",
-    "name": "Tanki Online",
-    "slug": "tanki-online",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/417810_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-tanki-online"
-   },
-   "channels": [
-    "tankisport_ru",
-    "tankisport_en",
-    "tankisport_ru_2",
-    "tankisport_en_2"
-   ],
-   "channelCount": 4,
-   "drops": [
-    {
-     "name": "Drop 1",
-     "minutes": 30,
-     "startAt": "2026-12-16T17:00:00Z",
-     "endAt": "2026-12-16T19:29:59.999Z",
-     "rewards": [
-      {
-       "name": "Epic Key",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e7e439fb-4418-4b0e-8d06-2f0390149f18.png"
-      }
-     ]
-    },
-    {
-     "name": "Drop 2",
-     "minutes": 60,
-     "startAt": "2026-12-16T17:00:00Z",
-     "endAt": "2026-12-16T19:29:59.999Z",
-     "rewards": [
-      {
-       "name": "Epic Key",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e7e439fb-4418-4b0e-8d06-2f0390149f18.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "0e11deba-6eb1-410e-9608-9078a6f36729",
-   "name": "15.11 Polish Xmas Drop",
-   "status": "ACTIVE",
-   "startAt": "2026-12-16T17:00:00Z",
-   "endAt": "2026-12-16T19:59:59.999Z",
-   "description": "Your stomach grows a new lining every few days. Stomach acid is strong enough to start dissolving metal, so the cells lining your stomach are constantly being damaged. Your body handles this by replacing the surface layer every 3 to 5 days and covering it in a thick layer of protective mucus. If that turnover stopped, your stomach would slowly start digesting itself.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/99b25574-6933-4af5-a074-7c72460f84ff.png",
-   "detailsURL": "https://worldofwarships.com/en/news/community/community-drops-december-26/",
-   "linkURL": "https://wargaming.net/personal/",
-   "owner": "Wargaming",
-   "game": {
-    "id": "32502",
-    "name": "World of Warships",
-    "slug": "world-of-warships",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/32502_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-world-of-warships"
-   },
-   "channels": [
-    "worldofwarships"
-   ],
-   "channelCount": 1,
-   "drops": [
-    {
-     "name": "15.11 Polish Stream's Santa Container",
-     "minutes": 60,
-     "startAt": "2026-12-16T17:00:00Z",
-     "endAt": "2026-12-16T19:59:59.999Z",
-     "rewards": [
-      {
-       "name": "15.11 Santa's Gift",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e641ceff-e973-4526-814b-49ee75c6dd3b.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "72653197-4677-4348-b78a-2f365f2ed3c3",
-   "name": "Madden 27 ZC 12/16",
-   "status": "ACTIVE",
-   "startAt": "2026-12-16T05:00:00Z",
-   "endAt": "2026-12-16T22:29:59.999Z",
-   "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/ed930d7b-0204-4b52-9052-cde89fdde4a2.png",
+   "startAt": "2026-12-16T23:00:00Z",
+   "endAt": "2026-12-17T02:59:59.999Z",
+   "description": "Tune into the MCS Pro League Playoffs to earn a Super Token Pack.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/16bc9c84-eb27-4c92-97ad-e889b674339a.png",
    "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
    "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
    "owner": "Electronic Arts",
@@ -150,190 +61,69 @@
     "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
     "topic": "twitchnotifier-dz7n7k-madden-nfl-27"
    },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Madden Twitch Pack",
-     "minutes": 15,
-     "startAt": "2026-12-16T05:00:00Z",
-     "endAt": "2026-12-16T22:29:59.999Z",
-     "rewards": [
-      {
-       "name": "Madden Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d9c51872-010c-4614-a84a-8abb0a96ea53.png"
-      }
-     ]
-    },
-    {
-     "name": "Madden Twitch Pack",
-     "minutes": 30,
-     "startAt": "2026-12-16T05:00:00Z",
-     "endAt": "2026-12-16T22:29:59.999Z",
-     "rewards": [
-      {
-       "name": "Madden Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ac7bf04f-4a76-4c62-b36c-5b3bb083a169.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "34a44aaa-92ad-427a-a8eb-62852e5378b5",
-   "name": "Dec #2",
-   "status": "ACTIVE",
-   "startAt": "2026-12-10T09:35:00Z",
-   "endAt": "2026-12-16T23:58:59.999Z",
-   "description": "Watch any channel with drops enabled on Twitch in the UFL category and get cool rewards!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/beb71eb3-7988-42e1-b924-2f3509a3bf31.png",
-   "detailsURL": "https://portal.uflgame.com/twitch/drops",
-   "linkURL": "https://portal.uflgame.com/twitch",
-   "owner": "XTEN LIMITED",
-   "game": {
-    "id": "1471416868",
-    "name": "UFL",
-    "slug": "ufl",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1471416868_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-ufl"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "1",
-     "minutes": 60,
-     "startAt": "2026-12-10T09:35:00Z",
-     "endAt": "2026-12-16T23:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Enhanced LP Pack Lite",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/cdde2823-e300-43d3-895f-6733e2eae58f.png"
-      }
-     ]
-    },
-    {
-     "name": "2",
-     "minutes": 120,
-     "startAt": "2026-12-10T09:35:00Z",
-     "endAt": "2026-12-16T23:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Enhanced LP Pack Lite",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/05b95544-3752-4ad0-8e3a-da43584d521a.png"
-      }
-     ]
-    },
-    {
-     "name": "3",
-     "minutes": 180,
-     "startAt": "2026-12-10T09:35:00Z",
-     "endAt": "2026-12-16T23:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Supreme Team Pack Lite",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d5d9a566-51d3-4482-b63f-b41d5abb21dc.png"
-      }
-     ]
-    },
-    {
-     "name": "4",
-     "minutes": 240,
-     "startAt": "2026-12-10T09:35:00Z",
-     "endAt": "2026-12-16T23:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Supreme Team Pack Lite",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b004ae7b-9b5a-4546-9c36-52d579a9fe41.png"
-      }
-     ]
-    },
-    {
-     "name": "5",
-     "minutes": 300,
-     "startAt": "2026-12-10T09:35:00Z",
-     "endAt": "2026-12-16T23:58:59.999Z",
-     "rewards": [
-      {
-       "name": "50 LP",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/70a0d746-452a-433f-bfdc-2e1f906a6357.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "e9122172-1e78-4007-8182-18dd8ef378dd",
-   "name": "S5 with Datto and Leopard",
-   "status": "ACTIVE",
-   "startAt": "2026-11-19T00:00:00Z",
-   "endAt": "2026-12-16T23:59:59.999Z",
-   "description": "Datto and Leopard are playing Once Human! Tune in to their Season 5 stream and watch for a total of 4 hours to claim all the Exclusive Drops. Link your Once Human character to your Twitch account to receive the Drops in-game. Rewards will be delivered to your account within 24 hours.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/fb0a16cd-5881-4099-9902-4ab55af74850.png",
-   "detailsURL": "https://www.oncehuman.game/twitch/",
-   "linkURL": "https://www.oncehuman.game/twitch/",
-   "owner": "Starry",
-   "game": {
-    "id": "1441208453",
-    "name": "Once Human",
-    "slug": "once-human",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1441208453_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-once-human"
-   },
    "channels": [
-    "datto",
-    "leopard"
+    "eamaddennfl",
+    "huddlegg"
    ],
    "channelCount": 2,
    "drops": [
     {
-     "name": "D&L 4-hour rewards",
-     "minutes": 240,
-     "startAt": "2026-11-19T00:00:00Z",
-     "endAt": "2026-12-16T23:59:59.999Z",
+     "name": "Twitch Pack",
+     "minutes": 15,
+     "startAt": "2026-12-16T23:00:00Z",
+     "endAt": "2026-12-17T02:59:59.999Z",
      "rewards": [
       {
-       "name": "Formula: Happy Holiday",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/01d7f6b8-6e92-4bc7-ad41-25e6060022f7.png"
-      },
-      {
-       "name": "Party Booster Boots",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/dda7db70-38cf-44ce-a74b-d78ef7346732.png"
+       "name": "Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/97520efa-3fa2-48bf-9c14-bacc210fdad8.png"
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "05585314-ccda-4cfe-88a0-97169353a1de",
-   "name": "December Drops",
-   "status": "ACTIVE",
-   "startAt": "2026-12-16T00:00:00Z",
-   "endAt": "2026-12-16T23:59:59.999Z",
-   "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/03bd9772-3c51-4975-bf58-25ef5852868d.png",
-   "detailsURL": "https://www.quinfall.com/twitch-drops",
-   "linkURL": "https://www.quinfall.com/twitch-drops",
-   "owner": "Vawraek Technology",
-   "game": {
-    "id": "2128139746",
-    "name": "The Quinfall",
-    "slug": "the-quinfall",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-the-quinfall"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
+    },
     {
-     "name": "Twitch Reward Chest",
-     "minutes": 180,
-     "startAt": "2026-12-16T00:00:00Z",
-     "endAt": "2026-12-16T23:59:59.999Z",
+     "name": "Twitch Pack",
+     "minutes": 30,
+     "startAt": "2026-12-16T23:00:00Z",
+     "endAt": "2026-12-17T02:59:59.999Z",
      "rewards": [
       {
-       "name": "Twitch Reward Chest",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
+       "name": "Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b79b3cc0-49d2-46f0-bf6f-059788ac4f1c.png"
+      }
+     ]
+    },
+    {
+     "name": "Twitch Pack",
+     "minutes": 60,
+     "startAt": "2026-12-16T23:00:00Z",
+     "endAt": "2026-12-17T02:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/afab013e-5277-42f9-9fa8-302f29a577bc.png"
+      }
+     ]
+    },
+    {
+     "name": "Super Token Pack",
+     "minutes": 90,
+     "startAt": "2026-12-16T23:00:00Z",
+     "endAt": "2026-12-17T02:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Super Token Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/4fd20877-896c-49cd-ba29-c14ce629a7a6.png"
+      }
+     ]
+    },
+    {
+     "name": "Twitch Pack",
+     "minutes": 120,
+     "startAt": "2026-12-16T23:00:00Z",
+     "endAt": "2026-12-17T02:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/1314a45f-cdbc-4fd0-a119-38d8f25b22db.png"
       }
      ]
     }
@@ -1358,53 +1148,6 @@
    ]
   },
   {
-   "id": "057eb288-e6e4-42eb-8dd7-cb663deff89f",
-   "name": "Update 15.11 Drop: Week 2",
-   "status": "ACTIVE",
-   "startAt": "2026-12-10T17:00:00Z",
-   "endAt": "2026-12-17T16:59:59.999Z",
-   "description": "Sharks are older than trees. The earliest sharks showed up about 450 million years ago. The first true trees didn't appear until roughly 385 million years ago, so sharks were swimming the oceans for tens of millions of years before any forest existed on land. They've since outlasted several mass extinctions, including the one that wiped out the dinosaurs.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/9b444309-6e82-4a11-9ead-94d67f2e8a3d.png",
-   "detailsURL": "https://worldofwarships.com/en/news/community/community-drops-december-26/",
-   "linkURL": "https://wargaming.net/personal/",
-   "owner": "Wargaming",
-   "game": {
-    "id": "32502",
-    "name": "World of Warships",
-    "slug": "world-of-warships",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/32502_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-world-of-warships"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Update 15.11 Mission #2",
-     "minutes": 90,
-     "startAt": "2026-12-10T17:00:00Z",
-     "endAt": "2026-12-17T16:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Update 15.11 Mission #2",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/033c8cb0-ccbf-44ea-85f0-92a7ccc0fd5d.png"
-      }
-     ]
-    },
-    {
-     "name": "Twitch Container 15.11 week #2",
-     "minutes": 180,
-     "startAt": "2026-12-10T17:00:00Z",
-     "endAt": "2026-12-17T16:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Container 15.11",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a27bb8c9-2f71-4784-b9d1-ac8da9f6b573.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "73485f99-985e-42d4-9779-664486d0bdda",
    "name": "Emberveil Gifts: Day 2",
    "status": "ACTIVE",
@@ -1614,6 +1357,53 @@
    ]
   },
   {
+   "id": "057eb288-e6e4-42eb-8dd7-cb663deff89f",
+   "name": "Update 15.11 Drop: Week 2",
+   "status": "ACTIVE",
+   "startAt": "2026-12-10T17:00:00Z",
+   "endAt": "2026-12-17T16:59:59.999Z",
+   "description": "Sharks are older than trees. The earliest sharks showed up about 450 million years ago. The first true trees didn't appear until roughly 385 million years ago, so sharks were swimming the oceans for tens of millions of years before any forest existed on land. They've since outlasted several mass extinctions, including the one that wiped out the dinosaurs.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/9b444309-6e82-4a11-9ead-94d67f2e8a3d.png",
+   "detailsURL": "https://worldofwarships.com/en/news/community/community-drops-december-26/",
+   "linkURL": "https://wargaming.net/personal/",
+   "owner": "Wargaming",
+   "game": {
+    "id": "32502",
+    "name": "World of Warships",
+    "slug": "world-of-warships",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/32502_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-world-of-warships"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Update 15.11 Mission #2",
+     "minutes": 90,
+     "startAt": "2026-12-10T17:00:00Z",
+     "endAt": "2026-12-17T16:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Update 15.11 Mission #2",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/033c8cb0-ccbf-44ea-85f0-92a7ccc0fd5d.png"
+      }
+     ]
+    },
+    {
+     "name": "Twitch Container 15.11 week #2",
+     "minutes": 180,
+     "startAt": "2026-12-10T17:00:00Z",
+     "endAt": "2026-12-17T16:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Container 15.11",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a27bb8c9-2f71-4784-b9d1-ac8da9f6b573.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "788ffc90-8059-41c9-b8a3-92470c5841c6",
    "name": "Mobile Drop 251",
    "status": "ACTIVE",
@@ -1768,7 +1558,7 @@
     "ju1zzt",
     "noblesoul06"
    ],
-   "channelCount": 192,
+   "channelCount": 193,
    "drops": [
     {
      "name": "ROW Drop 680",
@@ -2057,6 +1847,41 @@
       {
        "name": "RuneScape Quest Icon",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/21344cf8-3a12-4cf8-bbb0-f24246a44c8e.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5be1b1aa-8f24-45e5-bba8-8d8952bdd40f",
+   "name": "December Drops",
+   "status": "ACTIVE",
+   "startAt": "2026-12-17T00:00:00Z",
+   "endAt": "2026-12-17T23:59:59.999Z",
+   "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/38d3d5d1-ca54-403a-bec8-cf1ee1a678fc.png",
+   "detailsURL": "https://www.quinfall.com/twitch-drops",
+   "linkURL": "https://www.quinfall.com/twitch-drops",
+   "owner": "Vawraek Technology",
+   "game": {
+    "id": "2128139746",
+    "name": "The Quinfall",
+    "slug": "the-quinfall",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-the-quinfall"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Twitch Reward Chest",
+     "minutes": 180,
+     "startAt": "2026-12-17T00:00:00Z",
+     "endAt": "2026-12-17T23:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Reward Chest",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
       }
      ]
     }
@@ -11635,6 +11460,228 @@
       {
        "name": "Amethyst Broadcast",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/1480fb6d-441e-4813-b4ed-4fc1df173b93.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "183b72e7-9440-4fb8-8d8d-63c5c7febd0c",
+   "name": "[TW] Streaming Class",
+   "status": "ACTIVE",
+   "startAt": "2026-12-16T23:00:00Z",
+   "endAt": "2027-01-13T18:59:59.999Z",
+   "description": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/b471d497-3b84-4bcd-8468-829d0cee0498.png",
+   "detailsURL": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
+   "linkURL": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
+   "owner": "Pearl Abyss",
+   "game": {
+    "id": "386821",
+    "name": "Black Desert",
+    "slug": "black-desert",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/386821_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-black-desert"
+   },
+   "channels": [
+    "natsumori_011"
+   ],
+   "channelCount": 1,
+   "drops": [
+    {
+     "name": "1 Hour",
+     "minutes": 60,
+     "startAt": "2026-12-16T23:00:00Z",
+     "endAt": "2027-01-13T18:59:59.999Z",
+     "rewards": [
+      {
+       "name": "1 Hour Reward",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/808ae3f7-81d5-4e75-a328-977c265d2bc8.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0e716157-c530-4d9e-aa75-3ba61b84c2d6",
+   "name": "[TW] Streaming Class",
+   "status": "ACTIVE",
+   "startAt": "2026-12-16T23:00:00Z",
+   "endAt": "2027-01-13T18:59:59.999Z",
+   "description": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/182c13d3-08fe-48a0-a24e-2e9d2f98b166.png",
+   "detailsURL": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
+   "linkURL": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
+   "owner": "Pearl Abyss",
+   "game": {
+    "id": "386821",
+    "name": "Black Desert",
+    "slug": "black-desert",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/386821_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-black-desert"
+   },
+   "channels": [
+    "mice_69988"
+   ],
+   "channelCount": 1,
+   "drops": [
+    {
+     "name": "1 Hour",
+     "minutes": 60,
+     "startAt": "2026-12-16T23:00:00Z",
+     "endAt": "2027-01-13T18:59:59.999Z",
+     "rewards": [
+      {
+       "name": "1 Hour Reward",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/437c1f88-01c4-449b-8e2a-044bdef484eb.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "19099c86-d3e8-48bd-b142-4e6108aab4e7",
+   "name": "[TW] Streaming Class",
+   "status": "ACTIVE",
+   "startAt": "2026-12-16T23:00:00Z",
+   "endAt": "2027-01-13T18:59:59.999Z",
+   "description": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/563474d5-9c6f-4669-8637-52e041897397.png",
+   "detailsURL": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
+   "linkURL": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
+   "owner": "Pearl Abyss",
+   "game": {
+    "id": "386821",
+    "name": "Black Desert",
+    "slug": "black-desert",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/386821_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-black-desert"
+   },
+   "channels": [
+    "tty35247"
+   ],
+   "channelCount": 1,
+   "drops": [
+    {
+     "name": "1 Hour",
+     "minutes": 60,
+     "startAt": "2026-12-16T23:00:00Z",
+     "endAt": "2027-01-13T18:59:59.999Z",
+     "rewards": [
+      {
+       "name": "1 Hour Reward",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/205348d7-bc07-4490-90f5-732e877ebc0f.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bfc0c75f-9590-4a89-b5ca-4b7bfa9f6cd6",
+   "name": "[TW] Streaming Class",
+   "status": "ACTIVE",
+   "startAt": "2026-12-16T23:00:00Z",
+   "endAt": "2027-01-13T18:59:59.999Z",
+   "description": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/3949d81a-813f-4b30-bf79-37efa92914e4.png",
+   "detailsURL": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
+   "linkURL": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
+   "owner": "Pearl Abyss",
+   "game": {
+    "id": "386821",
+    "name": "Black Desert",
+    "slug": "black-desert",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/386821_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-black-desert"
+   },
+   "channels": [
+    "ray5466"
+   ],
+   "channelCount": 1,
+   "drops": [
+    {
+     "name": "1 Hour",
+     "minutes": 60,
+     "startAt": "2026-12-16T23:00:00Z",
+     "endAt": "2027-01-13T18:59:59.999Z",
+     "rewards": [
+      {
+       "name": "1 Hour Reward",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ed7bd314-f350-44f5-883b-6fac9243cb7b.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "933a0ac5-a9f1-4deb-bfeb-93cce4b315ff",
+   "name": "[TW] Streaming Class",
+   "status": "ACTIVE",
+   "startAt": "2026-12-16T23:00:00Z",
+   "endAt": "2027-01-13T18:59:59.999Z",
+   "description": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/b7ccda97-245e-4fc9-9210-2a0ece307f09.png",
+   "detailsURL": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
+   "linkURL": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
+   "owner": "Pearl Abyss",
+   "game": {
+    "id": "386821",
+    "name": "Black Desert",
+    "slug": "black-desert",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/386821_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-black-desert"
+   },
+   "channels": [
+    "cadmiumsheep"
+   ],
+   "channelCount": 1,
+   "drops": [
+    {
+     "name": "1 Hour",
+     "minutes": 60,
+     "startAt": "2026-12-16T23:00:00Z",
+     "endAt": "2027-01-13T18:59:59.999Z",
+     "rewards": [
+      {
+       "name": "1 Hour Reward",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6204a78c-7ea6-4cd9-8e6f-d93dbd0641d0.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3d57c125-7a09-4820-b8c4-9956edcb759f",
+   "name": "[TW] Streaming Class",
+   "status": "ACTIVE",
+   "startAt": "2026-12-16T23:00:00Z",
+   "endAt": "2027-01-13T18:59:59.999Z",
+   "description": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/fbd76bbd-bea7-4a42-a691-07da93569e58.png",
+   "detailsURL": "https://blackdesert.pearlabyss.com/TW/zh-tw/News/Notice/Detail?_boardNo=34933",
+   "linkURL": "https://blackdesert.pearlabyss.com/Console/Intro/twitchDrops",
+   "owner": "Pearl Abyss",
+   "game": {
+    "id": "386821",
+    "name": "Black Desert",
+    "slug": "black-desert",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/386821_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-black-desert"
+   },
+   "channels": [
+    "moe21189645"
+   ],
+   "channelCount": 1,
+   "drops": [
+    {
+     "name": "1 Hour",
+     "minutes": 60,
+     "startAt": "2026-12-16T23:00:00Z",
+     "endAt": "2027-01-13T18:59:59.999Z",
+     "rewards": [
+      {
+       "name": "1 Hour Reward",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/3fa8808f-527b-4917-90f1-05013f787f17.png"
       }
      ]
     }
