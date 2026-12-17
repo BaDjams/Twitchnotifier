@@ -1,182 +1,11 @@
 {
- "updatedAt": "2026-12-17T00:52:55Z",
+ "updatedAt": "2026-12-17T07:08:19Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
   "newGames": "twitchnotifier-dz7n7k-nouveaux-jeux"
  },
  "campaigns": [
-  {
-   "id": "d313a7c5-328e-4457-a3b9-c5497241e3fa",
-   "name": "December Drops ",
-   "status": "ACTIVE",
-   "startAt": "2026-12-16T22:34:23Z",
-   "endAt": "2026-12-17T01:29:59.999Z",
-   "description": "Coryphaeus Winter Drops",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/76814b53-0009-4f11-8541-9bc29b92623b.png",
-   "detailsURL": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
-   "linkURL": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
-   "owner": "Coryphaeus Corp",
-   "game": {
-    "id": "707002701",
-    "name": "Coryphaeus Championships",
-    "slug": "coryphaeus-championships",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/707002701_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-coryphaeus-championships"
-   },
-   "channels": [
-    "coryphaeuschampionships"
-   ],
-   "channelCount": 1,
-   "drops": [
-    {
-     "name": "c",
-     "minutes": 60,
-     "startAt": "2026-12-16T22:34:23Z",
-     "endAt": "2026-12-17T01:29:59.999Z",
-     "rewards": [
-      {
-       "name": "💰 500 C-Coins ",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/08aec75b-fc8a-4460-8929-1a9f49a0ad0c.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "5240306f-ea7f-4b66-94a6-f0069666092b",
-   "name": "MCS Pro League Playoffs",
-   "status": "ACTIVE",
-   "startAt": "2026-12-16T23:00:00Z",
-   "endAt": "2026-12-17T02:59:59.999Z",
-   "description": "Tune into the MCS Pro League Playoffs to earn a Super Token Pack.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/16bc9c84-eb27-4c92-97ad-e889b674339a.png",
-   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
-   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
-   "owner": "Electronic Arts",
-   "game": {
-    "id": "670138298",
-    "name": "Madden NFL 27",
-    "slug": "madden-nfl-27",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-madden-nfl-27"
-   },
-   "channels": [
-    "eamaddennfl",
-    "huddlegg"
-   ],
-   "channelCount": 2,
-   "drops": [
-    {
-     "name": "Twitch Pack",
-     "minutes": 15,
-     "startAt": "2026-12-16T23:00:00Z",
-     "endAt": "2026-12-17T02:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/97520efa-3fa2-48bf-9c14-bacc210fdad8.png"
-      }
-     ]
-    },
-    {
-     "name": "Twitch Pack",
-     "minutes": 30,
-     "startAt": "2026-12-16T23:00:00Z",
-     "endAt": "2026-12-17T02:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b79b3cc0-49d2-46f0-bf6f-059788ac4f1c.png"
-      }
-     ]
-    },
-    {
-     "name": "Twitch Pack",
-     "minutes": 60,
-     "startAt": "2026-12-16T23:00:00Z",
-     "endAt": "2026-12-17T02:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/afab013e-5277-42f9-9fa8-302f29a577bc.png"
-      }
-     ]
-    },
-    {
-     "name": "Super Token Pack",
-     "minutes": 90,
-     "startAt": "2026-12-16T23:00:00Z",
-     "endAt": "2026-12-17T02:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Super Token Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/4fd20877-896c-49cd-ba29-c14ce629a7a6.png"
-      }
-     ]
-    },
-    {
-     "name": "Twitch Pack",
-     "minutes": 120,
-     "startAt": "2026-12-16T23:00:00Z",
-     "endAt": "2026-12-17T02:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/1314a45f-cdbc-4fd0-a119-38d8f25b22db.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "bde5a305-5f0f-47eb-a3fe-469f71d64359",
-   "name": "The Girlies Cup ",
-   "status": "ACTIVE",
-   "startAt": "2026-12-16T16:00:00Z",
-   "endAt": "2026-12-17T03:59:59.999Z",
-   "description": "Watch The Girlies Cup for 30 minutes and claim the Command Executor Pickaxe!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/67f9da7a-5094-4ad5-be9c-201f255aff33.jpeg",
-   "detailsURL": "https://www.fortnite.com/twitch-drops",
-   "linkURL": "https://www.fortnite.com/twitch-drops",
-   "owner": "Epic Games",
-   "game": {
-    "id": "33214",
-    "name": "Fortnite",
-    "slug": "fortnite",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/33214-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-fortnite"
-   },
-   "channels": [
-    "yourboujeegal",
-    "snayzy",
-    "faxuty",
-    "loeya",
-    "aussieantics",
-    "clix",
-    "gorilon",
-    "ulusoka",
-    "fortnite",
-    "happyhappygal",
-    "amar",
-    "toxicblonde"
-   ],
-   "channelCount": 12,
-   "drops": [
-    {
-     "name": "Command Executor Pickaxe",
-     "minutes": 30,
-     "startAt": "2026-12-16T16:00:00Z",
-     "endAt": "2026-12-17T03:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Command Executor Pickaxe",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/5efdfb8d-4094-436a-9f58-eac46cea7b0d.jpeg"
-      }
-     ]
-    }
-   ]
-  },
   {
    "id": "91bc58de-9758-4b7b-a0dd-b994e91e09c1",
    "name": "Valkyrae VAL Tournament",
@@ -1882,6 +1711,53 @@
       {
        "name": "Twitch Reward Chest",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "712cd1c8-4ea9-4a93-9cfc-848c67feeefd",
+   "name": "Madden 27 ZC 12/17",
+   "status": "ACTIVE",
+   "startAt": "2026-12-17T05:00:00Z",
+   "endAt": "2026-12-18T04:59:59.999Z",
+   "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/04bf2fd4-fd21-42c4-8588-4bf413272bf7.png",
+   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
+   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
+   "owner": "Electronic Arts",
+   "game": {
+    "id": "670138298",
+    "name": "Madden NFL 27",
+    "slug": "madden-nfl-27",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-madden-nfl-27"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Madden Twitch Pack",
+     "minutes": 15,
+     "startAt": "2026-12-17T05:00:00Z",
+     "endAt": "2026-12-18T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Madden Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/2024cf60-06b8-4047-bca5-ed4e7ee1f82f.png"
+      }
+     ]
+    },
+    {
+     "name": "Madden Twitch Pack",
+     "minutes": 30,
+     "startAt": "2026-12-17T05:00:00Z",
+     "endAt": "2026-12-18T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Madden Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9c58b53c-81d3-4f0a-a66f-6869dd63f2ef.png"
       }
      ]
     }
@@ -6413,6 +6289,65 @@
    ]
   },
   {
+   "id": "d7f505ad-78c3-4b2a-8f8d-1c522162ff0c",
+   "name": "Every Day's a Gift",
+   "status": "ACTIVE",
+   "startAt": "2026-12-17T03:29:30Z",
+   "endAt": "2026-12-27T03:23:59.999Z",
+   "description": "Meow",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/d0b1c1e3-1f64-483b-b442-a968a78132ea.png",
+   "detailsURL": "https://cc42.net",
+   "linkURL": "https://cc42.net",
+   "owner": "Meowmind LLC",
+   "game": {
+    "id": "856072301",
+    "name": "Captain's Call",
+    "slug": "captains-call",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/856072301_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-captains-call"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "42 Gold",
+     "minutes": 60,
+     "startAt": "2026-12-17T03:29:30Z",
+     "endAt": "2026-12-27T03:23:59.999Z",
+     "rewards": [
+      {
+       "name": "42 Gold",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c5096ea4-abcf-46ec-8135-a4c978912e10.png"
+      }
+     ]
+    },
+    {
+     "name": "42 Potions",
+     "minutes": 240,
+     "startAt": "2026-12-17T03:29:30Z",
+     "endAt": "2026-12-27T03:23:59.999Z",
+     "rewards": [
+      {
+       "name": "42 Potions",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9308c2c4-1eb7-4838-bba1-2580c37d0776.png"
+      }
+     ]
+    },
+    {
+     "name": "24 Catnip",
+     "minutes": 900,
+     "startAt": "2026-12-17T03:29:30Z",
+     "endAt": "2026-12-27T03:23:59.999Z",
+     "rewards": [
+      {
+       "name": "24 Catnip",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/191390a0-4bdb-495f-ad69-adb2636e6674.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "45585eaf-3ad1-40f5-ad44-ee107f65958b",
    "name": "2026 Grand Finals IV",
    "status": "ACTIVE",
@@ -9205,6 +9140,41 @@
       {
        "name": "D&D Red Dragon Badge",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/339b001c-4e5b-41cf-a37a-9c1fdb97410c.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a428e28a-db1d-44ec-832e-768e98c54bf2",
+   "name": "Chijiko Badge",
+   "status": "ACTIVE",
+   "startAt": "2026-12-17T05:00:00Z",
+   "endAt": "2026-12-31T07:58:59.999Z",
+   "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Nioh 3 category during the 10th anniversary of the Nioh franchise!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/fe001341-9f28-4a11-9f3f-f4c61122353f.png",
+   "detailsURL": "https://help.twitch.tv/s/article/twitch-chat-badges-guide",
+   "linkURL": "https://www.twitch.tv/",
+   "owner": "Twitch Gaming",
+   "game": {
+    "id": "639699690",
+    "name": "Nioh 3",
+    "slug": "nioh-3",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/639699690_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-nioh-3"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Chijiko Badge",
+     "minutes": 0,
+     "startAt": "2026-12-17T05:00:00Z",
+     "endAt": "2026-12-31T07:58:59.999Z",
+     "rewards": [
+      {
+       "name": "Chijiko",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/7148a6e5-ac48-49ea-ae84-4c967759f870.png"
       }
      ]
     }
