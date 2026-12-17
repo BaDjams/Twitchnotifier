@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T14:35:00Z",
+ "updatedAt": "2026-12-17T19:17:04Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
@@ -7,484 +7,65 @@
  },
  "campaigns": [
   {
-   "id": "d2a5011f-aaa0-4d92-9ff7-d65ad3a4867e",
-   "name": "ようこそルミア島へ",
+   "id": "aed0f0e9-f298-40e3-bc67-925e556818eb",
+   "name": "WM 2026 ChS LB",
    "status": "ACTIVE",
-   "startAt": "2026-12-16T15:00:00Z",
-   "endAt": "2026-12-17T14:59:59.999Z",
-   "description": "https://twitch.playeternalreturn.com/",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/6ea8351c-f9df-4180-956d-74871f557dbd.png",
-   "detailsURL": "https://twitch.playeternalreturn.com/",
-   "linkURL": "https://twitch.playeternalreturn.com/",
-   "owner": "Nimble Neuron Games",
+   "startAt": "2026-12-17T17:00:00Z",
+   "endAt": "2026-12-17T19:29:59.999Z",
+   "description": "Watch Tanki Online eSports match livestreams and get Epic Keys in Tanki Online",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/289a78b9-ddec-4269-9794-7f5ea21c0da1.jpeg",
+   "detailsURL": "https://tankionline.com/",
+   "linkURL": "https://tankionline.com/play/",
+   "owner": "APL Publishing Ltd",
    "game": {
-    "id": "512864",
-    "name": "Eternal Return",
-    "slug": "eternal-return",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/512864_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-eternal-return"
+    "id": "417810",
+    "name": "Tanki Online",
+    "slug": "tanki-online",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/417810_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-tanki-online"
    },
    "channels": [
-    "yuhilolz",
-    "sendo_yuuhi",
-    "rikuruto1",
-    "eugeoja",
-    "heteeel",
-    "varvalian",
-    "tanukininja",
-    "alphaazur",
-    "day1lol",
-    "nesu_kun",
-    "kagura0mea",
-    "rainbrain",
-    "ceros127",
-    "ninja_inui",
-    "alfrea",
-    "kinapoppo",
-    "yutapongo",
-    "entych",
-    "kanegon1",
-    "evinmotv",
-    "zackraystream",
-    "zerost_s",
-    "takayaspecial"
+    "tankisport_ru",
+    "tankisport_en",
+    "tankisport_ru_2",
+    "tankisport_en_2"
    ],
-   "channelCount": 23,
-   "drops": [
-    {
-     "name": "DROPS TOKEN",
-     "minutes": 60,
-     "startAt": "2026-12-16T15:00:00Z",
-     "endAt": "2026-12-17T14:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Drops Token",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/247ed93a-a550-497f-9155-cb4ec0d5dfb4.png"
-      }
-     ]
-    },
-    {
-     "name": "DROPS TOKEN",
-     "minutes": 120,
-     "startAt": "2026-12-16T15:00:00Z",
-     "endAt": "2026-12-17T14:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Drops Token",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/247ed93a-a550-497f-9155-cb4ec0d5dfb4.png"
-      }
-     ]
-    },
-    {
-     "name": "DROPS TOKEN",
-     "minutes": 180,
-     "startAt": "2026-12-16T15:00:00Z",
-     "endAt": "2026-12-17T14:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Drops Token",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/247ed93a-a550-497f-9155-cb4ec0d5dfb4.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a77f69ca-70f9-4ab0-952f-168ea60cb68e",
-   "name": "TFD December Drops 1",
-   "status": "ACTIVE",
-   "startAt": "2026-12-11T05:00:00Z",
-   "endAt": "2026-12-17T14:59:59.999Z",
-   "description": "Don't just fight the Colossus. Be the Colossus🔥 The First Descendant's PvEvP battle \"Colosseum-A\" is live now! Tune in to our Twitch livestreams and earn exclusive Drops while you watch. Don't miss out on all the rewards waiting for you.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/3354ab22-0138-4769-810a-a081fbb4cb89.png",
-   "detailsURL": "https://tfd.nexon.com/ko/drops/twitch",
-   "linkURL": "https://tfd.nexon.com/ko/drops/twitch",
-   "owner": "Nexon",
-   "game": {
-    "id": "2104758320",
-    "name": "The First Descendant",
-    "slug": "the-first-descendant",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2104758320_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-the-first-descendant"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Descendant EXP Boost",
-     "minutes": 15,
-     "startAt": "2026-12-11T05:00:00Z",
-     "endAt": "2026-12-17T14:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Descendant EXP Boost",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/47f862d8-3cdd-45ed-a1f0-652e8c834fd5.png"
-      }
-     ]
-    },
-    {
-     "name": "Hair dye + Paints",
-     "minutes": 30,
-     "startAt": "2026-12-11T05:00:00Z",
-     "endAt": "2026-12-17T14:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Hair dye + Paints",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/3a2dc596-c5d2-461f-98c3-1228e44f1700.png"
-      }
-     ]
-    },
-    {
-     "name": "Research Acceleration",
-     "minutes": 60,
-     "startAt": "2026-12-11T05:00:00Z",
-     "endAt": "2026-12-17T14:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Research Acceleration",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a0eaef74-4463-4713-a310-21baa07a4e8d.png"
-      }
-     ]
-    },
-    {
-     "name": "Activator & Catalyst",
-     "minutes": 90,
-     "startAt": "2026-12-11T05:00:00Z",
-     "endAt": "2026-12-17T14:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Activator & Catalyst",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/724ce45b-c70c-4ad4-b599-2010e534c708.png"
-      }
-     ]
-    },
-    {
-     "name": "Descendant EX-P Serum",
-     "minutes": 120,
-     "startAt": "2026-12-11T05:00:00Z",
-     "endAt": "2026-12-17T14:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Descendant EX-P Serum",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/2d6fb097-3cf4-41cd-8734-8846d417757e.png"
-      }
-     ]
-    },
-    {
-     "name": "Transcendent Weapon Acquisition Boost",
-     "minutes": 150,
-     "startAt": "2026-12-11T05:00:00Z",
-     "endAt": "2026-12-17T14:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Acquisition Boost",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/db2ae419-2d4f-4a9a-9668-5368228abe0e.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "08d48067-d109-4aad-a5ff-d007a5c89d93",
-   "name": "Hold The Point day 6",
-   "status": "ACTIVE",
-   "startAt": "2026-12-16T15:00:00Z",
-   "endAt": "2026-12-17T14:59:59.999Z",
-   "description": "From December 11 to 18, teams of Escape from Tarkov streamers will hold the point against waves of Scavs and Boss attacks. With every wave, the difficulty and intensity of the firefights will ramp up — the team that holds out the longest wins. Twitch Drops rewards will be available on the participants' streams. And as part of Winter Twitch Rewards, our exclusive badge awaits you on any stream in the Escape from Tarkov category through December 25!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/038408a2-ea28-4348-ac9d-c72ca0536eb4.png",
-   "detailsURL": "https://www.escapefromtarkov.com/news/id/424",
-   "linkURL": "https://www.escapefromtarkov.com/profile",
-   "owner": "Battlestate Games",
-   "game": {
-    "id": "491931",
-    "name": "Escape from Tarkov",
-    "slug": "escape-from-tarkov",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/491931_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-escape-from-tarkov"
-   },
-   "channels": [
-    "lokisans4",
-    "desmondpilak",
-    "maniti_ttv",
-    "the_terp",
-    "diegaoh",
-    "undead",
-    "mitsubaxxx_ttv",
-    "2thy",
-    "kossassin1",
-    "furl3x",
-    "pomera_2an",
-    "diadia_zhenia",
-    "ttvterryy",
-    "professorsnott",
-    "utitxn",
-    "xxd1llyxx",
-    "fullkamen",
-    "afkaylla",
-    "wywybaka",
-    "mrbubblyttv",
-    "banzai__51",
-    "solnc3p3k",
-    "goosefrogstudio",
-    "fademan_tv",
-    "thebigmqn",
-    "tumunegi",
-    "borodatos_tv",
-    "kapi_tun",
-    "chillrate",
-    "kuper13ttv",
-    "kvlrtv",
-    "generaltomo",
-    "vakutagin2015",
-    "shiogi_ttv",
-    "itrollyou21",
-    "kroshkaenot_1",
-    "pestily",
-    "ahetog",
-    "kmac_tv",
-    "baglunchhh",
-    "tuxuuttv",
-    "painmoomoo",
-    "ariaarmoryyt",
-    "apache_089",
-    "sharap",
-    "kylekombat",
-    "sebbylicious",
-    "mrken_seikimaru",
-    "33blunts_",
-    "d3rd1ng0",
-    "sniper0301",
-    "chilliophillio",
-    "dafefuse",
-    "craulik",
-    "papa__big",
-    "xhalfpsx",
-    "rita_chikorita",
-    "kyoutansanx",
-    "cat_man_44",
-    "vetolx",
-    "sefthesherpie",
-    "jacobword9002",
-    "imvunam",
-    "smiiill",
-    "ilia_iron",
-    "waibii",
-    "han44fps",
-    "whinirr",
-    "sniperqueen_x",
-    "mortakkw",
-    "turkeytac",
-    "daginge98",
-    "habu71vt",
-    "bezbashka",
-    "nemobalker",
-    "driimy",
-    "liu_9807",
-    "korben_wires",
-    "dahmien7",
-    "lizamilande",
-    "nagakuki_",
-    "sbeu_danilich",
-    "beerers",
-    "thesorrysniper",
-    "appa1usa_ex",
-    "reign_ggz",
-    "heckeryo",
-    "satouanime",
-    "gregusgrinch",
-    "manzoten_",
-    "skyebud",
-    "shmogols",
-    "willerz",
-    "berk94",
-    "plant_lamp",
-    "bassan916",
-    "cartonka_52",
-    "buancus",
-    "yurizekx",
-    "trey24k"
-   ],
-   "channelCount": 1043,
+   "channelCount": 4,
    "drops": [
     {
      "name": "Drop 1",
-     "minutes": 60,
-     "startAt": "2026-12-16T15:00:00Z",
-     "endAt": "2026-12-17T14:59:59.999Z",
+     "minutes": 30,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-17T19:29:59.999Z",
      "rewards": [
       {
-       "name": "Common",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8d143014-be88-4110-9e6a-325ac8e54d7d.png"
+       "name": "Epic Key",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e7e439fb-4418-4b0e-8d06-2f0390149f18.png"
       }
      ]
     },
     {
      "name": "Drop 2",
-     "minutes": 120,
-     "startAt": "2026-12-16T15:00:00Z",
-     "endAt": "2026-12-17T14:59:59.999Z",
+     "minutes": 60,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-17T19:29:59.999Z",
      "rewards": [
       {
-       "name": "Rare",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/83014c7d-39c2-473f-9ebf-a72112378910.png"
-      }
-     ]
-    },
-    {
-     "name": "Drop 3",
-     "minutes": 180,
-     "startAt": "2026-12-16T15:00:00Z",
-     "endAt": "2026-12-17T14:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Common",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/2bceae95-44cc-4e21-9eee-8836ca3d5df9.png"
-      }
-     ]
-    },
-    {
-     "name": "Drop 4",
-     "minutes": 240,
-     "startAt": "2026-12-16T15:00:00Z",
-     "endAt": "2026-12-17T14:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Rare",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/54ee4cd3-099a-4e36-8430-7edd01e562ac.png"
-      }
-     ]
-    },
-    {
-     "name": "Drop 5",
-     "minutes": 300,
-     "startAt": "2026-12-16T15:00:00Z",
-     "endAt": "2026-12-17T14:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Legendary",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/5f0504d0-606e-4c74-8183-a08d774273d0.png"
-      }
-     ]
-    },
-    {
-     "name": "Drop 6",
-     "minutes": 360,
-     "startAt": "2026-12-16T15:00:00Z",
-     "endAt": "2026-12-17T14:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Common",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/dc58da62-21f9-4c1b-a8b2-2c0f84c473c3.png"
-      }
-     ]
-    },
-    {
-     "name": "Drop 7",
-     "minutes": 420,
-     "startAt": "2026-12-16T15:00:00Z",
-     "endAt": "2026-12-17T14:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Rare",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/5875e3cf-6b06-4525-aa30-70d41682133a.png"
-      }
-     ]
-    },
-    {
-     "name": "Drop 8",
-     "minutes": 480,
-     "startAt": "2026-12-16T15:00:00Z",
-     "endAt": "2026-12-17T14:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Common",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/fa5fc8f8-c15d-4760-850d-263e759f404e.png"
-      }
-     ]
-    },
-    {
-     "name": "Drop 9",
-     "minutes": 540,
-     "startAt": "2026-12-16T15:00:00Z",
-     "endAt": "2026-12-17T14:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Legendary",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/21f3503a-770c-4589-9543-37c87b3d8ca8.png"
+       "name": "Epic Key",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e7e439fb-4418-4b0e-8d06-2f0390149f18.png"
       }
      ]
     }
    ]
   },
   {
-   "id": "bc4f6753-1b90-493a-8b1f-1fc123d26f0b",
-   "name": "Winter Drops - MFG",
-   "status": "ACTIVE",
-   "startAt": "2026-12-16T13:00:00Z",
-   "endAt": "2026-12-17T14:59:59.999Z",
-   "description": "Watch Gray Zone Warfare’s Operation: Jingle Shells event live on Twitch and earn exclusive Drops along the way.   Even Lamang deserves a little Christmas cheer! From December 16, 2026, to January 5, 2027, we're bringing some festive fun to the island, and what better way to celebrate than by bringing the entire GZW community together?",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/default.png",
-   "detailsURL": "https://twitch.grayzonewarfare.com",
-   "linkURL": "https://twitch.grayzonewarfare.com",
-   "owner": "MADFINGER Games",
-   "game": {
-    "id": "2106425216",
-    "name": "Gray Zone Warfare",
-    "slug": "gray-zone-warfare",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2106425216_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-gray-zone-warfare"
-   },
-   "channels": [
-    "grayzonewarfare"
-   ],
-   "channelCount": 1,
-   "drops": [
-    {
-     "name": "Hideout Pack",
-     "minutes": 30,
-     "startAt": "2026-12-16T13:00:00Z",
-     "endAt": "2026-12-17T14:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Electrical Parts",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/75f61d7b-ff9d-446d-8c14-ce8ddb8e4c1e.jpeg"
-      },
-      {
-       "name": "Mechanical Parts",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/28848f43-29e6-4fc4-ad22-5f3dc2029f26.jpeg"
-      },
-      {
-       "name": "Plumbing Parts",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9efa6e91-c62b-49e0-969f-9697c2fb32c9.jpeg"
-      },
-      {
-       "name": "Opium Gum",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/3b6e9ebc-2507-4509-9fe6-ef6f92015ace.jpeg"
-      }
-     ]
-    },
-    {
-     "name": "MFG Tactical T-Shirt",
-     "minutes": 45,
-     "startAt": "2026-12-16T13:00:00Z",
-     "endAt": "2026-12-17T14:59:59.999Z",
-     "rewards": [
-      {
-       "name": "MFG Tactical T-shirt",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/7eacbd9b-6258-4579-88ad-9f97310eadac.jpeg"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "b2a3a282-ef7e-4891-915c-f9ce0c17811c",
+   "id": "23affffd-cae4-4b14-b3b6-cb4aec483477",
    "name": "December Drops ",
    "status": "ACTIVE",
-   "startAt": "2026-12-17T13:00:00Z",
-   "endAt": "2026-12-17T16:59:59.999Z",
+   "startAt": "2026-12-17T17:00:00Z",
+   "endAt": "2026-12-17T20:29:59.999Z",
    "description": "Coryphaeus Winter Drops",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/9b2c6c38-fd1a-43d9-b3cf-c7f09fafeeb5.png",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/6724d9ca-5225-4192-a302-2485ff92a2d3.png",
    "detailsURL": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
    "linkURL": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
    "owner": "Coryphaeus Corp",
@@ -503,439 +84,12 @@
     {
      "name": "c",
      "minutes": 90,
-     "startAt": "2026-12-17T13:00:00Z",
-     "endAt": "2026-12-17T16:59:59.999Z",
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-17T20:29:59.999Z",
      "rewards": [
       {
        "name": "💰 500 C-Coins ",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/08aec75b-fc8a-4460-8929-1a9f49a0ad0c.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "73485f99-985e-42d4-9779-664486d0bdda",
-   "name": "Emberveil Gifts: Day 2",
-   "status": "ACTIVE",
-   "startAt": "2026-12-16T17:00:00Z",
-   "endAt": "2026-12-17T16:59:59.999Z",
-   "description": "Celebrate the holidays with RavenQuest! Tune in to your favorite RavenQuest streamers, enjoy the festive spirit, and earn special Christmas gifts just by watching!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/c6451652-0e94-432a-89d9-1f6d3045ce4c.png",
-   "detailsURL": "https://ravenquest.io/myaccount/twitch",
-   "linkURL": "https://ravenquest.io/myaccount/twitch",
-   "owner": "Tavernlight Games",
-   "game": {
-    "id": "608663369",
-    "name": "RavenQuest",
-    "slug": "ravenquest",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/608663369_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-ravenquest"
-   },
-   "channels": [
-    "nseioqprzyjazny",
-    "churiyuri",
-    "ali3nisa",
-    "zrakcin",
-    "compastrimer",
-    "xhigaox",
-    "kalladya94",
-    "ewertonmcz12",
-    "ranausman3",
-    "phartikus",
-    "pontstv",
-    "happyf33t",
-    "luuu",
-    "arcroyaltv",
-    "cecatommo",
-    "guido8bits",
-    "salahat96",
-    "ogabreue",
-    "crypticfolly",
-    "airbefore",
-    "manavgamer001",
-    "arcanistfelix",
-    "schawkey",
-    "lordkyoma",
-    "cortiness",
-    "mustangatv",
-    "tomperereco",
-    "ferrari_fire",
-    "3vontv",
-    "quadrellsart",
-    "tuzaopxg",
-    "hellsoul231",
-    "sacrificeguardian",
-    "pazket",
-    "gabberbeast",
-    "jmeyerphotos",
-    "smirnokk",
-    "rakou1221",
-    "celu777",
-    "kibiim",
-    "belamartiins",
-    "swecookie",
-    "feriisaac",
-    "madurj1",
-    "japonlivetv",
-    "giancarlopt",
-    "vulcan_s650",
-    "bremdinhaa",
-    "felipeteixeira97",
-    "loyiel_gaming",
-    "sonofkaumon",
-    "thejacksonb",
-    "xxamego",
-    "nicotinacat",
-    "darkniano",
-    "rushitv",
-    "p0ssato",
-    "severusrox",
-    "toastedwaffle88",
-    "rtk_mackenzie",
-    "tsukaze",
-    "co0dinaldo",
-    "luciducy1",
-    "mark_martinsbr",
-    "valkyria_d1",
-    "xbunnyxmeowx",
-    "og_shaski",
-    "xtronner",
-    "abak",
-    "yokai_nix",
-    "jamesonxy",
-    "anubora",
-    "vetronixxx",
-    "capta1nclawow",
-    "cristhophervl",
-    "adr_warlord",
-    "zerberverse",
-    "imleosz",
-    "bitverse_andy",
-    "jybrael",
-    "jengibrel",
-    "krecaconk",
-    "yagodnft",
-    "caponecryptonft",
-    "portogatube",
-    "mkakaroto",
-    "leticiamoia",
-    "juanito_reis",
-    "viterapara"
-   ],
-   "channelCount": 89,
-   "drops": [
-    {
-     "name": "Christmas Gift Box",
-     "minutes": 60,
-     "startAt": "2026-12-16T17:00:00Z",
-     "endAt": "2026-12-17T16:59:59.999Z",
-     "rewards": [
-      {
-       "name": "3x Christmas Gift Box",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/606df549-794d-4019-8aa7-4fb7849f9277.png"
-      }
-     ]
-    },
-    {
-     "name": "Christmas Gift Box",
-     "minutes": 120,
-     "startAt": "2026-12-16T17:00:00Z",
-     "endAt": "2026-12-17T16:59:59.999Z",
-     "rewards": [
-      {
-       "name": "3x Christmas Gift Box",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/606df549-794d-4019-8aa7-4fb7849f9277.png"
-      }
-     ]
-    },
-    {
-     "name": "Christmas Gift Box",
-     "minutes": 180,
-     "startAt": "2026-12-16T17:00:00Z",
-     "endAt": "2026-12-17T16:59:59.999Z",
-     "rewards": [
-      {
-       "name": "3x Christmas Gift Box",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/606df549-794d-4019-8aa7-4fb7849f9277.png"
-      }
-     ]
-    },
-    {
-     "name": "Christmas Gift Box",
-     "minutes": 240,
-     "startAt": "2026-12-16T17:00:00Z",
-     "endAt": "2026-12-17T16:59:59.999Z",
-     "rewards": [
-      {
-       "name": "3x Christmas Gift Box",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/606df549-794d-4019-8aa7-4fb7849f9277.png"
-      }
-     ]
-    },
-    {
-     "name": "Christmas Gift Box",
-     "minutes": 300,
-     "startAt": "2026-12-16T17:00:00Z",
-     "endAt": "2026-12-17T16:59:59.999Z",
-     "rewards": [
-      {
-       "name": "3x Christmas Gift Box",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/606df549-794d-4019-8aa7-4fb7849f9277.png"
-      }
-     ]
-    },
-    {
-     "name": "Christmas Gift Box",
-     "minutes": 360,
-     "startAt": "2026-12-16T17:00:00Z",
-     "endAt": "2026-12-17T16:59:59.999Z",
-     "rewards": [
-      {
-       "name": "3x Christmas Gift Box",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/606df549-794d-4019-8aa7-4fb7849f9277.png"
-      }
-     ]
-    },
-    {
-     "name": "Christmas Gift Box",
-     "minutes": 420,
-     "startAt": "2026-12-16T17:00:00Z",
-     "endAt": "2026-12-17T16:59:59.999Z",
-     "rewards": [
-      {
-       "name": "3x Christmas Gift Box",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/606df549-794d-4019-8aa7-4fb7849f9277.png"
-      }
-     ]
-    },
-    {
-     "name": "Christmas Gift Box",
-     "minutes": 480,
-     "startAt": "2026-12-16T17:00:00Z",
-     "endAt": "2026-12-17T16:59:59.999Z",
-     "rewards": [
-      {
-       "name": "3x Christmas Gift Box",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/606df549-794d-4019-8aa7-4fb7849f9277.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "057eb288-e6e4-42eb-8dd7-cb663deff89f",
-   "name": "Update 15.11 Drop: Week 2",
-   "status": "ACTIVE",
-   "startAt": "2026-12-10T17:00:00Z",
-   "endAt": "2026-12-17T16:59:59.999Z",
-   "description": "Sharks are older than trees. The earliest sharks showed up about 450 million years ago. The first true trees didn't appear until roughly 385 million years ago, so sharks were swimming the oceans for tens of millions of years before any forest existed on land. They've since outlasted several mass extinctions, including the one that wiped out the dinosaurs.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/9b444309-6e82-4a11-9ead-94d67f2e8a3d.png",
-   "detailsURL": "https://worldofwarships.com/en/news/community/community-drops-december-26/",
-   "linkURL": "https://wargaming.net/personal/",
-   "owner": "Wargaming",
-   "game": {
-    "id": "32502",
-    "name": "World of Warships",
-    "slug": "world-of-warships",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/32502_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-world-of-warships"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Update 15.11 Mission #2",
-     "minutes": 90,
-     "startAt": "2026-12-10T17:00:00Z",
-     "endAt": "2026-12-17T16:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Update 15.11 Mission #2",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/033c8cb0-ccbf-44ea-85f0-92a7ccc0fd5d.png"
-      }
-     ]
-    },
-    {
-     "name": "Twitch Container 15.11 week #2",
-     "minutes": 180,
-     "startAt": "2026-12-10T17:00:00Z",
-     "endAt": "2026-12-17T16:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Container 15.11",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a27bb8c9-2f71-4784-b9d1-ac8da9f6b573.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "788ffc90-8059-41c9-b8a3-92470c5841c6",
-   "name": "Mobile Drop 251",
-   "status": "ACTIVE",
-   "startAt": "2026-12-16T17:59:00Z",
-   "endAt": "2026-12-17T17:56:59.999Z",
-   "description": "Twitch’e özel Rise Online Mobile Twitch Ödülleri elde etmek için talimatları tamamlayın.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/30ec13a2-043a-47fe-8755-cd55f7f9a14d.png",
-   "detailsURL": "https://mobile.riseonlineworld.com/usercp?do=twitch",
-   "linkURL": "https://mobile.riseonlineworld.com/usercp?do=twitch",
-   "owner": "Roko Game Studios",
-   "game": {
-    "id": "516588",
-    "name": "Rise Online World",
-    "slug": "rise-online",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/516588_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-rise-online"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Mobile Drop 251",
-     "minutes": 240,
-     "startAt": "2026-12-16T17:59:00Z",
-     "endAt": "2026-12-17T17:56:59.999Z",
-     "rewards": [
-      {
-       "name": "Regalia of Awakening",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e392028b-6942-49be-b212-714cdf476b4e.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "c58d9cd6-ad43-4108-872c-609c17a339e0",
-   "name": "ROW Drop 680",
-   "status": "ACTIVE",
-   "startAt": "2026-12-16T17:59:00Z",
-   "endAt": "2026-12-17T17:56:59.999Z",
-   "description": "Twitch’e özel Rise Online World Twitch Ödülleri elde etmek için talimatları tamamlayın.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/9f90536d-b2b0-429c-9cbc-728f3a5ad292.png",
-   "detailsURL": "https://www.riseonlineworld.com/usercp?do=twitch",
-   "linkURL": "https://www.riseonlineworld.com/usercp?do=twitch",
-   "owner": "Roko Game Studios",
-   "game": {
-    "id": "516588",
-    "name": "Rise Online World",
-    "slug": "rise-online",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/516588_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-rise-online"
-   },
-   "channels": [
-    "lunatic35",
-    "kimbuosmanlii",
-    "rionli",
-    "reaskoray",
-    "bybolga",
-    "ischweinsteigeri",
-    "eneswarleon",
-    "marlatv",
-    "iiqbe",
-    "tdalgasi",
-    "hasanincee53",
-    "b_cakan",
-    "ozgur",
-    "bahadirakman",
-    "3enpl",
-    "mesutaktas",
-    "sameth_74",
-    "pwnage",
-    "fire55x",
-    "maadjaay",
-    "nottingham",
-    "seslibilgilertr",
-    "fierroby",
-    "xchainwarden",
-    "sweitch",
-    "xcazablanka06",
-    "dunya",
-    "xistiklalx",
-    "yaheljr",
-    "quietalpha",
-    "bloodydaggerselite",
-    "gameparodi",
-    "xegeberkx",
-    "reisbozo",
-    "uc4ronline",
-    "ratsbanee",
-    "salityandruil",
-    "kayagillerrr",
-    "xdreich",
-    "izeq361",
-    "xzachariell",
-    "xbekoo8",
-    "anlcnsz060",
-    "mrsakal24",
-    "hytronn",
-    "thierrymuqlerr",
-    "xkarayaman",
-    "explosiontw",
-    "emporioarmanl",
-    "tunsx",
-    "hanimagaa",
-    "kb7exe",
-    "hweikerem",
-    "xkatre1matem",
-    "handler06",
-    "celtasmucoria",
-    "beytullahkozar",
-    "wwsero",
-    "xdumanizi",
-    "ninataless",
-    "chukubuk",
-    "xsandoria",
-    "killforyouu",
-    "safakwashere",
-    "hedvein",
-    "xceyki",
-    "jemsnow",
-    "bagasangun",
-    "imyaizen",
-    "wondergaard",
-    "yasomuohanim",
-    "hexapodus",
-    "elgunx",
-    "actezcan",
-    "adv3nn",
-    "kalasnjikooov",
-    "ogedaygirisken",
-    "gkutlak",
-    "timurlengx",
-    "fissfis",
-    "benundis",
-    "fatihmanav",
-    "phaldorian",
-    "nazdarovia",
-    "poinemaia",
-    "noktadll",
-    "rrealplayer",
-    "fastskillz",
-    "imalkoc",
-    "kleew4k",
-    "melibon",
-    "xschizoooooo",
-    "gheeooo",
-    "thanos_tw",
-    "wayofgame",
-    "bludemre",
-    "heathertr",
-    "turkogluu",
-    "ju1zzt",
-    "noblesoul06"
-   ],
-   "channelCount": 193,
-   "drops": [
-    {
-     "name": "ROW Drop 680",
-     "minutes": 240,
-     "startAt": "2026-12-16T17:59:00Z",
-     "endAt": "2026-12-17T17:56:59.999Z",
-     "rewards": [
-      {
-       "name": "Red Ribbon Cloak",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d8e7bfa0-04c5-4ab1-8d8b-9a92aaad1fc6.png"
       }
      ]
     }
@@ -1296,6 +450,96 @@
       {
        "name": "Madden Twitch Pack",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9c58b53c-81d3-4f0a-a66f-6869dd63f2ef.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b5f882f8-9c45-44bd-b520-24868576e91c",
+   "name": "Streamer rumble Day1",
+   "status": "ACTIVE",
+   "startAt": "2026-12-17T19:00:00Z",
+   "endAt": "2026-12-18T07:59:59.999Z",
+   "description": "NICKMERCS, summit1g, iiTzTimmy, cloakzy, HutchMF and Gingy are stepping up as captains in Delta Force Streamer Rumble. Watch them bid for teammates in a live player auction, build their dream squads and battle for up to $50,000 in cash prizes.  \nSix teams. Four rounds. One title. Will the captains spend big on their dream teammates, or save draft coins to get first pick of the tactical cards? Catch the live draft, then watch those cards turn the tide in the Finals.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/b000ed4a-2a9f-4116-b2fc-972ffdd3f122.png",
+   "detailsURL": "https://www.playdeltaforce.com/act/twitchdrops/index.html",
+   "linkURL": "https://www.playdeltaforce.com/act/twitchdrops/index.html",
+   "owner": "Level Infinite",
+   "game": {
+    "id": "1282866981",
+    "name": "Delta Force",
+    "slug": "delta-force-hawk-ops",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1282866981_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-delta-force-hawk-ops"
+   },
+   "channels": [
+    "cneytas",
+    "precision",
+    "nickmercs",
+    "equalplays",
+    "hutchmf",
+    "gorilla",
+    "sammymedows",
+    "farmerlucas",
+    "siingsong",
+    "summit1g",
+    "muomuo",
+    "iitztimmy",
+    "zzzslept_",
+    "mendo",
+    "zapokk",
+    "cloakzy",
+    "roguepringle",
+    "gingy"
+   ],
+   "channelCount": 18,
+   "drops": [
+    {
+     "name": "Armament Voucher",
+     "minutes": 15,
+     "startAt": "2026-12-17T19:00:00Z",
+     "endAt": "2026-12-18T07:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Armament Voucher",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0607ccff-2418-4d85-ac13-40b2e741ef2e.png"
+      }
+     ]
+    },
+    {
+     "name": "Ops Challenge Supply Pack",
+     "minutes": 30,
+     "startAt": "2026-12-17T19:00:00Z",
+     "endAt": "2026-12-18T07:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Ops Challenge Supply Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/4cacb755-d99c-4147-a848-040b9d2c7101.png"
+      }
+     ]
+    },
+    {
+     "name": "Standard Gear Ticket",
+     "minutes": 45,
+     "startAt": "2026-12-17T19:00:00Z",
+     "endAt": "2026-12-18T07:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Standard Gear Ticket",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c434d7d9-b8d3-40a7-943d-1e5f8d2c13f0.png"
+      }
+     ]
+    },
+    {
+     "name": "Avatar - Feast Mode",
+     "minutes": 60,
+     "startAt": "2026-12-17T19:00:00Z",
+     "endAt": "2026-12-18T07:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Avatar - Feast Mode",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/50353eaf-ad22-4e2e-81f0-834257790dab.png"
       }
      ]
     }
@@ -1853,6 +1097,238 @@
    ]
   },
   {
+   "id": "ed041242-7f68-4387-9dbf-6cffccfb3d85",
+   "name": "Hold The Point day 7",
+   "status": "ACTIVE",
+   "startAt": "2026-12-17T15:00:00Z",
+   "endAt": "2026-12-18T14:59:59.999Z",
+   "description": "Today is the final day! Escape from Tarkov streamers will hold the point against waves of Scavs and Boss attacks. With every wave, the difficulty and intensity of the firefights will ramp up — the team that holds out the longest wins. Twitch Drops rewards will be available on the participants' streams. And as part of Winter Twitch Rewards, our exclusive badge awaits you on any stream in the Escape from Tarkov category through December 25!\n",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/3c8b7104-7231-4792-8eaa-635b591e3cda.png",
+   "detailsURL": "https://www.escapefromtarkov.com/news/id/424",
+   "linkURL": "https://www.escapefromtarkov.com/profile",
+   "owner": "Battlestate Games",
+   "game": {
+    "id": "491931",
+    "name": "Escape from Tarkov",
+    "slug": "escape-from-tarkov",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/491931_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-escape-from-tarkov"
+   },
+   "channels": [
+    "lokisans4",
+    "sunburntsally",
+    "desmondpilak",
+    "maniti_ttv",
+    "the_terp",
+    "diegaoh",
+    "undead",
+    "mitsubaxxx_ttv",
+    "2thy",
+    "kossassin1",
+    "furl3x",
+    "pomera_2an",
+    "diadia_zhenia",
+    "ttvterryy",
+    "professorsnott",
+    "utitxn",
+    "xxd1llyxx",
+    "fullkamen",
+    "afkaylla",
+    "wywybaka",
+    "mrbubblyttv",
+    "banzai__51",
+    "solnc3p3k",
+    "goosefrogstudio",
+    "fademan_tv",
+    "thebigmqn",
+    "tumunegi",
+    "borodatos_tv",
+    "kapi_tun",
+    "chillrate",
+    "kuper13ttv",
+    "kvlrtv",
+    "generaltomo",
+    "vakutagin2015",
+    "shiogi_ttv",
+    "itrollyou21",
+    "kroshkaenot_1",
+    "pestily",
+    "ahetog",
+    "kmac_tv",
+    "baglunchhh",
+    "tuxuuttv",
+    "painmoomoo",
+    "ariaarmoryyt",
+    "apache_089",
+    "sharap",
+    "kylekombat",
+    "sebbylicious",
+    "mrken_seikimaru",
+    "yanchi245",
+    "33blunts_",
+    "d3rd1ng0",
+    "sniper0301",
+    "chilliophillio",
+    "dafefuse",
+    "craulik",
+    "papa__big",
+    "xhalfpsx",
+    "rita_chikorita",
+    "kyoutansanx",
+    "cat_man_44",
+    "vetolx",
+    "sefthesherpie",
+    "jacobword9002",
+    "imvunam",
+    "smiiill",
+    "ilia_iron",
+    "waibii",
+    "han44fps",
+    "whinirr",
+    "sniperqueen_x",
+    "mortakkw",
+    "turkeytac",
+    "daginge98",
+    "habu71vt",
+    "bezbashka",
+    "nemobalker",
+    "driimy",
+    "17lukaluka",
+    "liu_9807",
+    "korben_wires",
+    "dahmien7",
+    "lizamilande",
+    "nagakuki_",
+    "sbeu_danilich",
+    "beerers",
+    "thesorrysniper",
+    "appa1usa_ex",
+    "reign_ggz",
+    "heckeryo",
+    "satouanime",
+    "gregusgrinch",
+    "manzoten_",
+    "skyebud",
+    "shmogols",
+    "phatpanda187",
+    "willerz",
+    "berk94",
+    "plant_lamp",
+    "bassan916"
+   ],
+   "channelCount": 1093,
+   "drops": [
+    {
+     "name": "Drop 1",
+     "minutes": 60,
+     "startAt": "2026-12-17T15:00:00Z",
+     "endAt": "2026-12-18T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Common",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0e750037-cb85-4989-86ed-870d021cb014.png"
+      }
+     ]
+    },
+    {
+     "name": "Dropp 2",
+     "minutes": 120,
+     "startAt": "2026-12-17T15:00:00Z",
+     "endAt": "2026-12-18T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Rare",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/7929240b-edd2-4550-9f47-5cd8ba94a5d9.png"
+      }
+     ]
+    },
+    {
+     "name": "Drop 3",
+     "minutes": 180,
+     "startAt": "2026-12-17T15:00:00Z",
+     "endAt": "2026-12-18T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Common",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c910909d-6c17-402b-9706-f8e12897b761.png"
+      }
+     ]
+    },
+    {
+     "name": "Drop 4",
+     "minutes": 240,
+     "startAt": "2026-12-17T15:00:00Z",
+     "endAt": "2026-12-18T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Rare",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b60d3a64-e3c5-4084-8e27-f68c134fd9ae.png"
+      }
+     ]
+    },
+    {
+     "name": "Drop 5",
+     "minutes": 300,
+     "startAt": "2026-12-17T15:00:00Z",
+     "endAt": "2026-12-18T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Legendary",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/94d6e182-6a7f-48af-8f92-ccc26e16c0a9.png"
+      }
+     ]
+    },
+    {
+     "name": "Drop 6",
+     "minutes": 360,
+     "startAt": "2026-12-17T15:00:00Z",
+     "endAt": "2026-12-18T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Common",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8c64ce2d-2b47-4681-b095-1a825050f603.png"
+      }
+     ]
+    },
+    {
+     "name": "Drop 7",
+     "minutes": 420,
+     "startAt": "2026-12-17T15:00:00Z",
+     "endAt": "2026-12-18T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Rare",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/09c6a46a-9812-40c6-afa2-53a2e3998988.png"
+      }
+     ]
+    },
+    {
+     "name": "Drop 8",
+     "minutes": 480,
+     "startAt": "2026-12-17T15:00:00Z",
+     "endAt": "2026-12-18T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Common",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b628533b-e4d2-4edd-a84e-7ffd85a63556.png"
+      }
+     ]
+    },
+    {
+     "name": "Drop 9",
+     "minutes": 540,
+     "startAt": "2026-12-17T15:00:00Z",
+     "endAt": "2026-12-18T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Legendary",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9ddb6d98-9627-48df-adf9-287c55986426.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "fdf7be61-9712-4386-ac02-3a165edbc68e",
    "name": "Xmas 2026 Part I",
    "status": "ACTIVE",
@@ -1990,6 +1466,89 @@
       {
        "name": "Xmas 2026 Skinbox",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/146627ef-7609-4c95-a719-7ba37c4e1c6b.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5c0b0aa2-418b-4996-85a3-b3443c760434",
+   "name": "ようこそルミア島へ",
+   "status": "ACTIVE",
+   "startAt": "2026-12-17T15:00:00Z",
+   "endAt": "2026-12-18T14:59:59.999Z",
+   "description": "https://twitch.playeternalreturn.com/",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/c3ab4f3a-1fe5-428d-87a3-29f19a7ae6ac.png",
+   "detailsURL": "https://twitch.playeternalreturn.com/",
+   "linkURL": "https://twitch.playeternalreturn.com/",
+   "owner": "Nimble Neuron Games",
+   "game": {
+    "id": "512864",
+    "name": "Eternal Return",
+    "slug": "eternal-return",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/512864_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-eternal-return"
+   },
+   "channels": [
+    "yuhilolz",
+    "sendo_yuuhi",
+    "rikuruto1",
+    "eugeoja",
+    "heteeel",
+    "varvalian",
+    "tanukininja",
+    "alphaazur",
+    "day1lol",
+    "nesu_kun",
+    "kagura0mea",
+    "rainbrain",
+    "ceros127",
+    "ninja_inui",
+    "alfrea",
+    "kinapoppo",
+    "yutapongo",
+    "entych",
+    "kanegon1",
+    "evinmotv",
+    "zackraystream",
+    "zerost_s",
+    "takayaspecial"
+   ],
+   "channelCount": 23,
+   "drops": [
+    {
+     "name": "DROPS TOKEN",
+     "minutes": 60,
+     "startAt": "2026-12-17T15:00:00Z",
+     "endAt": "2026-12-18T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Drops Token",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/247ed93a-a550-497f-9155-cb4ec0d5dfb4.png"
+      }
+     ]
+    },
+    {
+     "name": "DROPS TOKEN",
+     "minutes": 120,
+     "startAt": "2026-12-17T15:00:00Z",
+     "endAt": "2026-12-18T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Drops Token",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/247ed93a-a550-497f-9155-cb4ec0d5dfb4.png"
+      }
+     ]
+    },
+    {
+     "name": "DROPS TOKEN",
+     "minutes": 180,
+     "startAt": "2026-12-17T15:00:00Z",
+     "endAt": "2026-12-18T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Drops Token",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/247ed93a-a550-497f-9155-cb4ec0d5dfb4.png"
       }
      ]
     }
@@ -2186,6 +1745,300 @@
    ]
   },
   {
+   "id": "4b25f813-cd7e-44d7-a0c5-a6e3eb02ddbb",
+   "name": "Emberveil Gifts: Day 3",
+   "status": "ACTIVE",
+   "startAt": "2026-12-17T17:00:00Z",
+   "endAt": "2026-12-18T16:59:59.999Z",
+   "description": "Celebrate the holidays with RavenQuest! Tune in to your favorite RavenQuest streamers, enjoy the festive spirit, and earn special Christmas gifts just by watching!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/9c56aa4f-fc50-48ba-9cb4-605ed62c55a3.png",
+   "detailsURL": "https://ravenquest.io/myaccount/twitch",
+   "linkURL": "https://ravenquest.io/myaccount/twitch",
+   "owner": "Tavernlight Games",
+   "game": {
+    "id": "608663369",
+    "name": "RavenQuest",
+    "slug": "ravenquest",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/608663369_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-ravenquest"
+   },
+   "channels": [
+    "nseioqprzyjazny",
+    "churiyuri",
+    "ali3nisa",
+    "zrakcin",
+    "compastrimer",
+    "xhigaox",
+    "kalladya94",
+    "ewertonmcz12",
+    "ranausman3",
+    "phartikus",
+    "pontstv",
+    "happyf33t",
+    "luuu",
+    "arcroyaltv",
+    "cecatommo",
+    "guido8bits",
+    "salahat96",
+    "ogabreue",
+    "crypticfolly",
+    "airbefore",
+    "manavgamer001",
+    "arcanistfelix",
+    "schawkey",
+    "lordkyoma",
+    "cortiness",
+    "mustangatv",
+    "tomperereco",
+    "ferrari_fire",
+    "3vontv",
+    "quadrellsart",
+    "tuzaopxg",
+    "hellsoul231",
+    "sacrificeguardian",
+    "pazket",
+    "gabberbeast",
+    "jmeyerphotos",
+    "smirnokk",
+    "rakou1221",
+    "celu777",
+    "kibiim",
+    "belamartiins",
+    "swecookie",
+    "feriisaac",
+    "madurj1",
+    "japonlivetv",
+    "giancarlopt",
+    "vulcan_s650",
+    "bremdinhaa",
+    "felipeteixeira97",
+    "loyiel_gaming",
+    "sonofkaumon",
+    "thejacksonb",
+    "xxamego",
+    "nicotinacat",
+    "darkniano",
+    "rushitv",
+    "p0ssato",
+    "severusrox",
+    "toastedwaffle88",
+    "rtk_mackenzie",
+    "tsukaze",
+    "co0dinaldo",
+    "luciducy1",
+    "mark_martinsbr",
+    "valkyria_d1",
+    "xbunnyxmeowx",
+    "og_shaski",
+    "xtronner",
+    "abak",
+    "yokai_nix",
+    "jamesonxy",
+    "anubora",
+    "vetronixxx",
+    "capta1nclawow",
+    "cristhophervl",
+    "adr_warlord",
+    "zerberverse",
+    "imleosz",
+    "bitverse_andy",
+    "jybrael",
+    "jengibrel",
+    "krecaconk",
+    "yagodnft",
+    "caponecryptonft",
+    "portogatube",
+    "mkakaroto",
+    "leticiamoia",
+    "juanito_reis",
+    "viterapara"
+   ],
+   "channelCount": 89,
+   "drops": [
+    {
+     "name": "Christmas Gift Box",
+     "minutes": 60,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-18T16:59:59.999Z",
+     "rewards": [
+      {
+       "name": "3x Christmas Gift Box",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/378c327d-d34f-47e3-befc-c5d5dcf2e407.png"
+      }
+     ]
+    },
+    {
+     "name": "Christmas Gift Box",
+     "minutes": 120,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-18T16:59:59.999Z",
+     "rewards": [
+      {
+       "name": "3x Christmas Gift Box",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/378c327d-d34f-47e3-befc-c5d5dcf2e407.png"
+      }
+     ]
+    },
+    {
+     "name": "Christmas Gift Box",
+     "minutes": 180,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-18T16:59:59.999Z",
+     "rewards": [
+      {
+       "name": "3x Christmas Gift Box",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/378c327d-d34f-47e3-befc-c5d5dcf2e407.png"
+      }
+     ]
+    },
+    {
+     "name": "Christmas Gift Box",
+     "minutes": 240,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-18T16:59:59.999Z",
+     "rewards": [
+      {
+       "name": "3x Christmas Gift Box",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/378c327d-d34f-47e3-befc-c5d5dcf2e407.png"
+      }
+     ]
+    },
+    {
+     "name": "Christmas Gift Box",
+     "minutes": 300,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-18T16:59:59.999Z",
+     "rewards": [
+      {
+       "name": "3x Christmas Gift Box",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/378c327d-d34f-47e3-befc-c5d5dcf2e407.png"
+      }
+     ]
+    },
+    {
+     "name": "Christmas Gift Box",
+     "minutes": 360,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-18T16:59:59.999Z",
+     "rewards": [
+      {
+       "name": "3x Christmas Gift Box",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/378c327d-d34f-47e3-befc-c5d5dcf2e407.png"
+      }
+     ]
+    },
+    {
+     "name": "Christmas Gift Box",
+     "minutes": 420,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-18T16:59:59.999Z",
+     "rewards": [
+      {
+       "name": "3x Christmas Gift Box",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/378c327d-d34f-47e3-befc-c5d5dcf2e407.png"
+      }
+     ]
+    },
+    {
+     "name": "Christmas Gift Box",
+     "minutes": 480,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-18T16:59:59.999Z",
+     "rewards": [
+      {
+       "name": "3x Christmas Gift Box",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/378c327d-d34f-47e3-befc-c5d5dcf2e407.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6df4e999-aca2-44a5-8a05-ea6d1732a9f5",
+   "name": "FHYule2026",
+   "status": "ACTIVE",
+   "startAt": "2026-12-17T17:00:00Z",
+   "endAt": "2026-12-18T16:59:59.999Z",
+   "description": "Rewards\n1 Hour Watch Time = 2 XP Boosts and 1 Scavenger Crate\n2 Hours Watch Time = 4 XP Boosts and 2 Scavenger Crate\n4 Hours Watch Time = 8 XP Boosts and 4 Scavenger Crate\n6 Hours Watch Time = 3 Days Champion Status\n10 Hours Watch Time = 7 Days Champion Status\nNo additional Daily Loot",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/15757de1-39c0-4313-9e2e-8ed22a45138f.jpeg",
+   "detailsURL": "https://ubi.li/kbw9X",
+   "linkURL": "https://drops-register.ubi.com",
+   "owner": "Ubisoft",
+   "game": {
+    "id": "490382",
+    "name": "For Honor",
+    "slug": "for-honor",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/490382-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-for-honor"
+   },
+   "channels": [
+    "forhonorgame"
+   ],
+   "channelCount": 1,
+   "drops": [
+    {
+     "name": "Tier",
+     "minutes": 60,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-18T16:59:59.999Z",
+     "rewards": [
+      {
+       "name": "2XP + 1 Crate",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d7b7e68a-3bff-4751-b3c4-382bda1731da.jpeg"
+      }
+     ]
+    },
+    {
+     "name": "Tier 2",
+     "minutes": 120,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-18T16:59:59.999Z",
+     "rewards": [
+      {
+       "name": "4XP + 2 Crates",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b5edc807-192a-400a-9e82-eae8c6796e0b.jpeg"
+      }
+     ]
+    },
+    {
+     "name": "Tier 3",
+     "minutes": 240,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-18T16:59:59.999Z",
+     "rewards": [
+      {
+       "name": "8XP + 4 Crates",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d6d38487-2f91-4519-9c0f-eb3bfd3c8a4d.jpeg"
+      }
+     ]
+    },
+    {
+     "name": "Tier 4",
+     "minutes": 360,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-18T16:59:59.999Z",
+     "rewards": [
+      {
+       "name": "3 Days Champion Status",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/89564a53-8ea2-42cf-a93b-44a20665f54c.jpeg"
+      }
+     ]
+    },
+    {
+     "name": "Tier 5",
+     "minutes": 600,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-18T16:59:59.999Z",
+     "rewards": [
+      {
+       "name": "7 Days Champion Status",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f2ce3a9a-a9d7-4ce8-b063-acd436582383.jpeg"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "e8136c73-7b80-48c6-aac6-989c6aa25c0f",
    "name": "Marble Day 278",
    "status": "ACTIVE",
@@ -2215,6 +2068,177 @@
       {
        "name": "15 Community Coins",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/3924503a-4e48-4899-af4a-13f13f70e9b4.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5f5ff828-532c-4789-9f37-8c4f9b9103c6",
+   "name": "ROW Drop 681",
+   "status": "ACTIVE",
+   "startAt": "2026-12-17T17:59:00Z",
+   "endAt": "2026-12-18T17:56:59.999Z",
+   "description": "Twitch’e özel Rise Online World Twitch Ödülleri elde etmek için talimatları tamamlayın.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/12a96f20-9373-4ca0-894b-8917e87076b4.jpeg",
+   "detailsURL": "https://www.riseonlineworld.com/usercp?do=twitch",
+   "linkURL": "https://www.riseonlineworld.com/usercp?do=twitch",
+   "owner": "Roko Game Studios",
+   "game": {
+    "id": "516588",
+    "name": "Rise Online World",
+    "slug": "rise-online",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/516588_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-rise-online"
+   },
+   "channels": [
+    "lunatic35",
+    "kimbuosmanlii",
+    "kenzooo59",
+    "rionli",
+    "bybolga",
+    "ischweinsteigeri",
+    "eneswarleon",
+    "marlatv",
+    "iiqbe",
+    "hasanincee53",
+    "ozgur",
+    "bahadirakman",
+    "imvakkq",
+    "3enpl",
+    "mesutaktas",
+    "sameth_74",
+    "pwnage",
+    "fire55x",
+    "maadjaay",
+    "nottingham",
+    "fierroby",
+    "nyr01",
+    "sweitch",
+    "4lexy",
+    "sekuv1",
+    "katana51_",
+    "dunya",
+    "xistiklalx",
+    "yaheljr",
+    "quietalpha",
+    "bloodydaggerselite",
+    "gameparodi",
+    "xegeberkx",
+    "reisbozo",
+    "uc4ronline",
+    "comple01",
+    "ratsbanee",
+    "salityandruil",
+    "lonedruider",
+    "kayagillerrr",
+    "xdreich",
+    "izeq361",
+    "xbekoo8",
+    "mrsakal24",
+    "hytronn",
+    "sherifftattooink",
+    "thierrymuqlerr",
+    "xkarayaman",
+    "explosiontw",
+    "emporioarmanl",
+    "tunsx",
+    "hanimagaa",
+    "imjosqua",
+    "kb7exe",
+    "hweikerem",
+    "wyperr0",
+    "xkatre1matem",
+    "mutblox",
+    "handler06",
+    "celtasmucoria",
+    "beytullahkozar",
+    "emisyoner",
+    "wwsero",
+    "xdumanizi",
+    "ninataless",
+    "chukubuk",
+    "dantelf",
+    "4cappynaturall",
+    "xsandoria",
+    "killforyouu",
+    "safakwashere",
+    "hedvein",
+    "xceyki",
+    "jemsnow",
+    "bagasangun",
+    "imyaizen",
+    "wondergaard",
+    "yasomuohanim",
+    "elgunx",
+    "actezcan",
+    "adv3nn",
+    "kalasnjikooov",
+    "ogedaygirisken",
+    "gkutlak",
+    "xagloth",
+    "timurlengx",
+    "fissfis",
+    "benundis",
+    "fatihmanav",
+    "musturtv",
+    "phaldorian",
+    "nazdarovia",
+    "poinemaia",
+    "noktadll",
+    "rrealplayer",
+    "zennoxttv",
+    "imalkoc",
+    "melibon",
+    "xschizoooooo",
+    "gheeooo"
+   ],
+   "channelCount": 197,
+   "drops": [
+    {
+     "name": "ROW Drop 681",
+     "minutes": 240,
+     "startAt": "2026-12-17T17:59:00Z",
+     "endAt": "2026-12-18T17:56:59.999Z",
+     "rewards": [
+      {
+       "name": "Regalia of True Faith",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/7b49aee5-5bb2-4389-8d16-31d261f8df73.jpeg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2f07baa2-8237-4e49-b627-b02562f72805",
+   "name": "Mobile Drop 252",
+   "status": "ACTIVE",
+   "startAt": "2026-12-17T17:59:00Z",
+   "endAt": "2026-12-18T17:56:59.999Z",
+   "description": "Twitch’e özel Rise Online Mobile Twitch Ödülleri elde etmek için talimatları tamamlayın.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/036dff11-46ad-452f-96aa-804e58380242.png",
+   "detailsURL": "https://mobile.riseonlineworld.com/usercp?do=twitch",
+   "linkURL": "https://mobile.riseonlineworld.com/usercp?do=twitch",
+   "owner": "Roko Game Studios",
+   "game": {
+    "id": "516588",
+    "name": "Rise Online World",
+    "slug": "rise-online",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/516588_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-rise-online"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Mobile Drop 252",
+     "minutes": 240,
+     "startAt": "2026-12-17T17:59:00Z",
+     "endAt": "2026-12-18T17:56:59.999Z",
+     "rewards": [
+      {
+       "name": "Regalia of Awakening",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e392028b-6942-49be-b212-714cdf476b4e.png"
       }
      ]
     }
@@ -2417,6 +2441,127 @@
       {
        "name": "Golden Cog Pads",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c6e26828-66b2-4b3e-a397-658a6f27537d.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5e70caee-a824-4a17-b10f-ca49e43fecca",
+   "name": "15.11 Xmas Livestream '26",
+   "status": "ACTIVE",
+   "startAt": "2026-12-17T17:00:00Z",
+   "endAt": "2026-12-18T19:14:59.999Z",
+   "description": "Your stomach grows a new lining every few days. Stomach acid is strong enough to start dissolving metal, so the cells lining your stomach are constantly being damaged. Your body handles this by replacing the surface layer every 3 to 5 days and covering it in a thick layer of protective mucus. If that turnover stopped, your stomach would slowly start digesting itself.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/921928f2-83c1-49b7-bc1a-9cfa8570aef0.png",
+   "detailsURL": "https://worldofwarships.com/en/news/community/community-drops-december-26/",
+   "linkURL": "https://wargaming.net/personal/",
+   "owner": "Wargaming",
+   "game": {
+    "id": "32502",
+    "name": "World of Warships",
+    "slug": "world-of-warships",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/32502_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-world-of-warships"
+   },
+   "channels": [
+    "worldofwarships"
+   ],
+   "channelCount": 1,
+   "drops": [
+    {
+     "name": "15.11 Christmas '25: 100 CT",
+     "minutes": 30,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-18T19:14:59.999Z",
+     "rewards": [
+      {
+       "name": "15.11 Xmas 100 CT",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/2f0a49a1-46ba-4be5-9bd6-9714c5174513.png"
+      }
+     ]
+    },
+    {
+     "name": "15.11 Christmas '25: Aurora Di Natale",
+     "minutes": 60,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-18T19:14:59.999Z",
+     "rewards": [
+      {
+       "name": "15.11 Xmas Aurora Natale",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/250302ea-e454-439d-a0ae-45f58bc8ea3a.png"
+      }
+     ]
+    },
+    {
+     "name": "15.11 Christmas '25: 2500 Free XP",
+     "minutes": 90,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-18T19:14:59.999Z",
+     "rewards": [
+      {
+       "name": "15.11 Xmas Free XP",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d30e1d21-50f6-4986-ac12-b31338541c7f.png"
+      }
+     ]
+    },
+    {
+     "name": "15.11 Christmas '25: Mystery Drop",
+     "minutes": 120,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-18T19:14:59.999Z",
+     "rewards": [
+      {
+       "name": "15.11 Xmas Mystery Drop",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c588bbb4-2689-4145-8b16-51bcbd69126c.png"
+      }
+     ]
+    },
+    {
+     "name": "15.11 Christmas '25: Uncommon Boosts",
+     "minutes": 150,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-18T19:14:59.999Z",
+     "rewards": [
+      {
+       "name": "15.11 Xmas Green Boosts",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d3e5819c-0597-4b20-b56f-1f774179ad5a.png"
+      }
+     ]
+    },
+    {
+     "name": "15.11 Christmas '25: Rare Boosts",
+     "minutes": 210,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-18T19:14:59.999Z",
+     "rewards": [
+      {
+       "name": "15.11 Xmas Blue Boosts",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/aa4fc578-0f71-46f4-8bd9-f0e95ff8b29b.png"
+      }
+     ]
+    },
+    {
+     "name": "15.11 Christmas '25: Camouflage",
+     "minutes": 270,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-18T19:14:59.999Z",
+     "rewards": [
+      {
+       "name": "15.11 Xmas Camouflage",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/af3ab225-3c2f-41ce-9f03-2fb4cfe6ef58.png"
+      }
+     ]
+    },
+    {
+     "name": "15.11 Christmas '25: Santa Container",
+     "minutes": 330,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-18T19:14:59.999Z",
+     "rewards": [
+      {
+       "name": "15.11 Xmas Santa's Gift",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/51153730-eeae-4e5a-8282-7678784ba8d9.png"
       }
      ]
     }
@@ -5395,6 +5540,65 @@
    ]
   },
   {
+   "id": "ee7433ae-f7e7-40db-89fb-418149d179f7",
+   "name": "Holiday Drops '26",
+   "status": "ACTIVE",
+   "startAt": "2026-12-17T19:00:00Z",
+   "endAt": "2026-12-23T18:59:59.999Z",
+   "description": "Watch your favorite creators play Draft and claim great rewards!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/f07525c6-8bc2-481b-8748-c89cbe7783c8.png",
+   "detailsURL": "https://twitch.marvelsnap.com/",
+   "linkURL": "https://twitch.marvelsnap.com/",
+   "owner": "Second Dinner",
+   "game": {
+    "id": "1743359147",
+    "name": "MARVEL SNAP",
+    "slug": "marvel-snap",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1743359147_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-marvel-snap"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "155 Boosters",
+     "minutes": 120,
+     "startAt": "2026-12-17T19:00:00Z",
+     "endAt": "2026-12-23T18:59:59.999Z",
+     "rewards": [
+      {
+       "name": "155 Boosters",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/80c547ce-4c02-403e-881b-0185a1fe4131.png"
+      }
+     ]
+    },
+    {
+     "name": "Premium Myster Border",
+     "minutes": 240,
+     "startAt": "2026-12-17T19:00:00Z",
+     "endAt": "2026-12-23T18:59:59.999Z",
+     "rewards": [
+      {
+       "name": "PMB",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/7afff8e4-2fc8-43f6-b0ac-ad682ab974f7.png"
+      }
+     ]
+    },
+    {
+     "name": "Premium Mystery Variant",
+     "minutes": 360,
+     "startAt": "2026-12-17T19:00:00Z",
+     "endAt": "2026-12-23T18:59:59.999Z",
+     "rewards": [
+      {
+       "name": "PMV",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d43ba6de-39c5-4bfb-a19d-4d7e10ae0c7c.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "54ce846e-394d-4bf9-a712-2fa2bbe1e6e7",
    "name": "#1 Новый год 2027",
    "status": "ACTIVE",
@@ -5602,6 +5806,136 @@
       {
        "name": "Supreme Team Pack Lite",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/cf1239cc-c513-45cc-a0a4-35200359af80.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6fec884b-eebd-455d-a332-0ee84beb930a",
+   "name": "TCTD2 Y8S4 Polar Light",
+   "status": "ACTIVE",
+   "startAt": "2026-12-17T15:00:00Z",
+   "endAt": "2026-12-24T14:59:59.999Z",
+   "description": "TCTD2_Y8S4.1_Polar_Light      Watch - 30 MIN Reward - ARM PATCH Watch - 1 HOUR Reward – CACHE (Legacy Twitch cache) Watch - 2 HOURS Reward - ARM PATCH Watch - 3 HOURS Reward - CACHE Watch - 4 HOURS Reward - WEAPON SKIN",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/e75d1d3a-d2a1-484a-9a77-40c3514dad6f.png",
+   "detailsURL": "https://www.ubisoft.com/en-us/help/connectivity-and-performance/article/information-about-twitch-drops-for-ubisoft-games/000065532#",
+   "linkURL": "https://drops-register.ubi.com/",
+   "owner": "Ubisoft",
+   "game": {
+    "id": "504463",
+    "name": "Tom Clancy's The Division 2",
+    "slug": "tom-clancys-the-division-2",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/504463_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-tom-clancys-the-division-2"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Arm Patch - Polar 1",
+     "minutes": 30,
+     "startAt": "2026-12-17T15:00:00Z",
+     "endAt": "2026-12-24T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Arm Patch - Polar 1",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f718aabe-7006-4d46-a164-9d5a5e358c7a.png"
+      }
+     ]
+    },
+    {
+     "name": "Legacy Twitch Cache",
+     "minutes": 60,
+     "startAt": "2026-12-17T15:00:00Z",
+     "endAt": "2026-12-24T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Legacy Twitch Cache",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba114fe3-2369-48d0-89ef-c9b19f46a35e.png"
+      }
+     ]
+    },
+    {
+     "name": "Arm Patch - Polar 2",
+     "minutes": 120,
+     "startAt": "2026-12-17T15:00:00Z",
+     "endAt": "2026-12-24T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Arm Patch - Polar 2",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f2f42874-aaa9-4f23-96c2-e367db9e4aa0.png"
+      }
+     ]
+    },
+    {
+     "name": "Exotic Cache",
+     "minutes": 180,
+     "startAt": "2026-12-17T15:00:00Z",
+     "endAt": "2026-12-24T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Exotic Cache",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/70767ab2-cd1c-468b-ba63-a7a375a309f8.png"
+      }
+     ]
+    },
+    {
+     "name": "Polar Light - Weapon Skin",
+     "minutes": 240,
+     "startAt": "2026-12-17T15:00:00Z",
+     "endAt": "2026-12-24T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Polar Light - Weapon Skin",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/740adf1a-f54c-4304-b982-4e21a2f25ce1.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "21efbac9-a741-464f-8b68-f1722092d6d9",
+   "name": "Update 15.11 Drop: Week 3",
+   "status": "ACTIVE",
+   "startAt": "2026-12-17T17:00:00Z",
+   "endAt": "2026-12-24T16:59:59.999Z",
+   "description": "Sharks are older than trees. The earliest sharks showed up about 450 million years ago. The first true trees didn't appear until roughly 385 million years ago, so sharks were swimming the oceans for tens of millions of years before any forest existed on land. They've since outlasted several mass extinctions, including the one that wiped out the dinosaurs.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/6e057a67-72dd-4514-b5f4-6c8f40e7d9eb.png",
+   "detailsURL": "https://worldofwarships.com/en/news/community/community-drops-december-26/",
+   "linkURL": "https://wargaming.net/personal/",
+   "owner": "Wargaming",
+   "game": {
+    "id": "32502",
+    "name": "World of Warships",
+    "slug": "world-of-warships",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/32502_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-world-of-warships"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Update 15.11 Mission #3",
+     "minutes": 90,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-24T16:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Update 15.11 Mission #3",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e534229a-09d0-4c5a-bb25-5f9c3101a7ba.png"
+      }
+     ]
+    },
+    {
+     "name": "Twitch Container 15.11 week #3",
+     "minutes": 180,
+     "startAt": "2026-12-17T17:00:00Z",
+     "endAt": "2026-12-24T16:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Container 15.11",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a27bb8c9-2f71-4784-b9d1-ac8da9f6b573.png"
       }
      ]
     }
@@ -9874,6 +10208,53 @@
    ]
   },
   {
+   "id": "16e64cd2-9105-4702-9731-adedf7b2d418",
+   "name": "Frosted Skies Update",
+   "status": "ACTIVE",
+   "startAt": "2026-12-17T16:30:00Z",
+   "endAt": "2027-01-03T16:59:59.999Z",
+   "description": "Winter has arrived in Loftia! Our very first content update, Frosted Skies, is officially live, and we can’t wait for you to experience this magical time with friends. Check out the full patch notes at https://loftia.gg/news !",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/1d8589b6-296e-4239-add9-0767d13b74b6.png",
+   "detailsURL": "https://loftia.gg/twitch-drops",
+   "linkURL": "https://loftia.gg/account?tab=home#twitch-drops",
+   "owner": "Qloud Games",
+   "game": {
+    "id": "1939255262",
+    "name": "Loftia",
+    "slug": "loftia",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1939255262_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-loftia"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Frosty Skies Wallpaper",
+     "minutes": 60,
+     "startAt": "2026-12-17T16:30:00Z",
+     "endAt": "2027-01-03T16:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Frosty Skies Wallpaper",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/77dadeac-ef5e-43d7-97ba-aaa7c547ba9f.png"
+      }
+     ]
+    },
+    {
+     "name": "Pebble Couch",
+     "minutes": 300,
+     "startAt": "2026-12-17T16:30:00Z",
+     "endAt": "2027-01-03T16:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Pebble Couch",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/af7ccb0c-e465-4328-b9c0-f718fb8a854a.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "1107d6c9-067d-4b6d-a343-b6110c0b64a3",
    "name": "Brawl Patch 11.02 Release",
    "status": "ACTIVE",
@@ -10093,6 +10474,77 @@
       {
        "name": "Retributors Mk VII Helmet",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6d2a8f26-f639-4d52-9c0d-4a2b3dd58f2a.jpeg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b481d3b4-3dab-4305-a131-386613cc6eec",
+   "name": "Merry Fishmas",
+   "status": "ACTIVE",
+   "startAt": "2026-12-17T15:00:00Z",
+   "endAt": "2027-01-04T09:59:59.999Z",
+   "description": "Ho-ho-ho, ’tis the season to be jolly! Let your viewers unwrap their holiday surprises with the Merry Fishmas Drops Campaign. Throughout the campaign, anyone watching your Fishing Planet streams can collect special festive rewards, including Credits, Baitcoins, XP boosts, and a bunch of exclusive Christmas baits and lures. Stream under the Fishing Planet tag and embrace the season as your audience picks up their holiday treats!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/e03c8707-2ea7-478a-8037-eaf66da0a92b.png",
+   "detailsURL": "https://fishingplanet.com/merry-fishmas-twitch-drops/",
+   "linkURL": "https://twitch.fishingplanet.com/",
+   "owner": "Fishing Planet LLC",
+   "game": {
+    "id": "491117",
+    "name": "Fishing Planet",
+    "slug": "fishing-planet",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/491117_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-fishing-planet"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Small Fishmas Box",
+     "minutes": 60,
+     "startAt": "2026-12-17T15:00:00Z",
+     "endAt": "2027-01-04T09:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Small Fishmas Box",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6b1af166-7faf-4096-910a-20a748d139c5.png"
+      }
+     ]
+    },
+    {
+     "name": "Medium Fishmas Box",
+     "minutes": 120,
+     "startAt": "2026-12-17T15:00:00Z",
+     "endAt": "2027-01-04T09:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Medium Fishmas Box",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/3ee7cff1-c87c-49db-be3d-da233ba6077c.png"
+      }
+     ]
+    },
+    {
+     "name": "Large Fishmas Box",
+     "minutes": 180,
+     "startAt": "2026-12-17T15:00:00Z",
+     "endAt": "2027-01-04T09:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Large Fishmas Box",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/dec9e535-53b0-4de9-a353-a96a390ee28c.png"
+      }
+     ]
+    },
+    {
+     "name": "Grand Fishmas Box",
+     "minutes": 240,
+     "startAt": "2026-12-17T15:00:00Z",
+     "endAt": "2027-01-04T09:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Grand Fishmas Box",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/4414be9c-ddcc-4eb8-b244-3faed9d2da73.png"
       }
      ]
     }
@@ -11088,6 +11540,101 @@
    ]
   },
   {
+   "id": "f7bc6f24-22e9-4c97-a700-ef2703a4e424",
+   "name": "Rustmas 2026",
+   "status": "ACTIVE",
+   "startAt": "2026-12-17T18:45:00Z",
+   "endAt": "2027-01-07T18:59:59.999Z",
+   "description": "Rustmas 2026!  Category-wide Holiday themed drop rewards! https://twitch.facepunch.com/",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/1bdc40c7-925c-4472-a8ed-9792269085c0.png",
+   "detailsURL": "https://twitch.facepunch.com/",
+   "linkURL": "https://twitch.facepunch.com/connect",
+   "owner": "Facepunch Studios",
+   "game": {
+    "id": "263490",
+    "name": "Rust",
+    "slug": "rust",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/263490_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-rust"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Polar Bear Hammer",
+     "minutes": 60,
+     "startAt": "2026-12-17T18:45:00Z",
+     "endAt": "2027-01-07T18:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Polar Bear Hammer",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/17ebadd2-fe47-492a-8222-2ebe93ae6b73.jpeg"
+      }
+     ]
+    },
+    {
+     "name": "Snowfall Box",
+     "minutes": 120,
+     "startAt": "2026-12-17T18:45:00Z",
+     "endAt": "2027-01-07T18:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Snowfall Box",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/dc795ccd-34ab-4324-bb16-02ce9f5e42c0.jpeg"
+      }
+     ]
+    },
+    {
+     "name": "Snowstorm Door",
+     "minutes": 180,
+     "startAt": "2026-12-17T18:45:00Z",
+     "endAt": "2027-01-07T18:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Snowstorm Door",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ac142eda-e37e-4160-87eb-a2c10776e122.jpeg"
+      }
+     ]
+    },
+    {
+     "name": "Snowy MP5",
+     "minutes": 240,
+     "startAt": "2026-12-17T18:45:00Z",
+     "endAt": "2027-01-07T18:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Snowy MP5",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a9d84dfa-ea0c-4382-a67f-4e888ad7d44a.jpeg"
+      }
+     ]
+    },
+    {
+     "name": "Frozen Garage Door",
+     "minutes": 300,
+     "startAt": "2026-12-17T18:45:00Z",
+     "endAt": "2027-01-07T18:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Frozen Garage Door",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d0a09426-ef2f-44b3-a346-9b312086bf9c.jpeg"
+      }
+     ]
+    },
+    {
+     "name": "Snowman AR",
+     "minutes": 360,
+     "startAt": "2026-12-17T18:45:00Z",
+     "endAt": "2027-01-07T18:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Snowman AR",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b0bf7abd-41ad-467f-b4c4-8814b8c17ffa.jpeg"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "91ed9c9a-2ba6-4ded-8eed-292a36dd9e56",
    "name": "Season 11.5 Twitch Drops",
    "status": "ACTIVE",
@@ -11768,6 +12315,166 @@
       {
        "name": "GTAVI Piñata Drop",
        "image": "https://static-cdn.jtvnw.net/ttv-boxart/1867279146_IGDB-285x380.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "46642081-16ef-402f-a572-4e0e1fd60b2e",
+   "name": "Skittering Bird Trap",
+   "status": "ACTIVE",
+   "startAt": "2026-12-17T18:00:00Z",
+   "endAt": "2027-01-14T17:59:59.999Z",
+   "description": "The Skittering Bird Trap is the seventh campaign in the Chitinous Collection. The campaign includes a Profile Icon, Portrait Frame, and Bird Trap skin.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/0832d132-f908-4848-b1bb-9b0a05637734.png",
+   "detailsURL": "https://accounts.klei.com/account/rewards",
+   "linkURL": "https://accounts.klei.com/account/rewards",
+   "owner": "Klei Entertainment",
+   "game": {
+    "id": "488634",
+    "name": "Don't Starve Together",
+    "slug": "dont-starve-together",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/488634_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-dont-starve-together"
+   },
+   "channels": [
+    "onigoroshitv",
+    "fly_diiqqiidy",
+    "mossshade",
+    "nachoavggamer",
+    "patashnikpok",
+    "bayonewitch",
+    "diim4iik",
+    "phyrexxian",
+    "tarunio",
+    "lem0ncurd",
+    "its_justexo",
+    "shpyke",
+    "catstar101",
+    "eleonnoree",
+    "luques_",
+    "kmb8787",
+    "angelio6",
+    "podal000",
+    "kandyklown",
+    "maybeminx",
+    "disl3xo",
+    "longshot_plays",
+    "lightningkuno",
+    "killerham",
+    "finaltraumatic",
+    "rymmage",
+    "misutom",
+    "eiusmodi",
+    "sakura_ikari",
+    "lucyfitzpatrick",
+    "rhialia",
+    "enfadhada",
+    "hantears",
+    "mack_zh",
+    "echoridgegaming",
+    "melonsicle",
+    "srkevz",
+    "somegamer420",
+    "greedy_gabriel",
+    "oldfashionedplays",
+    "neko_d",
+    "felipocka",
+    "nightbladev1_650",
+    "moka_gmr",
+    "jackkantus",
+    "fogao_",
+    "vu84mida",
+    "instantnoodles",
+    "quirkygeek17",
+    "nanakoa",
+    "gabogabo_",
+    "minyugal",
+    "venusianpeach",
+    "fearstime",
+    "space__babe",
+    "vintagedreamzz",
+    "unorthodogg",
+    "mihwa00",
+    "vanilleotter",
+    "melonggo",
+    "marleemcfly",
+    "dcerbolinha",
+    "bengalagames",
+    "tizplays",
+    "vayviene",
+    "ameetista",
+    "cricketco1",
+    "sdavid",
+    "mino2ne1",
+    "hiiso_",
+    "keizoworld",
+    "gutooss",
+    "doppel_g",
+    "umreplicante",
+    "ipennyg",
+    "sericats",
+    "binari1849",
+    "lexxrus85",
+    "lakhnish_monster",
+    "legokirbytwin",
+    "massolkim",
+    "nopeboxart",
+    "imminentxd",
+    "ellenzeras",
+    "belune_bm",
+    "daniibeats",
+    "eymiih",
+    "dongianiguides",
+    "freddofilms",
+    "dondabals",
+    "hupo1996",
+    "franciertongames",
+    "mehangie",
+    "akamiya",
+    "myhidy",
+    "alisonetc",
+    "choler_ka",
+    "wappo777",
+    "samreio",
+    "dangrape"
+   ],
+   "channelCount": 380,
+   "drops": [
+    {
+     "name": "Profile Icon",
+     "minutes": 30,
+     "startAt": "2026-12-17T18:00:00Z",
+     "endAt": "2027-01-14T17:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Skittering Icon",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d577d37b-3dec-4ee7-90dc-be467751a9a8.png"
+      }
+     ]
+    },
+    {
+     "name": "Portrait Frame",
+     "minutes": 90,
+     "startAt": "2026-12-17T18:00:00Z",
+     "endAt": "2027-01-14T17:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Skittering Portrait",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/df0cbb0e-7f01-403d-be7f-557439b51fdf.png"
+      }
+     ]
+    },
+    {
+     "name": "Belonging",
+     "minutes": 180,
+     "startAt": "2026-12-17T18:00:00Z",
+     "endAt": "2027-01-14T17:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Skittering Bird Trap",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/2a769443-ea8c-409f-8434-0c5c90e9ace8.png"
       }
      ]
     }
