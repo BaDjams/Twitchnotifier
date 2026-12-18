@@ -1,234 +1,11 @@
 {
- "updatedAt": "2026-12-18T02:07:38Z",
+ "updatedAt": "2026-12-18T08:42:43Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
   "newGames": "twitchnotifier-dz7n7k-nouveaux-jeux"
  },
  "campaigns": [
-  {
-   "id": "f550ad29-dc42-4bac-bc61-930d6183f469",
-   "name": "Prime Time #506 Raid",
-   "status": "ACTIVE",
-   "startAt": "2026-12-18T01:00:00Z",
-   "endAt": "2026-12-18T02:29:59.999Z",
-   "description": "Watch this week's Prime Time raid for 30 minutes to receive a Stack of Stolen Chips decoration!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/cf8e8b5f-8fcd-4d3e-b7e4-6fae922c189e.jpeg",
-   "detailsURL": "https://forums.warframe.com/topic/1538873-community-stream-schedule-the-last-prime-time-of-2026/",
-   "linkURL": "https://www.warframe.com/user",
-   "owner": "Digital Extremes",
-   "game": {
-    "id": "66170",
-    "name": "Warframe",
-    "slug": "warframe",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/66170_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-warframe"
-   },
-   "channels": [
-    "theragingterror"
-   ],
-   "channelCount": 1,
-   "drops": [
-    {
-     "name": "Stack of Stolen Chips",
-     "minutes": 30,
-     "startAt": "2026-12-18T01:00:00Z",
-     "endAt": "2026-12-18T02:29:59.999Z",
-     "rewards": [
-      {
-       "name": "Stolen Chips Decoration",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/44176c72-4a83-4d3a-8ef7-d066ec98a041.jpeg"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "cc173300-0efc-4940-aa9b-27f62698c1bc",
-   "name": "CFB Rundown",
-   "status": "ACTIVE",
-   "startAt": "2026-12-18T00:30:00Z",
-   "endAt": "2026-12-18T02:59:59.999Z",
-   "description": "Watch CFB Rundown and earn drops to power up your Ultimate Team! ",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/3f6db7c0-3541-49a0-a3c2-593ad96d3876.png",
-   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
-   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
-   "owner": "Electronic Arts",
-   "game": {
-    "id": "1678532194",
-    "name": "EA Sports College Football 27",
-    "slug": "ea-sports-college-football-27",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1678532194_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-ea-sports-college-football-27"
-   },
-   "channels": [
-    "easportscollege"
-   ],
-   "channelCount": 1,
-   "drops": [
-    {
-     "name": "CFB Twitch Pack",
-     "minutes": 15,
-     "startAt": "2026-12-18T00:30:00Z",
-     "endAt": "2026-12-18T02:59:59.999Z",
-     "rewards": [
-      {
-       "name": "CFB Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/01396698-2490-41b4-bd95-cd941b96915a.png"
-      }
-     ]
-    },
-    {
-     "name": "CFB Twitch Pack",
-     "minutes": 30,
-     "startAt": "2026-12-18T00:30:00Z",
-     "endAt": "2026-12-18T02:59:59.999Z",
-     "rewards": [
-      {
-       "name": "CFB Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d6bb6509-5f3c-4f07-ae8e-01ea950cf07c.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "712cd1c8-4ea9-4a93-9cfc-848c67feeefd",
-   "name": "Madden 27 ZC 12/17",
-   "status": "ACTIVE",
-   "startAt": "2026-12-17T05:00:00Z",
-   "endAt": "2026-12-18T04:59:59.999Z",
-   "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/04bf2fd4-fd21-42c4-8588-4bf413272bf7.png",
-   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
-   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
-   "owner": "Electronic Arts",
-   "game": {
-    "id": "670138298",
-    "name": "Madden NFL 27",
-    "slug": "madden-nfl-27",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-madden-nfl-27"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Madden Twitch Pack",
-     "minutes": 15,
-     "startAt": "2026-12-17T05:00:00Z",
-     "endAt": "2026-12-18T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Madden Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/2024cf60-06b8-4047-bca5-ed4e7ee1f82f.png"
-      }
-     ]
-    },
-    {
-     "name": "Madden Twitch Pack",
-     "minutes": 30,
-     "startAt": "2026-12-17T05:00:00Z",
-     "endAt": "2026-12-18T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Madden Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9c58b53c-81d3-4f0a-a66f-6869dd63f2ef.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "b5f882f8-9c45-44bd-b520-24868576e91c",
-   "name": "Streamer rumble Day1",
-   "status": "ACTIVE",
-   "startAt": "2026-12-17T19:00:00Z",
-   "endAt": "2026-12-18T07:59:59.999Z",
-   "description": "NICKMERCS, summit1g, iiTzTimmy, cloakzy, HutchMF and Gingy are stepping up as captains in Delta Force Streamer Rumble. Watch them bid for teammates in a live player auction, build their dream squads and battle for up to $50,000 in cash prizes.  \nSix teams. Four rounds. One title. Will the captains spend big on their dream teammates, or save draft coins to get first pick of the tactical cards? Catch the live draft, then watch those cards turn the tide in the Finals.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/b000ed4a-2a9f-4116-b2fc-972ffdd3f122.png",
-   "detailsURL": "https://www.playdeltaforce.com/act/twitchdrops/index.html",
-   "linkURL": "https://www.playdeltaforce.com/act/twitchdrops/index.html",
-   "owner": "Level Infinite",
-   "game": {
-    "id": "1282866981",
-    "name": "Delta Force",
-    "slug": "delta-force-hawk-ops",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1282866981_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-delta-force-hawk-ops"
-   },
-   "channels": [
-    "cneytas",
-    "precision",
-    "nickmercs",
-    "equalplays",
-    "hutchmf",
-    "gorilla",
-    "sammymedows",
-    "farmerlucas",
-    "siingsong",
-    "summit1g",
-    "muomuo",
-    "iitztimmy",
-    "zzzslept_",
-    "mendo",
-    "zapokk",
-    "cloakzy",
-    "roguepringle",
-    "gingy"
-   ],
-   "channelCount": 18,
-   "drops": [
-    {
-     "name": "Armament Voucher",
-     "minutes": 15,
-     "startAt": "2026-12-17T19:00:00Z",
-     "endAt": "2026-12-18T07:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Armament Voucher",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0607ccff-2418-4d85-ac13-40b2e741ef2e.png"
-      }
-     ]
-    },
-    {
-     "name": "Ops Challenge Supply Pack",
-     "minutes": 30,
-     "startAt": "2026-12-17T19:00:00Z",
-     "endAt": "2026-12-18T07:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Ops Challenge Supply Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/4cacb755-d99c-4147-a848-040b9d2c7101.png"
-      }
-     ]
-    },
-    {
-     "name": "Standard Gear Ticket",
-     "minutes": 45,
-     "startAt": "2026-12-17T19:00:00Z",
-     "endAt": "2026-12-18T07:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Standard Gear Ticket",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c434d7d9-b8d3-40a7-943d-1e5f8d2c13f0.png"
-      }
-     ]
-    },
-    {
-     "name": "Avatar - Feast Mode",
-     "minutes": 60,
-     "startAt": "2026-12-17T19:00:00Z",
-     "endAt": "2026-12-18T07:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Avatar - Feast Mode",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/50353eaf-ad22-4e2e-81f0-834257790dab.png"
-      }
-     ]
-    }
-   ]
-  },
   {
    "id": "a027fb4c-d711-42a5-be9d-11c983eae8f7",
    "name": "Dragonfire 16 - #4/7",
@@ -353,6 +130,43 @@
       {
        "name": "2 Hour",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/307e8e85-1309-416a-a337-81b44e7d7046.jpeg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "79746a1b-5484-454f-b64d-dbcb04185195",
+   "name": "December Drops ",
+   "status": "ACTIVE",
+   "startAt": "2026-12-18T08:12:32Z",
+   "endAt": "2026-12-18T11:59:59.999Z",
+   "description": "Coryphaeus Winter Drops",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/cb5f68ba-399a-4365-a352-e02e9ce22b29.png",
+   "detailsURL": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
+   "linkURL": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
+   "owner": "Coryphaeus Corp",
+   "game": {
+    "id": "707002701",
+    "name": "Coryphaeus Championships",
+    "slug": "coryphaeus-championships",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/707002701_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-coryphaeus-championships"
+   },
+   "channels": [
+    "coryphaeuschampionships"
+   ],
+   "channelCount": 1,
+   "drops": [
+    {
+     "name": "c",
+     "minutes": 90,
+     "startAt": "2026-12-18T08:12:32Z",
+     "endAt": "2026-12-18T11:59:59.999Z",
+     "rewards": [
+      {
+       "name": "💰 500 C-Coins ",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/08aec75b-fc8a-4460-8929-1a9f49a0ad0c.png"
       }
      ]
     }
@@ -1280,6 +1094,96 @@
       {
        "name": "5x directives",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/95f6fa74-de4d-49fe-a1a1-d4de94da7c75.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "444d241a-833d-4ac2-97d7-f73de3ed4afb",
+   "name": "J cup 12.18",
+   "status": "ACTIVE",
+   "startAt": "2026-12-18T08:00:00Z",
+   "endAt": "2026-12-18T15:59:59.999Z",
+   "description": "Watch livestreams to claim your drops!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/d316e867-b4fc-4ca7-8c23-628788a63f9a.png",
+   "detailsURL": "https://www.narakathegame.com/news/official/20250723/32172_1249209.html",
+   "linkURL": "https://www.narakathegame.com/news/guide/20230710/35647_1097721.html",
+   "owner": "NetEase",
+   "game": {
+    "id": "515474",
+    "name": "NARAKA: BLADEPOINT",
+    "slug": "naraka-bladepoint",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/515474_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-naraka-bladepoint"
+   },
+   "channels": [
+    "narakabladepoint",
+    "naraka_asia",
+    "narakaesports",
+    "hypernova",
+    "servairyo",
+    "cre8ives"
+   ],
+   "channelCount": 6,
+   "drops": [
+    {
+     "name": "Emerging Dragon Token*1",
+     "minutes": 15,
+     "startAt": "2026-12-18T08:00:00Z",
+     "endAt": "2026-12-18T15:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Emerging Dragon Token*1",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/799bbe8d-d5b5-48d6-a6d4-f4c4791876d1.jpeg"
+      }
+     ]
+    },
+    {
+     "name": "Emerging Dragon Token*2",
+     "minutes": 30,
+     "startAt": "2026-12-18T08:00:00Z",
+     "endAt": "2026-12-18T15:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Emerging Dragon Token*2",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b0869381-e8c8-4898-b5a1-c003b3dce896.jpeg"
+      }
+     ]
+    },
+    {
+     "name": "Emerging Dragon Token*3",
+     "minutes": 45,
+     "startAt": "2026-12-18T08:00:00Z",
+     "endAt": "2026-12-18T15:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Emerging Dragon Token*3",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/191f8025-30a0-4785-be25-6d80ddfdaa47.jpeg"
+      }
+     ]
+    },
+    {
+     "name": "Emerging Dragon Token*4",
+     "minutes": 60,
+     "startAt": "2026-12-18T08:00:00Z",
+     "endAt": "2026-12-18T15:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Emerging Dragon Token*4",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/4f31750a-c364-4fd4-84bf-b760599dd4a4.jpeg"
+      }
+     ]
+    },
+    {
+     "name": "Health*10",
+     "minutes": 90,
+     "startAt": "2026-12-18T08:00:00Z",
+     "endAt": "2026-12-18T15:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Health*10",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/79957d45-6b21-41b6-a62e-68b06dc858b5.jpeg"
       }
      ]
     }
@@ -2347,6 +2251,53 @@
    ]
   },
   {
+   "id": "a428375d-8a16-40d9-a016-a84441579dbb",
+   "name": "Madden 27 ZC 12/18",
+   "status": "ACTIVE",
+   "startAt": "2026-12-18T05:00:00Z",
+   "endAt": "2026-12-19T04:59:59.999Z",
+   "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/5372f05e-9197-4fa0-a770-41444ca05d8d.png",
+   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
+   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
+   "owner": "Electronic Arts",
+   "game": {
+    "id": "670138298",
+    "name": "Madden NFL 27",
+    "slug": "madden-nfl-27",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-madden-nfl-27"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Madden Twitch Pack",
+     "minutes": 15,
+     "startAt": "2026-12-18T05:00:00Z",
+     "endAt": "2026-12-19T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Madden Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/769d7f7b-14c9-40ee-8d44-2bd4969f47ef.png"
+      }
+     ]
+    },
+    {
+     "name": "Madden Twitch Pack",
+     "minutes": 30,
+     "startAt": "2026-12-18T05:00:00Z",
+     "endAt": "2026-12-19T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Madden Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d069f463-555b-4d01-876a-336f85942be8.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "691adb5d-30e9-4a7d-9698-db8dbc247a64",
    "name": "Aion 2 Badge",
    "status": "ACTIVE",
@@ -2481,6 +2432,214 @@
       {
        "name": "Mega Man",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d6a3b28c-e68c-4887-9c13-229d3f734999.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aec68b76-4b58-49a9-85b0-8870080c3829",
+   "name": "Elite Series Match Day #3",
+   "status": "ACTIVE",
+   "startAt": "2026-12-18T08:00:00Z",
+   "endAt": "2026-12-19T07:59:59.999Z",
+   "description": "Tune in and support your favorite creators streaming Battlefield REDSEC to unlock Twitch Drops celebrating the Elite Series.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/3bbd30a8-d8a3-483f-8823-18b07ec62a82.png",
+   "detailsURL": "https://www.ea.com/games/battlefield/battlefield-6/event/bf6-twitch-drops",
+   "linkURL": "https://ea.com/twitchlinking",
+   "owner": "Electronic Arts",
+   "game": {
+    "id": "1848745913",
+    "name": "Battlefield REDSEC",
+    "slug": "battlefield-redsec",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1848745913_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-battlefield-redsec"
+   },
+   "channels": [
+    "barton",
+    "yourbigbrothersteve",
+    "itzmaxiq",
+    "istackstv",
+    "denpride",
+    "rhythmfps",
+    "benbit13",
+    "dropped",
+    "xhorusxcv",
+    "kayzahr",
+    "pag3",
+    "pixuy",
+    "rubberbf",
+    "guhguhgoo",
+    "criz",
+    "mxkxfps",
+    "dodgethisfish",
+    "varsitygaming",
+    "thetacticalbrit",
+    "twitty",
+    "maka_80",
+    "wingmanlmg",
+    "piidde",
+    "zyr0s",
+    "theamd09",
+    "k4piifps",
+    "shukznorris",
+    "soup_dealer",
+    "baccaros",
+    "squackety",
+    "wryce",
+    "lvcia",
+    "omgitspriest",
+    "valkyriehcs",
+    "ec0_unbelievable",
+    "squid_g_yt",
+    "twotaptony",
+    "goldenmajk",
+    "anj_tv",
+    "on3shotbf",
+    "ykjus",
+    "jusebert",
+    "quackbackonline",
+    "slouuux",
+    "daydreamer_ph",
+    "markpowercasts",
+    "edyy_",
+    "infernorp",
+    "ecfrnolie",
+    "abuphantombf",
+    "scoobmeister",
+    "yungzoox",
+    "inekz1",
+    "silenziofps",
+    "liciousjw",
+    "makahadomaa",
+    "teeweet",
+    "mazeppaaaa",
+    "8eezy_",
+    "varreed1",
+    "klass",
+    "sooextra",
+    "bilbobf",
+    "vaz_cod4",
+    "iamvideogamefreak",
+    "orangepearl1",
+    "failedlogic",
+    "vlsbf",
+    "adsfps",
+    "omaxipooo",
+    "keratoks",
+    "raytedm",
+    "junkiittv",
+    "bulletl",
+    "naxzyoso",
+    "fuzzface49",
+    "itszeikoo",
+    "stryderez",
+    "itsethanoc",
+    "silk",
+    "jp_au_",
+    "normalize",
+    "emess__",
+    "spreebop",
+    "colitis_gosu",
+    "ichengsp",
+    "xsqueezex",
+    "r7pt0r",
+    "owennvi",
+    "predictzmlg",
+    "jackchambers",
+    "violetvinyl",
+    "liveliferight",
+    "ixredmetal",
+    "onipotence",
+    "naaaapster",
+    "bbreadman",
+    "zaiincs",
+    "xabbyy_",
+    "muewnt"
+   ],
+   "channelCount": 315,
+   "drops": [
+    {
+     "name": "Stay Hungry",
+     "minutes": 60,
+     "startAt": "2026-12-18T08:00:00Z",
+     "endAt": "2026-12-19T07:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Stay Hungry",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/1430e46c-06e0-4848-a7a0-4eb9b10c4851.png"
+      }
+     ]
+    },
+    {
+     "name": "Lucky",
+     "minutes": 120,
+     "startAt": "2026-12-18T08:00:00Z",
+     "endAt": "2026-12-19T07:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Lucky",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/19ca73e5-b7bf-412e-bac5-d9917eaab26a.png"
+      }
+     ]
+    },
+    {
+     "name": "60 min Hardware XP Boost",
+     "minutes": 180,
+     "startAt": "2026-12-18T08:00:00Z",
+     "endAt": "2026-12-19T07:59:59.999Z",
+     "rewards": [
+      {
+       "name": "60 min Hardware XP Boost",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/1848b9e5-e3bb-4867-b49d-fc0e22488814.png"
+      }
+     ]
+    },
+    {
+     "name": "60 min Career XP Boost",
+     "minutes": 240,
+     "startAt": "2026-12-18T08:00:00Z",
+     "endAt": "2026-12-19T07:59:59.999Z",
+     "rewards": [
+      {
+       "name": "60 min Career XP Boost",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a8d4aabc-6f90-4b2e-ac50-0efbcd1e31a5.png"
+      }
+     ]
+    },
+    {
+     "name": "60 min BP XP Boost",
+     "minutes": 300,
+     "startAt": "2026-12-18T08:00:00Z",
+     "endAt": "2026-12-19T07:59:59.999Z",
+     "rewards": [
+      {
+       "name": "60 min BP XP Boost",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ebedce68-4dfc-44b5-b7f4-6388d88ae9ca.png"
+      }
+     ]
+    },
+    {
+     "name": "Target Acquired",
+     "minutes": 360,
+     "startAt": "2026-12-18T08:00:00Z",
+     "endAt": "2026-12-19T07:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Target Acquired",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/861d49de-5fa6-45b4-bd70-be957b179dc0.png"
+      }
+     ]
+    },
+    {
+     "name": "Shattered",
+     "minutes": 420,
+     "startAt": "2026-12-18T08:00:00Z",
+     "endAt": "2026-12-19T07:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Shattered",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e51a670c-2ee7-4e7a-93ab-b5d36bf08564.png"
       }
      ]
     }
@@ -4231,6 +4390,101 @@
       {
        "name": "PoT Flamer",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/aec582bf-7bd5-42a3-9c56-4f8296154bc6.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3de4aef-c0e0-4d02-934a-a3beb20c65ef",
+   "name": "Permafrost Open Directory",
+   "status": "ACTIVE",
+   "startAt": "2026-12-18T05:00:00Z",
+   "endAt": "2026-12-22T04:59:59.999Z",
+   "description": "Celebrate Permafrost by watching your favorite creators play College Football 27 and earn drops to power up your ultimate team! ",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/b86aa23f-9a54-4ec2-911d-5005b27b5313.png",
+   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
+   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
+   "owner": "Electronic Arts",
+   "game": {
+    "id": "1678532194",
+    "name": "EA Sports College Football 27",
+    "slug": "ea-sports-college-football-27",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1678532194_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-ea-sports-college-football-27"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "CFB Twitch Pack",
+     "minutes": 15,
+     "startAt": "2026-12-18T05:00:00Z",
+     "endAt": "2026-12-22T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "CFB Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/18d807dc-8b9f-419e-858d-f2ef41320124.png"
+      }
+     ]
+    },
+    {
+     "name": "CFB Twitch Pack",
+     "minutes": 30,
+     "startAt": "2026-12-18T05:00:00Z",
+     "endAt": "2026-12-22T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "CFB Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0e226fc1-f4f7-4f8a-9f90-9db8dbd2f69a.png"
+      }
+     ]
+    },
+    {
+     "name": "CFB Twitch Pack",
+     "minutes": 45,
+     "startAt": "2026-12-18T05:00:00Z",
+     "endAt": "2026-12-22T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "CFB Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/af240e35-3723-4246-9158-d1ca7a6fe2ba.png"
+      }
+     ]
+    },
+    {
+     "name": "CFB Twitch Pack",
+     "minutes": 60,
+     "startAt": "2026-12-18T05:00:00Z",
+     "endAt": "2026-12-22T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "CFB Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/19ce0df9-c9e0-437c-a6f9-ceec3f21ca0e.png"
+      }
+     ]
+    },
+    {
+     "name": "CFB Super Twitch Pack",
+     "minutes": 120,
+     "startAt": "2026-12-18T05:00:00Z",
+     "endAt": "2026-12-22T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "CFB Super Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d00a650f-33d3-44cc-9fa0-bfbbbe3cd72d.png"
+      }
+     ]
+    },
+    {
+     "name": "CFB Twitch Pack",
+     "minutes": 180,
+     "startAt": "2026-12-18T05:00:00Z",
+     "endAt": "2026-12-22T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "CFB Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6acb42db-8ccc-4c1a-8baa-b655ac99da58.png"
       }
      ]
     }
@@ -9342,6 +9596,108 @@
       {
        "name": "100 Prism",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6b58f93b-3364-4d54-bf29-17742fe1569d.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "68b0671e-3af2-4c2d-a2a1-3bfc96cf4d76",
+   "name": "TFD December Drops 2",
+   "status": "ACTIVE",
+   "startAt": "2026-12-18T05:00:00Z",
+   "endAt": "2026-12-31T14:59:59.999Z",
+   "description": "Don't just fight the Colossus. Be the Colossus🔥 The First Descendant's PvEvP battle \"Colosseum-A\" is live now! Tune in to the Twitch livestreams of our Colosseum-A Creator Challenge participants and earn exclusive Drops. Don't miss out on all the rewards waiting for you!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/6e8b3995-236c-4c13-b286-3ddd0a4a70ba.png",
+   "detailsURL": "https://tfd.nexon.com/ko/drops/twitch",
+   "linkURL": "https://tfd.nexon.com/ko/drops/twitch",
+   "owner": "Nexon",
+   "game": {
+    "id": "2104758320",
+    "name": "The First Descendant",
+    "slug": "the-first-descendant",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2104758320_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-the-first-descendant"
+   },
+   "channels": [
+    "ornerybiscuitty",
+    "skonu",
+    "icetrixxxx",
+    "moxsy",
+    "dragoncrimm",
+    "sxventv"
+   ],
+   "channelCount": 6,
+   "drops": [
+    {
+     "name": "Transcendent Weapon Acquisition Boost",
+     "minutes": 15,
+     "startAt": "2026-12-18T05:00:00Z",
+     "endAt": "2026-12-31T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Acquisition Boost",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/acc6affe-8b53-451d-bc61-2329258146a1.png"
+      }
+     ]
+    },
+    {
+     "name": "Christmas Paints",
+     "minutes": 30,
+     "startAt": "2026-12-18T05:00:00Z",
+     "endAt": "2026-12-31T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Christmas Paints",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/1429f7ed-dd46-4856-a3df-a00ec350f6ff.png"
+      }
+     ]
+    },
+    {
+     "name": "Activator & Catalyst",
+     "minutes": 60,
+     "startAt": "2026-12-18T05:00:00Z",
+     "endAt": "2026-12-31T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Activator & Catalyst",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/438a2518-c9f0-4f26-a5f2-b2e1f2a8aeed.png"
+      }
+     ]
+    },
+    {
+     "name": "Slots",
+     "minutes": 90,
+     "startAt": "2026-12-18T05:00:00Z",
+     "endAt": "2026-12-31T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Slots",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0b2f3613-9f72-4c3c-a423-8201c4a9806f.png"
+      }
+     ]
+    },
+    {
+     "name": "Transcendent Trait Element",
+     "minutes": 120,
+     "startAt": "2026-12-18T05:00:00Z",
+     "endAt": "2026-12-31T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Trait Element",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/fd9dfad4-e602-4ed7-a0bf-85452bf8318d.png"
+      }
+     ]
+    },
+    {
+     "name": "Transcendent Wave Modulator",
+     "minutes": 150,
+     "startAt": "2026-12-18T05:00:00Z",
+     "endAt": "2026-12-31T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Wave Modulator",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/aa78d40e-db03-4aa5-b48c-3ee1ab34081b.png"
       }
      ]
     }
