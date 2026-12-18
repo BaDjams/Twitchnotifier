@@ -1,71 +1,11 @@
 {
- "updatedAt": "2026-12-18T20:27:50Z",
+ "updatedAt": "2026-12-18T23:51:45Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
   "newGames": "twitchnotifier-dz7n7k-nouveaux-jeux"
  },
  "campaigns": [
-  {
-   "id": "7ff7ea2e-544b-4c54-b4e6-112bbb604c9a",
-   "name": "TalkTo_MeGoose Charity 26",
-   "status": "ACTIVE",
-   "startAt": "2026-12-17T22:00:00Z",
-   "endAt": "2026-12-18T21:59:59.999Z",
-   "description": "TalkTo_MeGoose Charity 26",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/cdbc7104-596f-4f22-bec1-5637a3fd9944.png",
-   "detailsURL": "https://worldoftanks.eu/news/live-streams/festive-streams-december-2026/",
-   "linkURL": "https://worldoftanks.eu//news/guides-reviews/twitch-drops-guide/",
-   "owner": "Wargaming",
-   "game": {
-    "id": "27546",
-    "name": "World of Tanks",
-    "slug": "world-of-tanks",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/27546_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-world-of-tanks"
-   },
-   "channels": [
-    "talkto_megoose",
-    "damiensgaming",
-    "major_skills",
-    "draconis73"
-   ],
-   "channelCount": 4,
-   "drops": [
-    {
-     "name": "Drop 1",
-     "minutes": 240,
-     "startAt": "2026-12-17T22:00:00Z",
-     "endAt": "2026-12-18T21:59:59.999Z",
-     "rewards": [
-      {
-       "name": "2x Personal Reserves",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/92a692a9-0e73-4414-95b8-59dbd22ecf13.png"
-      },
-      {
-       "name": "2x Personal Reserves",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/82583575-36b4-488e-9e52-431d11792c82.png"
-      },
-      {
-       "name": "5x Consumables",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/4e242831-a26e-49f8-9e28-969e87e19038.png"
-      },
-      {
-       "name": "5x Consumables",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/712cf6eb-de26-486a-802a-c234ff655519.png"
-      },
-      {
-       "name": "5x Consumables",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/4a78d17d-6245-4eff-abec-e6b630f3de49.png"
-      },
-      {
-       "name": "1x 2D Style",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/bb27777c-ac26-4911-8e0b-e0566c8c6158.png"
-      }
-     ]
-    }
-   ]
-  },
   {
    "id": "8101361d-2fd3-4206-8539-7e871d1cb9c7",
    "name": "December Drops ",
@@ -133,6 +73,70 @@
       {
        "name": "Twitch Reward Chest",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0cb9ef9b-41c7-4e29-ba8e-1ce543439775",
+   "name": "MCS Madden Bowl Tiebreaks",
+   "status": "ACTIVE",
+   "startAt": "2026-12-18T23:00:00Z",
+   "endAt": "2026-12-19T02:59:59.999Z",
+   "description": "Tune in to earn twitch packs",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/3159d767-b2f2-45de-8560-513d59c2ab59.png",
+   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
+   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
+   "owner": "Electronic Arts",
+   "game": {
+    "id": "670138298",
+    "name": "Madden NFL 27",
+    "slug": "madden-nfl-27",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-madden-nfl-27"
+   },
+   "channels": [
+    "henry_773",
+    "dez805",
+    "cobo760",
+    "jmhtv_"
+   ],
+   "channelCount": 4,
+   "drops": [
+    {
+     "name": "Twitch Pack",
+     "minutes": 15,
+     "startAt": "2026-12-18T23:00:00Z",
+     "endAt": "2026-12-19T02:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/1351a4ed-7363-4b81-8a69-24b16b4310e4.png"
+      }
+     ]
+    },
+    {
+     "name": "Twitch Pack",
+     "minutes": 60,
+     "startAt": "2026-12-18T23:00:00Z",
+     "endAt": "2026-12-19T02:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/cc8a132d-4595-4f71-9be1-0096ecb27e2a.png"
+      }
+     ]
+    },
+    {
+     "name": "Twitch Pack",
+     "minutes": 120,
+     "startAt": "2026-12-18T23:00:00Z",
+     "endAt": "2026-12-19T02:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/619b7377-c43c-410a-af7e-c9f547219c03.png"
       }
      ]
     }
@@ -11349,6 +11353,101 @@
       {
        "name": "Jawrend",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c117d497-7e96-48d6-ad77-c6309f061d54.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "15182309-234b-4f78-9b33-de542aa2f8e1",
+   "name": "Veterancy & Raffle Boxes!",
+   "status": "ACTIVE",
+   "startAt": "2026-12-18T22:00:00Z",
+   "endAt": "2027-01-04T23:58:59.999Z",
+   "description": "Watch Mortal Online 2 content creators to earn Veterancy and Raffle Boxes! Veterancy can be used to obtain new Emotes, Fatalities and capes.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/0d9e4c56-4b34-4b29-9993-c364c93dbb54.png",
+   "detailsURL": "https://www.mortalonline2.com/new-twitch-drop-info-veterancy-and-raffle-boxes",
+   "linkURL": "https://www.mortalonline2.com/account/?pair_twitch",
+   "owner": "Star Vault AB",
+   "game": {
+    "id": "517282",
+    "name": "Mortal Online 2",
+    "slug": "mortal-online-2",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/517282_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-mortal-online-2"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Raffle Box",
+     "minutes": 120,
+     "startAt": "2026-12-18T22:00:00Z",
+     "endAt": "2027-01-04T23:58:59.999Z",
+     "rewards": [
+      {
+       "name": "Raffle Box",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f31b3ce2-60f9-460b-9105-3f2318c56847.png"
+      }
+     ]
+    },
+    {
+     "name": "Raffle Box",
+     "minutes": 180,
+     "startAt": "2026-12-18T22:00:00Z",
+     "endAt": "2027-01-04T23:58:59.999Z",
+     "rewards": [
+      {
+       "name": "Raffle Box",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f31b3ce2-60f9-460b-9105-3f2318c56847.png"
+      }
+     ]
+    },
+    {
+     "name": "5 Veterancy",
+     "minutes": 240,
+     "startAt": "2026-12-18T22:00:00Z",
+     "endAt": "2027-01-04T23:58:59.999Z",
+     "rewards": [
+      {
+       "name": "5 Veterancy",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/3ff2aba4-b926-4ce4-9897-e27db593dcc0.png"
+      }
+     ]
+    },
+    {
+     "name": "Raffle Box",
+     "minutes": 360,
+     "startAt": "2026-12-18T22:00:00Z",
+     "endAt": "2027-01-04T23:58:59.999Z",
+     "rewards": [
+      {
+       "name": "Raffle Box",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f31b3ce2-60f9-460b-9105-3f2318c56847.png"
+      }
+     ]
+    },
+    {
+     "name": "Raffle Box",
+     "minutes": 420,
+     "startAt": "2026-12-18T22:00:00Z",
+     "endAt": "2027-01-04T23:58:59.999Z",
+     "rewards": [
+      {
+       "name": "Raffle Box",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f31b3ce2-60f9-460b-9105-3f2318c56847.png"
+      }
+     ]
+    },
+    {
+     "name": "5 Veterancy",
+     "minutes": 480,
+     "startAt": "2026-12-18T22:00:00Z",
+     "endAt": "2027-01-04T23:58:59.999Z",
+     "rewards": [
+      {
+       "name": "5 Veterancy",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/55eebba1-034b-4d9f-9b54-6e98f7289115.png"
       }
      ]
     }
