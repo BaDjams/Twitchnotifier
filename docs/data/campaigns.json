@@ -1,340 +1,11 @@
 {
- "updatedAt": "2026-12-20T18:46:46Z",
+ "updatedAt": "2026-12-20T22:16:16Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
   "newGames": "twitchnotifier-dz7n7k-nouveaux-jeux"
  },
  "campaigns": [
-  {
-   "id": "cacdd704-99af-4e1a-bd66-ccf0d91cbd85",
-   "name": "December Drops ",
-   "status": "ACTIVE",
-   "startAt": "2026-12-20T17:00:00Z",
-   "endAt": "2026-12-20T20:29:59.999Z",
-   "description": "Coryphaeus Winter Drops",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/0c511c31-df8a-4b58-b759-4836aa9f53f8.png",
-   "detailsURL": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
-   "linkURL": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
-   "owner": "Coryphaeus Corp",
-   "game": {
-    "id": "707002701",
-    "name": "Coryphaeus Championships",
-    "slug": "coryphaeus-championships",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/707002701_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-coryphaeus-championships"
-   },
-   "channels": [
-    "coryphaeuschampionships"
-   ],
-   "channelCount": 1,
-   "drops": [
-    {
-     "name": "C",
-     "minutes": 90,
-     "startAt": "2026-12-20T17:00:00Z",
-     "endAt": "2026-12-20T20:29:59.999Z",
-     "rewards": [
-      {
-       "name": "💰 500 C-Coins ",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/08aec75b-fc8a-4460-8929-1a9f49a0ad0c.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "e8309ac0-a513-4920-a77c-0e2eae26d7a9",
-   "name": "WM 2026 ChS 1st (GF)",
-   "status": "ACTIVE",
-   "startAt": "2026-12-20T17:00:00Z",
-   "endAt": "2026-12-20T20:59:59.999Z",
-   "description": "Watch Tanki Online eSports match livestreams and get Epic Keys in Tanki Online",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/ae20082a-5ae2-4bec-b816-768074101f1b.jpeg",
-   "detailsURL": "https://tankionline.com/",
-   "linkURL": "https://tankionline.com/play/",
-   "owner": "APL Publishing Ltd",
-   "game": {
-    "id": "417810",
-    "name": "Tanki Online",
-    "slug": "tanki-online",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/417810_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-tanki-online"
-   },
-   "channels": [
-    "tankisport_ru",
-    "tankisport_en",
-    "tankisport_ru_2",
-    "tankisport_en_2"
-   ],
-   "channelCount": 4,
-   "drops": [
-    {
-     "name": "Drop 1",
-     "minutes": 20,
-     "startAt": "2026-12-20T17:00:00Z",
-     "endAt": "2026-12-20T20:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Epic Key",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e7e439fb-4418-4b0e-8d06-2f0390149f18.png"
-      }
-     ]
-    },
-    {
-     "name": "Drop 2",
-     "minutes": 30,
-     "startAt": "2026-12-20T17:00:00Z",
-     "endAt": "2026-12-20T20:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Epic Key",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e7e439fb-4418-4b0e-8d06-2f0390149f18.png"
-      }
-     ]
-    },
-    {
-     "name": "Drop 3",
-     "minutes": 45,
-     "startAt": "2026-12-20T17:00:00Z",
-     "endAt": "2026-12-20T20:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Epic Key",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e7e439fb-4418-4b0e-8d06-2f0390149f18.png"
-      }
-     ]
-    },
-    {
-     "name": "Drop 4",
-     "minutes": 60,
-     "startAt": "2026-12-20T17:00:00Z",
-     "endAt": "2026-12-20T20:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Epic Key",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e7e439fb-4418-4b0e-8d06-2f0390149f18.png"
-      }
-     ]
-    },
-    {
-     "name": "Drop 5",
-     "minutes": 90,
-     "startAt": "2026-12-20T17:00:00Z",
-     "endAt": "2026-12-20T20:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Epic Key",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e7e439fb-4418-4b0e-8d06-2f0390149f18.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "004bda30-c376-4f68-9906-b104c077ecad",
-   "name": "Пятница 18.12.2026",
-   "status": "ACTIVE",
-   "startAt": "2026-12-18T15:00:00Z",
-   "endAt": "2026-12-20T20:59:59.999Z",
-   "description": "Смотри прямые трансляции и получай награды!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/26c6683b-f97f-457c-bb26-cbc32efed54e.png",
-   "detailsURL": "https://playcaliber.com/",
-   "linkURL": "https://playcaliber.com/",
-   "owner": "1C-777 Limited",
-   "game": {
-    "id": "514013",
-    "name": "Caliber",
-    "slug": "caliber",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/514013_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-caliber"
-   },
-   "channels": [
-    "kodolov_",
-    "sk_explorer",
-    "instasnaiper",
-    "13raum13",
-    "basist_games",
-    "demon_lestat_yt",
-    "enot_02_02",
-    "panchu316",
-    "ii4ejiobod",
-    "vik__twitch",
-    "sawrway",
-    "brokenworldstm",
-    "shmodeyb",
-    "nesh1m",
-    "snegoff_show",
-    "pasha2222",
-    "alyona_ahapx19",
-    "0nlineru",
-    "6ackepbujijiuu",
-    "vladsafronow",
-    "zelehb_tv",
-    "mandarishmeow",
-    "dmitry_nobr",
-    "general_net",
-    "playcaliber",
-    "ulc3r_",
-    "4ejl_u3_geb9lhoctblx",
-    "spectr_streamtv",
-    "leoplaygg",
-    "4eptobka_54_",
-    "b0ssik___",
-    "pustoi_twitch",
-    "darkspiritdv",
-    "armir_game",
-    "diskateka_veka",
-    "hostilecrab2041",
-    "gyzlik_channel"
-   ],
-   "channelCount": 37,
-   "drops": [
-    {
-     "name": "20 000 credits 18.12",
-     "minutes": 20,
-     "startAt": "2026-12-18T15:00:00Z",
-     "endAt": "2026-12-20T20:59:59.999Z",
-     "rewards": [
-      {
-       "name": "20 000 credits 18.12",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9caac9de-e4fc-4abf-b345-0ab8409c4fe5.png"
-      }
-     ]
-    },
-    {
-     "name": "50 fragments 18.12",
-     "minutes": 30,
-     "startAt": "2026-12-18T15:00:00Z",
-     "endAt": "2026-12-20T20:59:59.999Z",
-     "rewards": [
-      {
-       "name": "50 fragments 18.12",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a09cbf40-b53d-4711-b832-fbebe6cd14c0.png"
-      }
-     ]
-    },
-    {
-     "name": "20 000 credits (2) 18.12",
-     "minutes": 45,
-     "startAt": "2026-12-18T15:00:00Z",
-     "endAt": "2026-12-20T20:59:59.999Z",
-     "rewards": [
-      {
-       "name": "20 000 credits (2) 18.12",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c35ab2df-1348-4ced-9519-8096f7a1960d.png"
-      }
-     ]
-    },
-    {
-     "name": "Army Surplus 18.12",
-     "minutes": 60,
-     "startAt": "2026-12-18T15:00:00Z",
-     "endAt": "2026-12-20T20:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Army Surplus 18.12",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/56b8accc-63bb-47f8-a939-20c29e136de1.png"
-      }
-     ]
-    },
-    {
-     "name": "20 000 credits (3) 18.12",
-     "minutes": 90,
-     "startAt": "2026-12-18T15:00:00Z",
-     "endAt": "2026-12-20T20:59:59.999Z",
-     "rewards": [
-      {
-       "name": "20 000 credits (3) 18.12",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/2cd44ec9-adb3-43e3-9f13-d11642468f88.png"
-      }
-     ]
-    },
-    {
-     "name": "Weapon container 18.12",
-     "minutes": 120,
-     "startAt": "2026-12-18T15:00:00Z",
-     "endAt": "2026-12-20T20:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Weapon container 18.12",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8bfa7850-eff2-4fd1-8150-a115d7c4d1ea.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "62d10aed-8dd9-42d5-9c03-9ff97157644d",
-   "name": "MD Drops Set 3",
-   "status": "ACTIVE",
-   "startAt": "2026-12-14T00:00:00Z",
-   "endAt": "2026-12-20T21:59:59.999Z",
-   "description": "Watch the official Mobile Dungeon stream on Twitch to obtain unique Drops.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/6dccde3f-b856-4971-b13b-73eabf3e8cfb.png",
-   "detailsURL": "https://playa-games.helpshift.com/hc/faq/463-twitch-drops/",
-   "linkURL": "https://mobiledungeon.com/",
-   "owner": "Playa-Games",
-   "game": {
-    "id": "383199964",
-    "name": "Mobile Dungeon",
-    "slug": "mobile-dungeon",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/383199964_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-mobile-dungeon"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "4x Arena Ticket",
-     "minutes": 30,
-     "startAt": "2026-12-14T00:00:00Z",
-     "endAt": "2026-12-20T21:59:59.999Z",
-     "rewards": [
-      {
-       "name": "4x Arena Ticket",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/53b886a3-0ada-4e6b-b81e-2a7744890b8f.png"
-      }
-     ]
-    },
-    {
-     "name": "25x Crystal",
-     "minutes": 60,
-     "startAt": "2026-12-14T00:00:00Z",
-     "endAt": "2026-12-20T21:59:59.999Z",
-     "rewards": [
-      {
-       "name": "25x Crystal",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0915103e-d274-4927-ab17-d418ea84e78e.png"
-      }
-     ]
-    },
-    {
-     "name": "24x Thirst for Adventure",
-     "minutes": 90,
-     "startAt": "2026-12-14T00:00:00Z",
-     "endAt": "2026-12-20T21:59:59.999Z",
-     "rewards": [
-      {
-       "name": "24x Thirst for Adventure",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6f80251a-aef5-426d-975b-21216eb9f24a.png"
-      }
-     ]
-    },
-    {
-     "name": "6x Dungeon Key",
-     "minutes": 120,
-     "startAt": "2026-12-14T00:00:00Z",
-     "endAt": "2026-12-20T21:59:59.999Z",
-     "rewards": [
-      {
-       "name": "6x Dungeon Key",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/fb3ff759-41c6-4acb-a871-1055b8b4db6e.png"
-      }
-     ]
-    }
-   ]
-  },
   {
    "id": "3ff5f7be-9c10-40da-9ba2-a32d4414f11d",
    "name": "S&F Drops 3/3",
@@ -1227,6 +898,43 @@
       {
        "name": "Top Cut 2 Packs+100 Flux",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d41d5aa0-4ff7-438b-8eff-1442d671faf0.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3ad2a070-1bdb-44c4-b07a-1e952618b521",
+   "name": "December Drops ",
+   "status": "ACTIVE",
+   "startAt": "2026-12-20T20:30:00Z",
+   "endAt": "2026-12-21T00:29:59.999Z",
+   "description": "Coryphaeus Winter Drops",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/c3f59a4c-d499-42c2-8a96-975491081f42.png",
+   "detailsURL": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
+   "linkURL": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
+   "owner": "Coryphaeus Corp",
+   "game": {
+    "id": "707002701",
+    "name": "Coryphaeus Championships",
+    "slug": "coryphaeus-championships",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/707002701_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-coryphaeus-championships"
+   },
+   "channels": [
+    "coryphaeuschampionships"
+   ],
+   "channelCount": 1,
+   "drops": [
+    {
+     "name": "c",
+     "minutes": 90,
+     "startAt": "2026-12-20T20:30:00Z",
+     "endAt": "2026-12-21T00:29:59.999Z",
+     "rewards": [
+      {
+       "name": "💰 500 C-Coins ",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/08aec75b-fc8a-4460-8929-1a9f49a0ad0c.png"
       }
      ]
     }
