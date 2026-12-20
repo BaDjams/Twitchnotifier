@@ -1,343 +1,11 @@
 {
- "updatedAt": "2026-12-19T19:44:56Z",
+ "updatedAt": "2026-12-20T01:49:29Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
   "newGames": "twitchnotifier-dz7n7k-nouveaux-jeux"
  },
  "campaigns": [
-  {
-   "id": "78fef220-6354-4307-bc57-df366b04ffbc",
-   "name": "December Drops ",
-   "status": "ACTIVE",
-   "startAt": "2026-12-19T16:00:00Z",
-   "endAt": "2026-12-19T19:59:59.999Z",
-   "description": "Coryphaeus Winter Drops",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/42c3ecd9-c908-48ff-8c31-5825208dcfb6.png",
-   "detailsURL": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
-   "linkURL": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
-   "owner": "Coryphaeus Corp",
-   "game": {
-    "id": "707002701",
-    "name": "Coryphaeus Championships",
-    "slug": "coryphaeus-championships",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/707002701_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-coryphaeus-championships"
-   },
-   "channels": [
-    "coryphaeuschampionships"
-   ],
-   "channelCount": 1,
-   "drops": [
-    {
-     "name": "c",
-     "minutes": 90,
-     "startAt": "2026-12-19T16:00:00Z",
-     "endAt": "2026-12-19T19:59:59.999Z",
-     "rewards": [
-      {
-       "name": "💰 500 C-Coins ",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/08aec75b-fc8a-4460-8929-1a9f49a0ad0c.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "41cbc7cd-20d8-4079-8d1b-6c8de035c452",
-   "name": "Grand Prix Day 1 and 2",
-   "status": "ACTIVE",
-   "startAt": "2026-12-18T11:00:00Z",
-   "endAt": "2026-12-19T22:59:59.999Z",
-   "description": "Watch Chrono CCG Grand Prix streams and earn 1 Escalation Pack for each hour watched, up to 5 packs. Watch time adds up across Day 1 and Day 2.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/12394fd3-0df3-43bb-a8b9-deb4934ca296.png",
-   "detailsURL": "https://playchrono.com/twitch",
-   "linkURL": "https://playchrono.com/twitch",
-   "owner": "Infinite Or Bust Inc.",
-   "game": {
-    "id": "432605851",
-    "name": "Chrono CCG",
-    "slug": "chrono-ccg",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/432605851_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-chrono-ccg"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Hour 1",
-     "minutes": 60,
-     "startAt": "2026-12-18T11:00:00Z",
-     "endAt": "2026-12-19T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Grand Prix 1 Pack (Hr 1)",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a2d02491-a153-4a24-aab1-511b7aeaa40b.png"
-      }
-     ]
-    },
-    {
-     "name": "Hour 2",
-     "minutes": 120,
-     "startAt": "2026-12-18T11:00:00Z",
-     "endAt": "2026-12-19T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Grand Prix 1 Pack (Hr 2)",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/89e38f45-e7f3-4f51-aee2-53f93102a802.png"
-      }
-     ]
-    },
-    {
-     "name": "Hour 3",
-     "minutes": 180,
-     "startAt": "2026-12-18T11:00:00Z",
-     "endAt": "2026-12-19T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Grand Prix 1 Pack (Hr 3)",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/bdead13e-8d78-410c-ba53-d3b6b6c1b102.png"
-      }
-     ]
-    },
-    {
-     "name": "Hour 4",
-     "minutes": 240,
-     "startAt": "2026-12-18T11:00:00Z",
-     "endAt": "2026-12-19T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Grand Prix 1 Pack (Hr 4)",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9c2c53aa-ea99-4f0d-bb23-6e146028ccde.png"
-      }
-     ]
-    },
-    {
-     "name": "Hour 5",
-     "minutes": 300,
-     "startAt": "2026-12-18T11:00:00Z",
-     "endAt": "2026-12-19T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Grand Prix 1 Pack (Hr 5)",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/3d4f62d8-d41b-4119-939e-e95fad40521c.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "f886119a-b6e7-46ad-bb8e-75c2bdefe26d",
-   "name": "GlobalMasters'26 Extra #3",
-   "status": "ACTIVE",
-   "startAt": "2026-12-19T00:00:00Z",
-   "endAt": "2026-12-19T23:29:59.999Z",
-   "description": "Thanks for showing up, Commanders. Extra Twitch Drops are unlocked, so tune in to the Global Masters 2026 Finals to earn them!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/71f2e061-57b9-435e-aff7-b44bd5bfa6a9.png",
-   "detailsURL": "https://artstorm.com/en-US/news/global-masters-2026-tournament",
-   "linkURL": "https://artstorm.com/cabinet/connect-twitch",
-   "owner": "Artstorm FZE",
-   "game": {
-    "id": "423797288",
-    "name": "Modern Warships",
-    "slug": "modern-warships",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/423797288_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-modern-warships"
-   },
-   "channels": [
-    "modernwarships",
-    "modernwarships_ru"
-   ],
-   "channelCount": 2,
-   "drops": [
-    {
-     "name": "2 Master Container Keys",
-     "minutes": 30,
-     "startAt": "2026-12-19T00:00:00Z",
-     "endAt": "2026-12-19T23:29:59.999Z",
-     "rewards": [
-      {
-       "name": "2 Master Container Keys",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/86dfda5a-0c83-4d37-84cb-09edab1a8634.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "0456acbe-6b17-4e6e-b8b3-7c807fc5da01",
-   "name": "December Drops",
-   "status": "ACTIVE",
-   "startAt": "2026-12-19T00:00:00Z",
-   "endAt": "2026-12-19T23:59:59.999Z",
-   "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/e466ec5a-3355-462c-b4fa-fe9f665570c8.png",
-   "detailsURL": "https://www.quinfall.com/twitch-drops",
-   "linkURL": "https://www.quinfall.com/twitch-drops",
-   "owner": "Vawraek Technology",
-   "game": {
-    "id": "2128139746",
-    "name": "The Quinfall",
-    "slug": "the-quinfall",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-the-quinfall"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Twitch Reward Chest",
-     "minutes": 150,
-     "startAt": "2026-12-19T00:00:00Z",
-     "endAt": "2026-12-19T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Reward Chest",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
-      }
-     ]
-    },
-    {
-     "name": "Twitch Reward Chest",
-     "minutes": 300,
-     "startAt": "2026-12-19T00:00:00Z",
-     "endAt": "2026-12-19T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Reward Chest",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "c92f131f-afbe-44e1-bc2f-e949fb99097e",
-   "name": "Winter Fest Sub Drops",
-   "status": "ACTIVE",
-   "startAt": "2026-12-04T00:00:00Z",
-   "endAt": "2026-12-19T23:59:59.999Z",
-   "description": "Join the streamer subscription program and earn high-value rewards.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/3b6798ab-1ef0-4847-bac6-295b03fc6e09.png",
-   "detailsURL": "https://www.playdeltaforce.com/act/twitchdrops/index.html",
-   "linkURL": "https://www.playdeltaforce.com/act/twitchdrops/index.html",
-   "owner": "Level Infinite",
-   "game": {
-    "id": "1282866981",
-    "name": "Delta Force",
-    "slug": "delta-force-hawk-ops",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1282866981_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-delta-force-hawk-ops"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "M1014 - Clean Evac",
-     "minutes": 0,
-     "startAt": "2026-12-04T00:00:00Z",
-     "endAt": "2026-12-19T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "M1014 - Clean Evac",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/51856deb-2e08-4489-8736-073b57b97414.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "e9f8485f-0c90-4598-a225-321474f5852b",
-   "name": "Dragonwilds Luminance",
-   "status": "ACTIVE",
-   "startAt": "2026-12-08T12:00:00Z",
-   "endAt": "2026-12-19T23:59:59.999Z",
-   "description": "Dragonwilds' latest update adds the iconic Prayer skill in our new update, Luminance. Discover a new Elven outpost emerging from the fog, meet new characters and embark on a continent wide quest!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/10fa6adb-7a0f-4eb9-b945-1475b2563fc3.png",
-   "detailsURL": "https://www.twitch.tv/drops/campaigns",
-   "linkURL": "https://www.twitch.tv",
-   "owner": "Twitch Gaming",
-   "game": {
-    "id": "2124871354",
-    "name": "RuneScape: Dragonwilds",
-    "slug": "runescape-dragonwilds",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2124871354_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-runescape-dragonwilds"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Dragonwilds Prayer Icon",
-     "minutes": 60,
-     "startAt": "2026-12-08T12:00:00Z",
-     "endAt": "2026-12-19T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Dragonwilds Prayer Icon",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c8a0f6f2-0a01-4593-b18f-67974c7acdbb.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "732e0bc1-caaf-48b6-882b-22bb8037327f",
-   "name": "Quickybaby Charity 2026",
-   "status": "ACTIVE",
-   "startAt": "2026-12-19T12:00:00Z",
-   "endAt": "2026-12-19T23:59:59.999Z",
-   "description": "Quickybaby Charity 26",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/67721a33-920e-4a5b-b2ee-28cf62784273.png",
-   "detailsURL": "https://worldoftanks.eu/news/live-streams/festive-streams-december-2026/",
-   "linkURL": "https://worldoftanks.eu//news/guides-reviews/twitch-drops-guide/",
-   "owner": "Wargaming",
-   "game": {
-    "id": "27546",
-    "name": "World of Tanks",
-    "slug": "world-of-tanks",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/27546_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-world-of-tanks"
-   },
-   "channels": [
-    "quickybaby"
-   ],
-   "channelCount": 1,
-   "drops": [
-    {
-     "name": "Drop 1",
-     "minutes": 240,
-     "startAt": "2026-12-19T12:00:00Z",
-     "endAt": "2026-12-19T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "2x Personal Reserves",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/123da292-d270-4c13-baa2-216980109f3d.png"
-      },
-      {
-       "name": "2x Personal Reserves",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0371859e-b8df-493e-a5b7-9c65b6ba7cb8.png"
-      },
-      {
-       "name": "5x Consumables",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6accc7c7-c60d-48ac-8c3d-f96a3f2569dc.png"
-      },
-      {
-       "name": "5x Consumables",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6cbf2382-4a95-4316-90bc-af549e67fd97.png"
-      },
-      {
-       "name": "5x Consumables",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c93a3b11-2910-4641-86d3-a473c04474e7.png"
-      },
-      {
-       "name": "1x 2D Style",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/956aa76d-aced-40c8-9bcc-27856a682fe1.png"
-      }
-     ]
-    }
-   ]
-  },
   {
    "id": "3395bebc-7303-426a-9413-dd8ac0f72437",
    "name": "Madden 27 ZC 12/19",
@@ -2016,6 +1684,7 @@
     "lootenant",
     "zsombey",
     "maexel",
+    "coachingsf",
     "knightisko",
     "szonettisf",
     "n3utr4lsf",
@@ -2043,7 +1712,7 @@
     "chris2000_sf",
     "gorgoss"
    ],
-   "channelCount": 30,
+   "channelCount": 31,
    "drops": [
     {
      "name": "Gilded Drop",
@@ -2190,6 +1859,7 @@
     "lootenant",
     "zsombey",
     "maexel",
+    "coachingsf",
     "knightisko",
     "szonettisf",
     "n3utr4lsf",
@@ -2217,7 +1887,7 @@
     "chris2000_sf",
     "gorgoss"
    ],
-   "channelCount": 30,
+   "channelCount": 31,
    "drops": [
     {
      "name": "Gilded Drop",
@@ -2340,6 +2010,7 @@
     "lootenant",
     "zsombey",
     "maexel",
+    "coachingsf",
     "knightisko",
     "szonettisf",
     "n3utr4lsf",
@@ -2367,7 +2038,7 @@
     "chris2000_sf",
     "gorgoss"
    ],
-   "channelCount": 30,
+   "channelCount": 31,
    "drops": [
     {
      "name": "Gilded Drop",
@@ -2607,6 +2278,53 @@
       {
        "name": "Tactical Consumables Set",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/203e1a32-c0fc-4a46-bbb9-0ca0a0e5e046.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "babb7048-9fb8-4167-a5e6-8655f05ec4d2",
+   "name": "December Drops",
+   "status": "ACTIVE",
+   "startAt": "2026-12-20T00:00:00Z",
+   "endAt": "2026-12-20T23:59:59.999Z",
+   "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/d77aef25-01cd-40a1-9089-c8da7b66316b.png",
+   "detailsURL": "https://www.quinfall.com/twitch-drops",
+   "linkURL": "https://www.quinfall.com/twitch-drops",
+   "owner": "Vawraek Technology",
+   "game": {
+    "id": "2128139746",
+    "name": "The Quinfall",
+    "slug": "the-quinfall",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-the-quinfall"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Twitch Reward Chest",
+     "minutes": 150,
+     "startAt": "2026-12-20T00:00:00Z",
+     "endAt": "2026-12-20T23:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Reward Chest",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
+      }
+     ]
+    },
+    {
+     "name": "Twitch Reward Chest",
+     "minutes": 300,
+     "startAt": "2026-12-20T00:00:00Z",
+     "endAt": "2026-12-20T23:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Reward Chest",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
       }
      ]
     }
@@ -8578,6 +8296,53 @@
       {
        "name": "1x Snowman Giga Plush",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/733380b2-72a1-47ae-a650-9b5a0f995ed1.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "649a07ba-94f4-4cc8-b2dd-79a38b02d9fd",
+   "name": "Gift Back Cosmetics",
+   "status": "ACTIVE",
+   "startAt": "2026-12-19T19:54:22Z",
+   "endAt": "2026-12-29T23:59:59.999Z",
+   "description": "Get involved in this Stream Arena RPG Twitch Drop! The Gift back cosmetics are only available via Twitch Drops.\n\nWarning: This was released earlier this year.\nIf you already own this drop, you will not be able to receive it twice.\n",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/7b359e92-351e-4594-af02-f89e2a092a0e.png",
+   "detailsURL": "https://streamarenarpg.com/drops_info.html",
+   "linkURL": "https://streamarenarpg.com/link_twitch.php",
+   "owner": "Ayrton Alexis",
+   "game": {
+    "id": "1856692696",
+    "name": "Stream Arena RPG",
+    "slug": "stream-arena-rpg",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1856692696_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-stream-arena-rpg"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Golden Gift Back",
+     "minutes": 0,
+     "startAt": "2026-12-19T19:54:22Z",
+     "endAt": "2026-12-29T23:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Big Gift",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6bb6ef5d-b84b-4503-adcc-0170f703a542.png"
+      }
+     ]
+    },
+    {
+     "name": "Gift Back",
+     "minutes": 45,
+     "startAt": "2026-12-19T19:54:22Z",
+     "endAt": "2026-12-29T23:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Small Gift",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/5a17786d-8239-4f44-a185-f4c599c81625.png"
       }
      ]
     }
