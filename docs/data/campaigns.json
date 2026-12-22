@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T00:24:13Z",
+ "updatedAt": "2026-12-22T06:59:06Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
@@ -7,13 +7,13 @@
  },
  "campaigns": [
   {
-   "id": "d79fad37-b5d6-4fc8-b811-4f3810911f8b",
+   "id": "b9ea1cc9-e64b-41f4-a4a2-19322bffbd74",
    "name": "December Drops ",
    "status": "ACTIVE",
-   "startAt": "2026-12-22T00:00:00Z",
-   "endAt": "2026-12-22T02:59:59.999Z",
+   "startAt": "2026-12-22T03:00:00Z",
+   "endAt": "2026-12-22T06:59:59.999Z",
    "description": "Coryphaeus Winter Drops",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/225b1321-6245-40e2-85d5-59f8a097c204.png",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/e1ce53b9-fe33-46f8-80ee-121d11462166.png",
    "detailsURL": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
    "linkURL": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
    "owner": "Coryphaeus Corp",
@@ -31,275 +31,13 @@
    "drops": [
     {
      "name": "c",
-     "minutes": 60,
-     "startAt": "2026-12-22T00:00:00Z",
-     "endAt": "2026-12-22T02:59:59.999Z",
+     "minutes": 120,
+     "startAt": "2026-12-22T03:00:00Z",
+     "endAt": "2026-12-22T06:59:59.999Z",
      "rewards": [
       {
        "name": "💰 500 C-Coins ",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/08aec75b-fc8a-4460-8929-1a9f49a0ad0c.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "93a769c4-4e97-4834-8bd3-acda15f49c8b",
-   "name": "FC Pro Open Matchday 6",
-   "status": "ACTIVE",
-   "startAt": "2026-12-21T17:00:00Z",
-   "endAt": "2026-12-22T03:59:59.999Z",
-   "description": "FC Pro Open Matchday 6",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/c55ced65-d95d-445b-b298-d3e4867faebd.png",
-   "detailsURL": "https://www.ea.com/games/ea-sports-fc/fc-pro/how-to-earn-rewards",
-   "linkURL": "https://www.ea.com/twitchlinking",
-   "owner": "Electronic Arts",
-   "game": {
-    "id": "123184772",
-    "name": "EA Sports FC 27",
-    "slug": "ea-sports-fc-27",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/123184772_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-ea-sports-fc-27"
-   },
-   "channels": [
-    "easportsfc"
-   ],
-   "channelCount": 1,
-   "drops": [
-    {
-     "name": "82+ x5 Players Pack",
-     "minutes": 15,
-     "startAt": "2026-12-21T17:00:00Z",
-     "endAt": "2026-12-22T03:59:59.999Z",
-     "rewards": [
-      {
-       "name": "82+ x5 Players Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d609901c-3bc5-4b4a-8d2c-8141d1804ad9.png"
-      }
-     ]
-    },
-    {
-     "name": "FC Pro Team 3 Guarantee Pack",
-     "minutes": 60,
-     "startAt": "2026-12-21T17:00:00Z",
-     "endAt": "2026-12-22T03:59:59.999Z",
-     "rewards": [
-      {
-       "name": "FCPro Team3 GuaranteePack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/29458df9-619e-43ca-a05a-318ca8c31815.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "c3de4aef-c0e0-4d02-934a-a3beb20c65ef",
-   "name": "Permafrost Open Directory",
-   "status": "ACTIVE",
-   "startAt": "2026-12-18T05:00:00Z",
-   "endAt": "2026-12-22T04:59:59.999Z",
-   "description": "Celebrate Permafrost by watching your favorite creators play College Football 27 and earn drops to power up your ultimate team! ",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/b86aa23f-9a54-4ec2-911d-5005b27b5313.png",
-   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
-   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
-   "owner": "Electronic Arts",
-   "game": {
-    "id": "1678532194",
-    "name": "EA Sports College Football 27",
-    "slug": "ea-sports-college-football-27",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1678532194_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-ea-sports-college-football-27"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "CFB Twitch Pack",
-     "minutes": 15,
-     "startAt": "2026-12-18T05:00:00Z",
-     "endAt": "2026-12-22T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "CFB Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/18d807dc-8b9f-419e-858d-f2ef41320124.png"
-      }
-     ]
-    },
-    {
-     "name": "CFB Twitch Pack",
-     "minutes": 30,
-     "startAt": "2026-12-18T05:00:00Z",
-     "endAt": "2026-12-22T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "CFB Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0e226fc1-f4f7-4f8a-9f90-9db8dbd2f69a.png"
-      }
-     ]
-    },
-    {
-     "name": "CFB Twitch Pack",
-     "minutes": 45,
-     "startAt": "2026-12-18T05:00:00Z",
-     "endAt": "2026-12-22T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "CFB Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/af240e35-3723-4246-9158-d1ca7a6fe2ba.png"
-      }
-     ]
-    },
-    {
-     "name": "CFB Twitch Pack",
-     "minutes": 60,
-     "startAt": "2026-12-18T05:00:00Z",
-     "endAt": "2026-12-22T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "CFB Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/19ce0df9-c9e0-437c-a6f9-ceec3f21ca0e.png"
-      }
-     ]
-    },
-    {
-     "name": "CFB Super Twitch Pack",
-     "minutes": 120,
-     "startAt": "2026-12-18T05:00:00Z",
-     "endAt": "2026-12-22T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "CFB Super Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d00a650f-33d3-44cc-9fa0-bfbbbe3cd72d.png"
-      }
-     ]
-    },
-    {
-     "name": "CFB Twitch Pack",
-     "minutes": 180,
-     "startAt": "2026-12-18T05:00:00Z",
-     "endAt": "2026-12-22T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "CFB Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6acb42db-8ccc-4c1a-8baa-b655ac99da58.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ac4c8a43-2362-4501-88bb-5555c4989de9",
-   "name": "Madden 27 ZC 12/21",
-   "status": "ACTIVE",
-   "startAt": "2026-12-21T05:00:00Z",
-   "endAt": "2026-12-22T04:59:59.999Z",
-   "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/87eb07d1-c205-483b-8177-5ab5421a4953.png",
-   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
-   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
-   "owner": "Electronic Arts",
-   "game": {
-    "id": "670138298",
-    "name": "Madden NFL 27",
-    "slug": "madden-nfl-27",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-madden-nfl-27"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Madden Twitch Pack",
-     "minutes": 15,
-     "startAt": "2026-12-21T05:00:00Z",
-     "endAt": "2026-12-22T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Madden Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/da83e37d-f0eb-4feb-92b3-c34962d3610f.png"
-      }
-     ]
-    },
-    {
-     "name": "Madden Twitch Pack",
-     "minutes": 30,
-     "startAt": "2026-12-21T05:00:00Z",
-     "endAt": "2026-12-22T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Madden Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f81cb913-5b27-4322-8926-4f16b8521d19.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ccc3735e-5d0a-4a2a-9f6d-24dd8792e010",
-   "name": "DK Online Part. 2",
-   "status": "ACTIVE",
-   "startAt": "2026-12-03T00:00:00Z",
-   "endAt": "2026-12-22T07:59:59.999Z",
-   "description": "DK online Steam Drops Event! Watch the DK online stream on Twitch to obtain Drops.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/584b84a5-5e85-47c7-a44d-37c87a1d1fa5.png",
-   "detailsURL": "https://dk.masanggames.com/",
-   "linkURL": "https://drops.masanggames.com/link?product=dk",
-   "owner": "마상소프트",
-   "game": {
-    "id": "511144",
-    "name": "DK Online",
-    "slug": "dk-online",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/511144_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-dk-online"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Eos Enriched Healing Potion 500ea",
-     "minutes": 60,
-     "startAt": "2026-12-03T00:00:00Z",
-     "endAt": "2026-12-22T07:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Eos Enriched Healing Poti",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/65bba479-8b83-4be9-9779-07fe9a73171d.png"
-      }
-     ]
-    },
-    {
-     "name": "Eos Dragon's Blessing 5EA",
-     "minutes": 120,
-     "startAt": "2026-12-03T00:00:00Z",
-     "endAt": "2026-12-22T07:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Eos Dragon's Blessing 5EA",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/468a5f58-acd1-409d-a590-28ae6788b1c9.png"
-      }
-     ]
-    },
-    {
-     "name": "Bloody Gold Box [30ea]",
-     "minutes": 240,
-     "startAt": "2026-12-03T00:00:00Z",
-     "endAt": "2026-12-22T07:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Bloody Gold Box [30ea]",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/fd72b231-d199-4385-8094-a9a5c8972298.png"
-      }
-     ]
-    },
-    {
-     "name": "Eos Blessed Magical Catalyst [5000ea]",
-     "minutes": 360,
-     "startAt": "2026-12-03T00:00:00Z",
-     "endAt": "2026-12-22T07:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Eos Blessed Magical Catal",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8996f578-aa80-4578-9229-52841bce93be.png"
       }
      ]
     }
@@ -1687,6 +1425,53 @@
       {
        "name": "Oroberyl*150",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e1064ca4-0a8d-4766-8fa0-7fd65a79f5ee.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4bf0373a-3429-4a1a-9206-128b553bdc93",
+   "name": "Madden 27 ZC 12/22",
+   "status": "ACTIVE",
+   "startAt": "2026-12-22T05:00:00Z",
+   "endAt": "2026-12-23T04:59:59.999Z",
+   "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/bb3c4a95-5fc1-4338-b46f-95941cbefc15.png",
+   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
+   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
+   "owner": "Electronic Arts",
+   "game": {
+    "id": "670138298",
+    "name": "Madden NFL 27",
+    "slug": "madden-nfl-27",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-madden-nfl-27"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Madden Twitch Pack",
+     "minutes": 15,
+     "startAt": "2026-12-22T05:00:00Z",
+     "endAt": "2026-12-23T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Madden Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/bf27e49e-10b5-40e5-9ac7-a1bba38d2fce.png"
+      }
+     ]
+    },
+    {
+     "name": "Madden Twitch Pack",
+     "minutes": 30,
+     "startAt": "2026-12-22T05:00:00Z",
+     "endAt": "2026-12-23T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Madden Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ff928c83-143f-4855-b5be-9e2c20a142a0.png"
       }
      ]
     }
@@ -6368,6 +6153,77 @@
       {
        "name": "Blessed Soulstone",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/130ded95-02bd-4049-84d1-683696dd3517.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e925d489-9e98-4697-a7e5-67458edb8517",
+   "name": "DK Online Part. 3",
+   "status": "ACTIVE",
+   "startAt": "2026-12-22T00:00:00Z",
+   "endAt": "2026-12-29T07:59:59.999Z",
+   "description": "DK online Steam Drops Event! Watch the DK online stream on Twitch to obtain Drops.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/f9cf987a-dd3c-4179-9299-357986bfb609.png",
+   "detailsURL": "https://dk.masanggames.com/",
+   "linkURL": "https://drops.masanggames.com/link?product=dk",
+   "owner": "마상소프트",
+   "game": {
+    "id": "511144",
+    "name": "DK Online",
+    "slug": "dk-online",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/511144_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-dk-online"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Eos Enriched Healing Potion 500ea",
+     "minutes": 60,
+     "startAt": "2026-12-22T00:00:00Z",
+     "endAt": "2026-12-29T07:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Eos Enriched Healing Poti",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/65bba479-8b83-4be9-9779-07fe9a73171d.png"
+      }
+     ]
+    },
+    {
+     "name": "Eos Dragon's Blessing 5EA",
+     "minutes": 120,
+     "startAt": "2026-12-22T00:00:00Z",
+     "endAt": "2026-12-29T07:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Eos Dragon's Blessing 5EA",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/468a5f58-acd1-409d-a590-28ae6788b1c9.png"
+      }
+     ]
+    },
+    {
+     "name": "Bloody Gold Box [30ea]",
+     "minutes": 240,
+     "startAt": "2026-12-22T00:00:00Z",
+     "endAt": "2026-12-29T07:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Bloody Gold Box [30ea]",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/fd72b231-d199-4385-8094-a9a5c8972298.png"
+      }
+     ]
+    },
+    {
+     "name": "Eos Blessed Magical Catalyst [5000ea]",
+     "minutes": 360,
+     "startAt": "2026-12-22T00:00:00Z",
+     "endAt": "2026-12-29T07:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Eos Blessed Magical Catal",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8996f578-aa80-4578-9229-52841bce93be.png"
       }
      ]
     }
@@ -12647,6 +12503,89 @@
       {
        "name": "Skittering Bird Trap",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/2a769443-ea8c-409f-8434-0c5c90e9ace8.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f0a3ce36-0994-4e5e-8000-23d003174903",
+   "name": "V4.0 Wuthering Waves ",
+   "status": "ACTIVE",
+   "startAt": "2026-12-22T03:00:00Z",
+   "endAt": "2027-01-19T02:58:59.999Z",
+   "description": "The V4.0 Wuthering Waves Twitch Drops event has commenced!  By streaming Wuthering Waves, you enable your viewers to claim multiple rewards, including the Astrite!  Hasten to broadcast Wuthering Waves, and bestow rewards upon your devoted audience!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/d26fa027-ad86-4485-a8eb-07dc1f79ad69.jpeg",
+   "detailsURL": "https://twitchdrops-wutheringwaves.kurogames-global.com/?source=twitch",
+   "linkURL": "https://twitchdrops-wutheringwaves.kurogames-global.com/?source=twitch",
+   "owner": "KURO GAMES",
+   "game": {
+    "id": "209738946",
+    "name": "Wuthering Waves",
+    "slug": "wuthering-waves",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/209738946_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-wuthering-waves"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Shell Credit*25000",
+     "minutes": 15,
+     "startAt": "2026-12-22T03:00:00Z",
+     "endAt": "2027-01-19T02:58:59.999Z",
+     "rewards": [
+      {
+       "name": "Shell Credit*25000",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/cbb83ef9-83a6-4795-a414-a3f383658358.png"
+      }
+     ]
+    },
+    {
+     "name": "Medium Resonance Potion*5",
+     "minutes": 30,
+     "startAt": "2026-12-22T03:00:00Z",
+     "endAt": "2027-01-19T02:58:59.999Z",
+     "rewards": [
+      {
+       "name": "Medium Resonance Potion*5",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/81847c8f-2eed-48d7-8a93-945593cfd0cc.png"
+      }
+     ]
+    },
+    {
+     "name": "Advanced Energy Core*3",
+     "minutes": 60,
+     "startAt": "2026-12-22T03:00:00Z",
+     "endAt": "2027-01-19T02:58:59.999Z",
+     "rewards": [
+      {
+       "name": "Advanced Energy Core*3",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d36174fe-2e9a-41cd-b68c-52717a4cb5b0.png"
+      }
+     ]
+    },
+    {
+     "name": "Advanced Energy Bag*2",
+     "minutes": 90,
+     "startAt": "2026-12-22T03:00:00Z",
+     "endAt": "2027-01-19T02:58:59.999Z",
+     "rewards": [
+      {
+       "name": "Advanced Energy Bag*2",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/2b18558f-413b-4c8b-adfe-346dfbb63079.png"
+      }
+     ]
+    },
+    {
+     "name": "Astrite*50",
+     "minutes": 120,
+     "startAt": "2026-12-22T03:00:00Z",
+     "endAt": "2027-01-19T02:58:59.999Z",
+     "rewards": [
+      {
+       "name": "Astrite*50",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/af3f609b-cc25-4283-a67e-a1dd99dc052f.png"
       }
      ]
     }
