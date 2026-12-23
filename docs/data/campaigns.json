@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T20:47:38Z",
+ "updatedAt": "2026-12-23T01:15:05Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
@@ -7,13 +7,13 @@
  },
  "campaigns": [
   {
-   "id": "a33b1326-ed6a-4fc2-b5e7-5ef1551a9aa7",
-   "name": "December Drops ",
+   "id": "21855755-bb54-4fc9-949e-32321b0aa399",
+   "name": " December Drops ",
    "status": "ACTIVE",
-   "startAt": "2026-12-22T19:00:00Z",
-   "endAt": "2026-12-22T22:59:59.999Z",
+   "startAt": "2026-12-22T23:14:10Z",
+   "endAt": "2026-12-23T01:59:59.999Z",
    "description": "Coryphaeus Winter Drops",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/28b6d7bf-879e-443c-9ed9-b796d62c3a92.png",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/1272c0a3-9ef5-466e-adea-f6ea08624685.png",
    "detailsURL": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
    "linkURL": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
    "owner": "Coryphaeus Corp",
@@ -31,48 +31,13 @@
    "drops": [
     {
      "name": "c",
-     "minutes": 90,
-     "startAt": "2026-12-22T19:00:00Z",
-     "endAt": "2026-12-22T22:59:59.999Z",
+     "minutes": 60,
+     "startAt": "2026-12-22T23:14:10Z",
+     "endAt": "2026-12-23T01:59:59.999Z",
      "rewards": [
       {
        "name": "💰 500 C-Coins ",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/08aec75b-fc8a-4460-8929-1a9f49a0ad0c.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "e8f7ea04-f9a4-4094-82f1-c8471d72b29c",
-   "name": "December Drops",
-   "status": "ACTIVE",
-   "startAt": "2026-12-22T00:00:00Z",
-   "endAt": "2026-12-22T23:59:59.999Z",
-   "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/94218975-ba0a-4a8a-9f21-f184d7beaaa6.png",
-   "detailsURL": "https://www.quinfall.com/twitch-drops",
-   "linkURL": "https://www.quinfall.com/twitch-drops",
-   "owner": "Vawraek Technology",
-   "game": {
-    "id": "2128139746",
-    "name": "The Quinfall",
-    "slug": "the-quinfall",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-the-quinfall"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Twitch Reward Chest",
-     "minutes": 180,
-     "startAt": "2026-12-22T00:00:00Z",
-     "endAt": "2026-12-22T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Reward Chest",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
       }
      ]
     }
@@ -156,6 +121,55 @@
       {
        "name": "Oroberyl*150",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e1064ca4-0a8d-4766-8fa0-7fd65a79f5ee.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "510c6d69-7225-4733-ae83-18316f7ba741",
+   "name": "CFB Rundown",
+   "status": "ACTIVE",
+   "startAt": "2026-12-23T00:30:00Z",
+   "endAt": "2026-12-23T02:59:59.999Z",
+   "description": "Watch CFB Rundown and earn drops to power up your Ultimate Team! ",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/0c54ab0f-d1b1-4ca5-8f48-55d50ed4fce7.png",
+   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
+   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
+   "owner": "Electronic Arts",
+   "game": {
+    "id": "1678532194",
+    "name": "EA Sports College Football 27",
+    "slug": "ea-sports-college-football-27",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1678532194_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-ea-sports-college-football-27"
+   },
+   "channels": [
+    "easportscollege"
+   ],
+   "channelCount": 1,
+   "drops": [
+    {
+     "name": "CFB Twitch Pack",
+     "minutes": 15,
+     "startAt": "2026-12-23T00:30:00Z",
+     "endAt": "2026-12-23T02:59:59.999Z",
+     "rewards": [
+      {
+       "name": "CFB Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/708579e5-907e-4ea1-9798-94340a8f340e.png"
+      }
+     ]
+    },
+    {
+     "name": "CFB Twitch Pack",
+     "minutes": 30,
+     "startAt": "2026-12-23T00:30:00Z",
+     "endAt": "2026-12-23T02:59:59.999Z",
+     "rewards": [
+      {
+       "name": "CFB Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ea0f216a-e8bb-48b1-9071-0c0f783ec909.png"
       }
      ]
     }
@@ -8991,6 +9005,113 @@
       {
        "name": "St. Trina ELDEN RING",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/40a84676-3955-40ce-b6d5-a408a3460569.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "99ff55c5-b6db-4962-8ad6-dbdf8d30e60b",
+   "name": "EA Season 11 Holiday Hunt",
+   "status": "ACTIVE",
+   "startAt": "2026-12-23T00:00:00Z",
+   "endAt": "2027-01-01T08:59:59.999Z",
+   "description": "Celebrate the holidays and get a first look at Season 12! Watch Dark and Darker streams on Twitch from Dec 23, 2026 00:00 UTC to Jan 1, 2027 09:00 UTC to earn rewards. ",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/0652a743-0dbc-41e1-a42e-a442e2c89cd6.png",
+   "detailsURL": "https://darkanddarker.com/twitch-drops ",
+   "linkURL": "https://darkanddarker.com/twitch-drops",
+   "owner": "IRONMACE",
+   "game": {
+    "id": "2009321156",
+    "name": "Dark and Darker",
+    "slug": "dark-and-darker",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2009321156_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-dark-and-darker"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "10x Candy Cane",
+     "minutes": 30,
+     "startAt": "2026-12-23T00:00:00Z",
+     "endAt": "2027-01-01T08:59:59.999Z",
+     "rewards": [
+      {
+       "name": "EAS11#4 Candy Cane10",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/2fd3371f-e2af-4237-8fc6-833e2981c910.png"
+      }
+     ]
+    },
+    {
+     "name": "20x Candy Cane",
+     "minutes": 60,
+     "startAt": "2026-12-23T00:00:00Z",
+     "endAt": "2027-01-01T08:59:59.999Z",
+     "rewards": [
+      {
+       "name": "EAS11#4 Candy Cane20",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9e08e963-deb8-4231-ad95-68d5ed04c4bb.png"
+      }
+     ]
+    },
+    {
+     "name": "3x Healing Supplies (Bandage, Surgical Kit) Rare",
+     "minutes": 120,
+     "startAt": "2026-12-23T00:00:00Z",
+     "endAt": "2027-01-01T08:59:59.999Z",
+     "rewards": [
+      {
+       "name": "EAS11#4 Healing Supplies",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/1665f2ea-88fb-40b8-8cbf-3c5f1e360dcc.png"
+      }
+     ]
+    },
+    {
+     "name": "30x Candy Cane",
+     "minutes": 180,
+     "startAt": "2026-12-23T00:00:00Z",
+     "endAt": "2027-01-01T08:59:59.999Z",
+     "rewards": [
+      {
+       "name": "EAS11#4 Candy Cane30",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/528d3513-0ebd-49d4-ae85-748c415f8e38.png"
+      }
+     ]
+    },
+    {
+     "name": "40x Candy Cane",
+     "minutes": 300,
+     "startAt": "2026-12-23T00:00:00Z",
+     "endAt": "2027-01-01T08:59:59.999Z",
+     "rewards": [
+      {
+       "name": "EAS11#4 Candy Cane40",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/857de225-49b0-4e89-ae63-155c8be80937.png"
+      }
+     ]
+    },
+    {
+     "name": "50x Candy Cane",
+     "minutes": 420,
+     "startAt": "2026-12-23T00:00:00Z",
+     "endAt": "2027-01-01T08:59:59.999Z",
+     "rewards": [
+      {
+       "name": "EAS11#4 Candy Cane50",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/bcb3bb85-de32-4ce5-8240-61850950e605.png"
+      }
+     ]
+    },
+    {
+     "name": "Lycan Gray",
+     "minutes": 600,
+     "startAt": "2026-12-23T00:00:00Z",
+     "endAt": "2027-01-01T08:59:59.999Z",
+     "rewards": [
+      {
+       "name": "EAS11#4 Lycan Gray",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/84209352-73ee-452c-bbcf-74dec4a661ea.png"
       }
      ]
     }
