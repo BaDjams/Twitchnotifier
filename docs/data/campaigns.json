@@ -1,58 +1,11 @@
 {
- "updatedAt": "2026-12-24T01:48:35Z",
+ "updatedAt": "2026-12-24T08:42:37Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
   "newGames": "twitchnotifier-dz7n7k-nouveaux-jeux"
  },
  "campaigns": [
-  {
-   "id": "ef7c1051-1de2-4e68-a07c-51a61826868b",
-   "name": "Madden 27 ZC 12/23",
-   "status": "ACTIVE",
-   "startAt": "2026-12-23T05:00:00Z",
-   "endAt": "2026-12-24T04:59:59.999Z",
-   "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/9ec60946-9506-40eb-b349-88be1d47a5ff.png",
-   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
-   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
-   "owner": "Electronic Arts",
-   "game": {
-    "id": "670138298",
-    "name": "Madden NFL 27",
-    "slug": "madden-nfl-27",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-madden-nfl-27"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Madden Twitch Pack",
-     "minutes": 15,
-     "startAt": "2026-12-23T05:00:00Z",
-     "endAt": "2026-12-24T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Madden Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c877e7b9-7350-46e1-b124-205cb0594192.png"
-      }
-     ]
-    },
-    {
-     "name": "Madden Twitch Pack",
-     "minutes": 30,
-     "startAt": "2026-12-23T05:00:00Z",
-     "endAt": "2026-12-24T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Madden Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/bc8c27d5-d90c-44c0-8398-5586c69e6f46.png"
-      }
-     ]
-    }
-   ]
-  },
   {
    "id": "3be8d0ac-708b-4f06-b9e9-719d58bcd8d0",
    "name": "AOCP Flamescale 10 - #3/7",
@@ -506,6 +459,43 @@
       {
        "name": "Venomous Emerald Satin",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/302ae578-a16a-4230-93aa-eb5f3b5cf7be.jpeg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "95aa556c-14d9-4291-8cc0-a5110e076a5f",
+   "name": "December Drops ",
+   "status": "ACTIVE",
+   "startAt": "2026-12-24T08:12:35Z",
+   "endAt": "2026-12-24T11:59:59.999Z",
+   "description": "Coryphaeus Winter Drops",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/c8db481b-1894-4a32-9817-b3f4c3221e87.png",
+   "detailsURL": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
+   "linkURL": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
+   "owner": "Coryphaeus Corp",
+   "game": {
+    "id": "707002701",
+    "name": "Coryphaeus Championships",
+    "slug": "coryphaeus-championships",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/707002701_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-coryphaeus-championships"
+   },
+   "channels": [
+    "coryphaeuschampionships"
+   ],
+   "channelCount": 1,
+   "drops": [
+    {
+     "name": "c",
+     "minutes": 90,
+     "startAt": "2026-12-24T08:12:35Z",
+     "endAt": "2026-12-24T11:59:59.999Z",
+     "rewards": [
+      {
+       "name": "💰 500 C-Coins ",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/08aec75b-fc8a-4460-8929-1a9f49a0ad0c.png"
       }
      ]
     }
@@ -1727,6 +1717,53 @@
       {
        "name": "3.0 Shiny Bubblesx100",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/fb872059-bd2e-4268-83a1-9a32635217fd.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dbd95fb6-9b9c-4221-b87a-f16fb13a66b9",
+   "name": "Madden 27 ZC 12/24",
+   "status": "ACTIVE",
+   "startAt": "2026-12-24T05:00:00Z",
+   "endAt": "2026-12-25T04:59:59.999Z",
+   "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/d2beb280-5ab5-4981-813f-cfc5b88dafee.png",
+   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
+   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
+   "owner": "Electronic Arts",
+   "game": {
+    "id": "670138298",
+    "name": "Madden NFL 27",
+    "slug": "madden-nfl-27",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-madden-nfl-27"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Madden Twitch Pack",
+     "minutes": 15,
+     "startAt": "2026-12-24T05:00:00Z",
+     "endAt": "2026-12-25T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Madden Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f008b8d1-f36a-4cad-a1bb-5eeec5d11828.png"
+      }
+     ]
+    },
+    {
+     "name": "Madden Twitch Pack",
+     "minutes": 30,
+     "startAt": "2026-12-24T05:00:00Z",
+     "endAt": "2026-12-25T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Madden Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/acf5b5ce-5372-480b-abc2-20d02e136aeb.png"
       }
      ]
     }
