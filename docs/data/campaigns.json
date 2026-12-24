@@ -1,191 +1,11 @@
 {
- "updatedAt": "2026-12-23T21:14:43Z",
+ "updatedAt": "2026-12-24T01:48:35Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
   "newGames": "twitchnotifier-dz7n7k-nouveaux-jeux"
  },
  "campaigns": [
-  {
-   "id": "374f62e2-da33-4c54-9c9f-3cc4801d474c",
-   "name": "15.11 WOWS Channel Drop",
-   "status": "ACTIVE",
-   "startAt": "2026-12-15T23:00:00Z",
-   "endAt": "2026-12-23T22:59:59.999Z",
-   "description": "Your stomach grows a new lining every few days. Stomach acid is strong enough to start dissolving metal, so the cells lining your stomach are constantly being damaged. Your body handles this by replacing the surface layer every 3 to 5 days and covering it in a thick layer of protective mucus. If that turnover stopped, your stomach would slowly start digesting itself.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/c6f7e064-5760-4a74-8373-dda4aacfbdb1.png",
-   "detailsURL": "https://worldofwarships.com/en/news/community/community-drops-december-26/",
-   "linkURL": "https://wargaming.net/personal/",
-   "owner": "Wargaming",
-   "game": {
-    "id": "32502",
-    "name": "World of Warships",
-    "slug": "world-of-warships",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/32502_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-world-of-warships"
-   },
-   "channels": [
-    "worldofwarships"
-   ],
-   "channelCount": 1,
-   "drops": [
-    {
-     "name": "Week 3: 250 Community Tokens",
-     "minutes": 60,
-     "startAt": "2026-12-15T23:00:00Z",
-     "endAt": "2026-12-23T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Update 15.11: 250 CT",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/13958439-a102-4e02-8780-be7d7b6856fd.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "73af93ca-b99a-4890-b31a-f2a256acaeb4",
-   "name": "Dec #3",
-   "status": "ACTIVE",
-   "startAt": "2026-12-17T09:12:00Z",
-   "endAt": "2026-12-23T23:58:59.999Z",
-   "description": "Watch any channel with drops enabled on Twitch in the UFL category and get cool rewards!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/b2936c98-c8e5-4923-aef2-00b02e339b33.png",
-   "detailsURL": "https://portal.uflgame.com/twitch/drops",
-   "linkURL": "https://portal.uflgame.com/twitch",
-   "owner": "XTEN LIMITED",
-   "game": {
-    "id": "1471416868",
-    "name": "UFL",
-    "slug": "ufl",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1471416868_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-ufl"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "1",
-     "minutes": 60,
-     "startAt": "2026-12-17T09:12:00Z",
-     "endAt": "2026-12-23T23:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Enhanced CP",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/28219e67-8088-4972-91ef-dfce642927e1.png"
-      }
-     ]
-    },
-    {
-     "name": "2",
-     "minutes": 120,
-     "startAt": "2026-12-17T09:12:00Z",
-     "endAt": "2026-12-23T23:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Enhanced LP Pack Lite",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/2666929c-7273-4701-8168-fbf516938a7d.png"
-      }
-     ]
-    },
-    {
-     "name": "3",
-     "minutes": 180,
-     "startAt": "2026-12-17T09:12:00Z",
-     "endAt": "2026-12-23T23:58:59.999Z",
-     "rewards": [
-      {
-       "name": "GC Dec w2 pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/eb363b2a-3e76-40db-8ea0-dbc5a44984d5.png"
-      }
-     ]
-    },
-    {
-     "name": "4",
-     "minutes": 240,
-     "startAt": "2026-12-17T09:12:00Z",
-     "endAt": "2026-12-23T23:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Supreme Team Pack Lite",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/cf1239cc-c513-45cc-a0a4-35200359af80.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "9dc56d06-4318-4874-a361-e8df1c6c82dd",
-   "name": "December Drops ",
-   "status": "ACTIVE",
-   "startAt": "2026-12-23T20:00:00Z",
-   "endAt": "2026-12-23T23:59:59.999Z",
-   "description": "Coryphaeus Winter Drops",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/af7b10bf-489e-44a8-8135-06813aeef995.png",
-   "detailsURL": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
-   "linkURL": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
-   "owner": "Coryphaeus Corp",
-   "game": {
-    "id": "707002701",
-    "name": "Coryphaeus Championships",
-    "slug": "coryphaeus-championships",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/707002701_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-coryphaeus-championships"
-   },
-   "channels": [
-    "coryphaeuschampionships"
-   ],
-   "channelCount": 1,
-   "drops": [
-    {
-     "name": "c",
-     "minutes": 90,
-     "startAt": "2026-12-23T20:00:00Z",
-     "endAt": "2026-12-23T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "💰 500 C-Coins ",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/08aec75b-fc8a-4460-8929-1a9f49a0ad0c.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "9af7bd3b-4eb4-449b-be6e-f0741e8ef470",
-   "name": "December Drops",
-   "status": "ACTIVE",
-   "startAt": "2026-12-23T00:00:00Z",
-   "endAt": "2026-12-23T23:59:59.999Z",
-   "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/2fc5c5ec-cced-44b1-945c-5b1d29eb8df9.png",
-   "detailsURL": "https://www.quinfall.com/twitch-drops",
-   "linkURL": "https://www.quinfall.com/twitch-drops",
-   "owner": "Vawraek Technology",
-   "game": {
-    "id": "2128139746",
-    "name": "The Quinfall",
-    "slug": "the-quinfall",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-the-quinfall"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Twitch Reward Chest",
-     "minutes": 150,
-     "startAt": "2026-12-23T00:00:00Z",
-     "endAt": "2026-12-23T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Reward Chest",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
-      }
-     ]
-    }
-   ]
-  },
   {
    "id": "ef7c1051-1de2-4e68-a07c-51a61826868b",
    "name": "Madden 27 ZC 12/23",
@@ -1004,6 +824,41 @@
    ]
   },
   {
+   "id": "b77ef123-5530-45a8-9765-209571e8f89d",
+   "name": "Pre Xmas Drop",
+   "status": "ACTIVE",
+   "startAt": "2026-12-21T17:00:00Z",
+   "endAt": "2026-12-24T16:59:59.999Z",
+   "description": "Marbles on Stream is the most welcoming stream interactive experience where a streamer can run the game and welcome anyone in their chat to participate with \"!play\". That's it!\n\nJoin in the races for a chance of some exclusive prizes with the New Jackpot System!  If you need assistance please join our discord. Discord.gg/pixelbypixelstudios ",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/03362ad3-cd38-4523-87b6-14bfadae012a.png",
+   "detailsURL": "https://pixelbypixel.studio/twitch-drops/",
+   "linkURL": "https://pixelbypixel.studio/twitch-drops/connect",
+   "owner": "Pixel by Pixel Studios",
+   "game": {
+    "id": "509511",
+    "name": "Marbles on Stream",
+    "slug": "marbles-on-stream",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/509511_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-marbles-on-stream"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Drop 1",
+     "minutes": 20,
+     "startAt": "2026-12-21T17:00:00Z",
+     "endAt": "2026-12-24T16:59:59.999Z",
+     "rewards": [
+      {
+       "name": "15 Community Coins",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/3924503a-4e48-4899-af4a-13f13f70e9b4.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "21efbac9-a741-464f-8b68-f1722092d6d9",
    "name": "Update 15.11 Drop: Week 3",
    "status": "ACTIVE",
@@ -1045,41 +900,6 @@
       {
        "name": "Twitch Container 15.11",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a27bb8c9-2f71-4784-b9d1-ac8da9f6b573.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "b77ef123-5530-45a8-9765-209571e8f89d",
-   "name": "Pre Xmas Drop",
-   "status": "ACTIVE",
-   "startAt": "2026-12-21T17:00:00Z",
-   "endAt": "2026-12-24T16:59:59.999Z",
-   "description": "Marbles on Stream is the most welcoming stream interactive experience where a streamer can run the game and welcome anyone in their chat to participate with \"!play\". That's it!\n\nJoin in the races for a chance of some exclusive prizes with the New Jackpot System!  If you need assistance please join our discord. Discord.gg/pixelbypixelstudios ",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/03362ad3-cd38-4523-87b6-14bfadae012a.png",
-   "detailsURL": "https://pixelbypixel.studio/twitch-drops/",
-   "linkURL": "https://pixelbypixel.studio/twitch-drops/connect",
-   "owner": "Pixel by Pixel Studios",
-   "game": {
-    "id": "509511",
-    "name": "Marbles on Stream",
-    "slug": "marbles-on-stream",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/509511_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-marbles-on-stream"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Drop 1",
-     "minutes": 20,
-     "startAt": "2026-12-21T17:00:00Z",
-     "endAt": "2026-12-24T16:59:59.999Z",
-     "rewards": [
-      {
-       "name": "15 Community Coins",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/3924503a-4e48-4899-af4a-13f13f70e9b4.png"
       }
      ]
     }
@@ -1292,6 +1112,177 @@
       {
        "name": "3x Christmas Gift Box",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/db4fbc9b-646f-4ab1-ac59-8fbc2e293293.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fa09e1f8-2666-423a-8361-9bcc8bff8c50",
+   "name": "Mobile Drop 258",
+   "status": "ACTIVE",
+   "startAt": "2026-12-23T17:59:00Z",
+   "endAt": "2026-12-24T17:56:59.999Z",
+   "description": "Twitch’e özel Rise Online Mobile Twitch Ödülleri elde etmek için talimatları tamamlayın.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/fde7dc30-8cd7-47d0-afc0-469a58f4a8fc.png",
+   "detailsURL": "https://mobile.riseonlineworld.com/usercp?do=twitch",
+   "linkURL": "https://mobile.riseonlineworld.com/usercp?do=twitch",
+   "owner": "Roko Game Studios",
+   "game": {
+    "id": "516588",
+    "name": "Rise Online World",
+    "slug": "rise-online",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/516588_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-rise-online"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Mobile Drop 258",
+     "minutes": 240,
+     "startAt": "2026-12-23T17:59:00Z",
+     "endAt": "2026-12-24T17:56:59.999Z",
+     "rewards": [
+      {
+       "name": "Regalia of Awakening",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e392028b-6942-49be-b212-714cdf476b4e.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "84e4d533-39f8-4730-9bd7-9a1803a0093f",
+   "name": "ROW Drop 687",
+   "status": "ACTIVE",
+   "startAt": "2026-12-23T17:59:00Z",
+   "endAt": "2026-12-24T17:56:59.999Z",
+   "description": "Twitch’e özel Rise Online World Twitch Ödülleri elde etmek için talimatları tamamlayın.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/ed001a7e-8420-4586-9e77-fd042913790b.jpeg",
+   "detailsURL": "https://www.riseonlineworld.com/usercp?do=twitch",
+   "linkURL": "https://www.riseonlineworld.com/usercp?do=twitch",
+   "owner": "Roko Game Studios",
+   "game": {
+    "id": "516588",
+    "name": "Rise Online World",
+    "slug": "rise-online",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/516588_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-rise-online"
+   },
+   "channels": [
+    "lunatic35",
+    "kimbuosmanlii",
+    "kenzooo59",
+    "rionli",
+    "bybolga",
+    "ischweinsteigeri",
+    "eneswarleon",
+    "marlatv",
+    "iiqbe",
+    "tdalgasi",
+    "hasanincee53",
+    "ozgur",
+    "bahadirakman",
+    "imvakkq",
+    "3enpl",
+    "mesutaktas",
+    "sameth_74",
+    "pwnage",
+    "fire55x",
+    "maadjaay",
+    "nottingham",
+    "fierroby",
+    "nyr01",
+    "sweitch",
+    "4lexy",
+    "sekuv1",
+    "katana51_",
+    "dunya",
+    "xistiklalx",
+    "yaheljr",
+    "quietalpha",
+    "bloodydaggerselite",
+    "gameparodi",
+    "xegeberkx",
+    "reisbozo",
+    "uc4ronline",
+    "comple01",
+    "ratsbanee",
+    "salityandruil",
+    "lonedruider",
+    "imxspinq",
+    "kayagillerrr",
+    "xdreich",
+    "izeq361",
+    "xbekoo8",
+    "mrsakal24",
+    "xkurceykanbori",
+    "hytronn",
+    "sherifftattooink",
+    "thierrymuqlerr",
+    "xkarayaman",
+    "explosiontw",
+    "emporioarmanl",
+    "tunsx",
+    "hanimagaa",
+    "kadosays",
+    "imjosqua",
+    "kb7exe",
+    "hweikerem",
+    "wyperr0",
+    "xkatre1matem",
+    "mutblox",
+    "handler06",
+    "izulkarneyn06",
+    "celtasmucoria",
+    "beytullahkozar",
+    "emisyoner",
+    "wwsero",
+    "xdumanizi",
+    "ninataless",
+    "chukubuk",
+    "dantelf",
+    "4cappynaturall",
+    "xsandoria",
+    "killforyouu",
+    "safakwashere",
+    "hedvein",
+    "xceyki",
+    "jemsnow",
+    "bagasangun",
+    "imyaizen",
+    "wondergaard",
+    "yasomuohanim",
+    "elgunx",
+    "actezcan",
+    "adv3nn",
+    "kalasnjikooov",
+    "ogedaygirisken",
+    "gkutlak",
+    "xagloth",
+    "timurlengx",
+    "fissfis",
+    "benundis",
+    "fatihmanav",
+    "musturtv",
+    "phaldorian",
+    "nazdarovia",
+    "poinemaia",
+    "noktadll",
+    "rrealplayer"
+   ],
+   "channelCount": 202,
+   "drops": [
+    {
+     "name": "ROW Drop 687",
+     "minutes": 240,
+     "startAt": "2026-12-23T17:59:00Z",
+     "endAt": "2026-12-24T17:56:59.999Z",
+     "rewards": [
+      {
+       "name": "Regalia of True Faith",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/7b49aee5-5bb2-4389-8d16-31d261f8df73.jpeg"
       }
      ]
     }
@@ -1606,6 +1597,41 @@
       {
        "name": "Allrounder Drop",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0a700720-5536-4e26-9e88-e7acd65fa50d.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a973a911-9a60-4093-959b-27cd38d253ce",
+   "name": "December Drops",
+   "status": "ACTIVE",
+   "startAt": "2026-12-24T00:00:00Z",
+   "endAt": "2026-12-24T23:59:59.999Z",
+   "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/3edabdeb-da80-4196-a3da-9ddb0180e72c.png",
+   "detailsURL": "https://www.quinfall.com/twitch-drops",
+   "linkURL": "https://www.quinfall.com/twitch-drops",
+   "owner": "Vawraek Technology",
+   "game": {
+    "id": "2128139746",
+    "name": "The Quinfall",
+    "slug": "the-quinfall",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-the-quinfall"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Twitch Reward Chest",
+     "minutes": 180,
+     "startAt": "2026-12-24T00:00:00Z",
+     "endAt": "2026-12-24T23:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Reward Chest",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
       }
      ]
     }
@@ -11158,6 +11184,145 @@
       {
        "name": "Fornax Card Grab Bag",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8dd2b3f4-f977-4c98-8c11-cbbf3b986b70.jpeg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7561a896-0cab-468e-a0b9-14eaa08ec888",
+   "name": "15.11 Christmas CC Drops",
+   "status": "ACTIVE",
+   "startAt": "2026-12-23T23:00:00Z",
+   "endAt": "2027-01-06T22:59:59.999Z",
+   "description": "Your stomach grows a new lining every few days. Stomach acid is strong enough to start dissolving metal, so the cells lining your stomach are constantly being damaged. Your body handles this by replacing the surface layer every 3 to 5 days and covering it in a thick layer of protective mucus. If that turnover stopped, your stomach would slowly start digesting itself.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/4da916aa-b44b-490e-a91a-5663e3a6234a.png",
+   "detailsURL": "https://worldofwarships.com/en/news/community/community-drops-december-26/",
+   "linkURL": "https://wargaming.net/personal/",
+   "owner": "Wargaming",
+   "game": {
+    "id": "32502",
+    "name": "World of Warships",
+    "slug": "world-of-warships",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/32502_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-world-of-warships"
+   },
+   "channels": [
+    "majorpar",
+    "zeldasauce",
+    "german_intelligence",
+    "panzerheki",
+    "marchingegnere",
+    "helrig",
+    "pasch___",
+    "malim0o",
+    "citerella",
+    "minihannibal65",
+    "wookie_legend",
+    "seakrauts",
+    "statsbloke",
+    "chaosmachinegr",
+    "aniolairghorm",
+    "sone_mg",
+    "xairen",
+    "potatoquality_",
+    "andythecupid",
+    "crosswax",
+    "bl4cksk",
+    "carbinecarlito",
+    "summersumsum",
+    "der7tezwerg_",
+    "zapata96mx",
+    "sriverfx",
+    "beniranka",
+    "druvik_",
+    "laorie",
+    "john_the_ruthless",
+    "hyf1re",
+    "tigersden",
+    "ritagamer2",
+    "trenlass",
+    "philstifty",
+    "uocat",
+    "daniel_russev",
+    "tcfreer",
+    "neisch",
+    "privatepinguin",
+    "afs_short_on_water",
+    "yavor_tv",
+    "admiral_revan",
+    "premiere_raccoon",
+    "stargatesg68",
+    "jm_capitan",
+    "davyj90",
+    "lord_zath",
+    "overlordbou",
+    "el_profedehistoria",
+    "searaptor",
+    "teamkrado",
+    "gameprodigy",
+    "tn_aimoncha",
+    "confrerie_navale_fr"
+   ],
+   "channelCount": 55,
+   "drops": [
+    {
+     "name": "15.11 Salt in the Wound #1",
+     "minutes": 0,
+     "startAt": "2026-12-23T23:00:00Z",
+     "endAt": "2027-01-06T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "15.11 Salt in the Wound",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9244d17d-9241-4dd4-bdab-23b528fbaae1.png"
+      }
+     ]
+    },
+    {
+     "name": "15.11 Salt in the Wound #2",
+     "minutes": 0,
+     "startAt": "2026-12-23T23:00:00Z",
+     "endAt": "2027-01-06T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "15.11 Salt in the Wound",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9244d17d-9241-4dd4-bdab-23b528fbaae1.png"
+      }
+     ]
+    },
+    {
+     "name": "15.11 Salt in the Wound #3",
+     "minutes": 0,
+     "startAt": "2026-12-23T23:00:00Z",
+     "endAt": "2027-01-06T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "15.11 Salt in the Wound",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9244d17d-9241-4dd4-bdab-23b528fbaae1.png"
+      }
+     ]
+    },
+    {
+     "name": "15.11 Christmas CC Drop #1",
+     "minutes": 120,
+     "startAt": "2026-12-23T23:00:00Z",
+     "endAt": "2027-01-06T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "15.11 Santa's Gift",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e641ceff-e973-4526-814b-49ee75c6dd3b.png"
+      }
+     ]
+    },
+    {
+     "name": "15.11 Christmas CC Drop #2",
+     "minutes": 240,
+     "startAt": "2026-12-23T23:00:00Z",
+     "endAt": "2027-01-06T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "15.11 Santa's Gift",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e641ceff-e973-4526-814b-49ee75c6dd3b.png"
       }
      ]
     }
