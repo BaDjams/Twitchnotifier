@@ -1,190 +1,11 @@
 {
- "updatedAt": "2026-12-25T01:42:57Z",
+ "updatedAt": "2026-12-25T08:53:45Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
   "newGames": "twitchnotifier-dz7n7k-nouveaux-jeux"
  },
  "campaigns": [
-  {
-   "id": "a67d3f57-02bd-4b1e-817a-fa917c9c8f90",
-   "name": "V3.0 Infinity Nikki",
-   "status": "ACTIVE",
-   "startAt": "2026-11-27T03:00:00Z",
-   "endAt": "2026-12-25T01:59:59.999Z",
-   "description": "Watch Infinity Nikki on Twitch and earn exclusive in-game rewards! Watch Time Rewards: ⏱️ Watch 15 mins – Diamond ×10 ⏱️ Watch 30 mins – Diamond ×20 ⏱️ Watch 45 mins – Bling ×20,000 ⏱️ Watch 1 hour – Thread of Purity ×100 ⏱️ Watch 1.5 hours – Shining Particle ×100 ⏱️ Watch 2 hours – Shiny Bubbles x100",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/2a732920-8dd9-4794-b4e2-3c4505bd096f.png",
-   "detailsURL": "https://infinitynikki.infoldgames.com/proj/en/twitch-drops.html",
-   "linkURL": "https://infinitynikki.infoldgames.com/proj/en/twitch-drops.html",
-   "owner": "INFOLD PTE. LTD.",
-   "game": {
-    "id": "2014795392",
-    "name": "Infinity Nikki",
-    "slug": "infinity-nikki",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2014795392_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-infinity-nikki"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Diamond×10",
-     "minutes": 15,
-     "startAt": "2026-11-27T03:00:00Z",
-     "endAt": "2026-12-25T01:59:59.999Z",
-     "rewards": [
-      {
-       "name": "3.0 Diamond×10",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/af8f4ab0-c226-4968-84da-1ff971d2beb1.png"
-      }
-     ]
-    },
-    {
-     "name": "Diamond×20",
-     "minutes": 30,
-     "startAt": "2026-11-27T03:00:00Z",
-     "endAt": "2026-12-25T01:59:59.999Z",
-     "rewards": [
-      {
-       "name": "3.0 Diamond×20",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/85d79d11-c4de-4c5c-a1f5-5ef727a55ad2.png"
-      }
-     ]
-    },
-    {
-     "name": "Bling×20,000",
-     "minutes": 45,
-     "startAt": "2026-11-27T03:00:00Z",
-     "endAt": "2026-12-25T01:59:59.999Z",
-     "rewards": [
-      {
-       "name": "3.0 Bling×20,000",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/33af7605-e178-4cf1-88df-e4d7cc1b1f25.png"
-      }
-     ]
-    },
-    {
-     "name": "Thread of Purity×100",
-     "minutes": 60,
-     "startAt": "2026-11-27T03:00:00Z",
-     "endAt": "2026-12-25T01:59:59.999Z",
-     "rewards": [
-      {
-       "name": "3.0 Thread of Purity×100",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/2e8ffb3c-8998-4d7c-a9e4-014b03b35b82.png"
-      }
-     ]
-    },
-    {
-     "name": "Shining Particle×100",
-     "minutes": 90,
-     "startAt": "2026-11-27T03:00:00Z",
-     "endAt": "2026-12-25T01:59:59.999Z",
-     "rewards": [
-      {
-       "name": "3.0 Shining Particle×100",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ae7fec60-582b-4508-9502-828fe9e69731.png"
-      }
-     ]
-    },
-    {
-     "name": "Shiny Bubbles x100",
-     "minutes": 120,
-     "startAt": "2026-11-27T03:00:00Z",
-     "endAt": "2026-12-25T01:59:59.999Z",
-     "rewards": [
-      {
-       "name": "3.0 Shiny Bubblesx100",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/fb872059-bd2e-4268-83a1-9a32635217fd.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2cf16941-de25-4f9d-8df7-f0cd27e17df3",
-   "name": "December Drops ",
-   "status": "ACTIVE",
-   "startAt": "2026-12-25T00:00:00Z",
-   "endAt": "2026-12-25T02:59:59.999Z",
-   "description": "Coryphaeus Winter Drops",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/b1d9282b-1d72-43b5-85a3-416ce13859ad.png",
-   "detailsURL": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
-   "linkURL": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
-   "owner": "Coryphaeus Corp",
-   "game": {
-    "id": "707002701",
-    "name": "Coryphaeus Championships",
-    "slug": "coryphaeus-championships",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/707002701_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-coryphaeus-championships"
-   },
-   "channels": [
-    "coryphaeuschampionships"
-   ],
-   "channelCount": 1,
-   "drops": [
-    {
-     "name": "c",
-     "minutes": 90,
-     "startAt": "2026-12-25T00:00:00Z",
-     "endAt": "2026-12-25T02:59:59.999Z",
-     "rewards": [
-      {
-       "name": "💰 500 C-Coins ",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/08aec75b-fc8a-4460-8929-1a9f49a0ad0c.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "dbd95fb6-9b9c-4221-b87a-f16fb13a66b9",
-   "name": "Madden 27 ZC 12/24",
-   "status": "ACTIVE",
-   "startAt": "2026-12-24T05:00:00Z",
-   "endAt": "2026-12-25T04:59:59.999Z",
-   "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/d2beb280-5ab5-4981-813f-cfc5b88dafee.png",
-   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
-   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
-   "owner": "Electronic Arts",
-   "game": {
-    "id": "670138298",
-    "name": "Madden NFL 27",
-    "slug": "madden-nfl-27",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-madden-nfl-27"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Madden Twitch Pack",
-     "minutes": 15,
-     "startAt": "2026-12-24T05:00:00Z",
-     "endAt": "2026-12-25T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Madden Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f008b8d1-f36a-4cad-a1bb-5eeec5d11828.png"
-      }
-     ]
-    },
-    {
-     "name": "Madden Twitch Pack",
-     "minutes": 30,
-     "startAt": "2026-12-24T05:00:00Z",
-     "endAt": "2026-12-25T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Madden Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/acf5b5ce-5372-480b-abc2-20d02e136aeb.png"
-      }
-     ]
-    }
-   ]
-  },
   {
    "id": "1b8ae04d-77bc-4dee-8c5e-d0063c4fc06f",
    "name": "AOCP Flamescale 10 - #4/7",
@@ -487,6 +308,43 @@
    ]
   },
   {
+   "id": "b92578a6-1b96-4a56-a57f-fd21eab47279",
+   "name": "December Drops ",
+   "status": "ACTIVE",
+   "startAt": "2026-12-25T08:36:45Z",
+   "endAt": "2026-12-25T11:59:59.999Z",
+   "description": "Coryphaeus Winter Drops",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/b93121c7-7592-4751-bae3-fc88688a7745.png",
+   "detailsURL": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
+   "linkURL": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
+   "owner": "Coryphaeus Corp",
+   "game": {
+    "id": "707002701",
+    "name": "Coryphaeus Championships",
+    "slug": "coryphaeus-championships",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/707002701_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-coryphaeus-championships"
+   },
+   "channels": [
+    "coryphaeuschampionships"
+   ],
+   "channelCount": 1,
+   "drops": [
+    {
+     "name": "c",
+     "minutes": 90,
+     "startAt": "2026-12-25T08:36:45Z",
+     "endAt": "2026-12-25T11:59:59.999Z",
+     "rewards": [
+      {
+       "name": "💰 500 C-Coins ",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/08aec75b-fc8a-4460-8929-1a9f49a0ad0c.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "12c8887b-277f-4e06-9ab9-ae9c2f5c550d",
    "name": "Agent Awakening (Dec. 24)",
    "status": "ACTIVE",
@@ -619,6 +477,67 @@
       {
        "name": "Dawn Prism *3",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/29667735-2f7e-4932-87f9-c6bd7c1c0416.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e822fd22-1c13-4746-922a-5c6f3aac833b",
+   "name": "ER_StudentLeague",
+   "status": "ACTIVE",
+   "startAt": "2026-12-25T08:00:00Z",
+   "endAt": "2026-12-25T12:59:59.999Z",
+   "description": "https://twitch.playeternalreturn.com/",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/59bda317-8ff8-40d0-994e-83d320439c57.png",
+   "detailsURL": "https://twitch.playeternalreturn.com/",
+   "linkURL": "https://twitch.playeternalreturn.com/",
+   "owner": "Nimble Neuron Games",
+   "game": {
+    "id": "512864",
+    "name": "Eternal Return",
+    "slug": "eternal-return",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/512864_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-eternal-return"
+   },
+   "channels": [
+    "ersl2026"
+   ],
+   "channelCount": 1,
+   "drops": [
+    {
+     "name": "DROPS TOKEN",
+     "minutes": 60,
+     "startAt": "2026-12-25T08:00:00Z",
+     "endAt": "2026-12-25T12:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Drops Token",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/247ed93a-a550-497f-9155-cb4ec0d5dfb4.png"
+      }
+     ]
+    },
+    {
+     "name": "DROPS TOKEN",
+     "minutes": 120,
+     "startAt": "2026-12-25T08:00:00Z",
+     "endAt": "2026-12-25T12:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Drops Token",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/247ed93a-a550-497f-9155-cb4ec0d5dfb4.png"
+      }
+     ]
+    },
+    {
+     "name": "DROPS TOKEN",
+     "minutes": 180,
+     "startAt": "2026-12-25T08:00:00Z",
+     "endAt": "2026-12-25T12:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Drops Token",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/247ed93a-a550-497f-9155-cb4ec0d5dfb4.png"
       }
      ]
     }
@@ -1906,6 +1825,53 @@
       {
        "name": "Twitch Reward Chest",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "97769e83-c5f3-45ef-8e94-771b883456ca",
+   "name": "Madden 27 ZC 12/25",
+   "status": "ACTIVE",
+   "startAt": "2026-12-25T05:00:00Z",
+   "endAt": "2026-12-26T04:59:59.999Z",
+   "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/6b2143c6-5610-4d89-a91e-710b005e080d.png",
+   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
+   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
+   "owner": "Electronic Arts",
+   "game": {
+    "id": "670138298",
+    "name": "Madden NFL 27",
+    "slug": "madden-nfl-27",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-madden-nfl-27"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Madden Twitch Pack",
+     "minutes": 15,
+     "startAt": "2026-12-25T05:00:00Z",
+     "endAt": "2026-12-26T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Madden Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d8930647-503e-4b10-9445-c2ba121dadda.png"
+      }
+     ]
+    },
+    {
+     "name": "Madden Twitch Pack",
+     "minutes": 30,
+     "startAt": "2026-12-25T05:00:00Z",
+     "endAt": "2026-12-26T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Madden Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/fe1cf8f0-ebc5-4799-a9b4-c28fbb5e074c.png"
       }
      ]
     }
@@ -4880,6 +4846,113 @@
       {
        "name": "Blessed Soulstone",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/130ded95-02bd-4049-84d1-683696dd3517.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "635b89ff-ace8-43d4-ac0d-dbc305b3c6ab",
+   "name": "Permafrost Open Directory",
+   "status": "ACTIVE",
+   "startAt": "2026-12-25T05:00:00Z",
+   "endAt": "2026-12-29T04:59:59.999Z",
+   "description": "Celebrate Permafrost by watching your favorite creators play College Football 27 and earn drops to power up your ultimate team! ",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/4b2c3f33-d66c-4450-a019-4f8a5504e238.png",
+   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
+   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
+   "owner": "Electronic Arts",
+   "game": {
+    "id": "1678532194",
+    "name": "EA Sports College Football 27",
+    "slug": "ea-sports-college-football-27",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1678532194_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-ea-sports-college-football-27"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "CFB Twitch Pack",
+     "minutes": 15,
+     "startAt": "2026-12-25T05:00:00Z",
+     "endAt": "2026-12-29T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "CFB Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/bd7ed7fd-4d8f-4344-b9d8-a9887b13e973.png"
+      }
+     ]
+    },
+    {
+     "name": "CFB Twitch Pack",
+     "minutes": 30,
+     "startAt": "2026-12-25T05:00:00Z",
+     "endAt": "2026-12-29T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "CFB Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a252a258-62ca-499e-9d1c-90df52b92cf7.png"
+      }
+     ]
+    },
+    {
+     "name": "CFB Twitch Pack",
+     "minutes": 45,
+     "startAt": "2026-12-25T05:00:00Z",
+     "endAt": "2026-12-29T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "CFB Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/2c2580af-906b-483d-9900-40b9cea661bc.png"
+      }
+     ]
+    },
+    {
+     "name": "CFB Super Twitch Pack",
+     "minutes": 60,
+     "startAt": "2026-12-25T05:00:00Z",
+     "endAt": "2026-12-29T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "CFB Super Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/bbae54da-6056-4211-99d7-f10672a63e91.png"
+      }
+     ]
+    },
+    {
+     "name": "CFB Super Twitch Pack",
+     "minutes": 120,
+     "startAt": "2026-12-25T05:00:00Z",
+     "endAt": "2026-12-29T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "CFB Super Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/53dd89bc-161e-4ed6-9745-54f15417e95a.png"
+      }
+     ]
+    },
+    {
+     "name": "CFB Twitch Pack",
+     "minutes": 180,
+     "startAt": "2026-12-25T05:00:00Z",
+     "endAt": "2026-12-29T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "CFB Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/eed895d7-174a-4eb7-8448-1606c917d3b1.png"
+      }
+     ]
+    },
+    {
+     "name": "CFB Twitch Pack",
+     "minutes": 240,
+     "startAt": "2026-12-25T05:00:00Z",
+     "endAt": "2026-12-29T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "CFB Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c31fe2a7-b549-4be9-b90e-f8a94361ce23.png"
       }
      ]
     }
@@ -12290,7 +12363,7 @@
     "omglookkitty",
     "thebeardedwolverine",
     "cherrytemper",
-    "oxpeachxo",
+    "xopeachypie",
     "lesugamez",
     "imneft",
     "hiweigh",
