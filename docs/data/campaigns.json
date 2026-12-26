@@ -1,58 +1,11 @@
 {
- "updatedAt": "2026-12-26T01:40:21Z",
+ "updatedAt": "2026-12-26T08:31:14Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
   "newGames": "twitchnotifier-dz7n7k-nouveaux-jeux"
  },
  "campaigns": [
-  {
-   "id": "97769e83-c5f3-45ef-8e94-771b883456ca",
-   "name": "Madden 27 ZC 12/25",
-   "status": "ACTIVE",
-   "startAt": "2026-12-25T05:00:00Z",
-   "endAt": "2026-12-26T04:59:59.999Z",
-   "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/6b2143c6-5610-4d89-a91e-710b005e080d.png",
-   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
-   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
-   "owner": "Electronic Arts",
-   "game": {
-    "id": "670138298",
-    "name": "Madden NFL 27",
-    "slug": "madden-nfl-27",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-madden-nfl-27"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Madden Twitch Pack",
-     "minutes": 15,
-     "startAt": "2026-12-25T05:00:00Z",
-     "endAt": "2026-12-26T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Madden Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d8930647-503e-4b10-9445-c2ba121dadda.png"
-      }
-     ]
-    },
-    {
-     "name": "Madden Twitch Pack",
-     "minutes": 30,
-     "startAt": "2026-12-25T05:00:00Z",
-     "endAt": "2026-12-26T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Madden Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/fe1cf8f0-ebc5-4799-a9b4-c28fbb5e074c.png"
-      }
-     ]
-    }
-   ]
-  },
   {
    "id": "9cd3faad-71ba-4c53-99e4-a39f941f216c",
    "name": "Dragonfire 17 - #5/7",
@@ -818,6 +771,81 @@
    ]
   },
   {
+   "id": "318518d5-475f-4ecf-ae7d-feb2dfc1e9cc",
+   "name": "Sandisk Optimus ERSM S13",
+   "status": "ACTIVE",
+   "startAt": "2026-12-26T07:30:00Z",
+   "endAt": "2026-12-26T14:59:59.999Z",
+   "description": "https://twitch.playeternalreturn.com/",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/aa7759c5-7a3e-40e9-a189-7fd7dca1ef2a.png",
+   "detailsURL": "https://twitch.playeternalreturn.com/",
+   "linkURL": "https://twitch.playeternalreturn.com/",
+   "owner": "Nimble Neuron Games",
+   "game": {
+    "id": "512864",
+    "name": "Eternal Return",
+    "slug": "eternal-return",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/512864_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-eternal-return"
+   },
+   "channels": [
+    "eternalreturn_jp",
+    "eternalreturngame",
+    "eternalreturn_tpe"
+   ],
+   "channelCount": 3,
+   "drops": [
+    {
+     "name": "DROPS TOKENS +  ESPORTS FRAGMENTS",
+     "minutes": 60,
+     "startAt": "2026-12-26T07:30:00Z",
+     "endAt": "2026-12-26T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Drops Token",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/247ed93a-a550-497f-9155-cb4ec0d5dfb4.png"
+      },
+      {
+       "name": "ESPORTS PIECE",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8a7d21db-4ba0-4d48-9b93-05f1192c7a26.png"
+      }
+     ]
+    },
+    {
+     "name": "DROPS TOKENS + ESPORTS FRAGMENTS",
+     "minutes": 120,
+     "startAt": "2026-12-26T07:30:00Z",
+     "endAt": "2026-12-26T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Drops Token",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/247ed93a-a550-497f-9155-cb4ec0d5dfb4.png"
+      },
+      {
+       "name": "ESPORTS PIECE",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8a7d21db-4ba0-4d48-9b93-05f1192c7a26.png"
+      }
+     ]
+    },
+    {
+     "name": "DROPS TOKENS + ESPORTS FRAGMENTS",
+     "minutes": 180,
+     "startAt": "2026-12-26T07:30:00Z",
+     "endAt": "2026-12-26T14:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Drops Token",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/247ed93a-a550-497f-9155-cb4ec0d5dfb4.png"
+      },
+      {
+       "name": "ESPORTS PIECE",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8a7d21db-4ba0-4d48-9b93-05f1192c7a26.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "a3604953-f2c5-461a-94b6-2f23ba53adf8",
    "name": "Emberveil Gifts: Day 11",
    "status": "ACTIVE",
@@ -1404,6 +1432,53 @@
       {
        "name": "24 Catnip",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/191390a0-4bdb-495f-ad69-adb2636e6674.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6730fbd-ed55-4c01-bc99-960384a7bfe9",
+   "name": "Madden 27 ZC 12/26",
+   "status": "ACTIVE",
+   "startAt": "2026-12-26T05:00:00Z",
+   "endAt": "2026-12-27T04:59:59.999Z",
+   "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/f50e063a-db8a-4f02-aa47-9449b84ab05c.png",
+   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
+   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
+   "owner": "Electronic Arts",
+   "game": {
+    "id": "670138298",
+    "name": "Madden NFL 27",
+    "slug": "madden-nfl-27",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-madden-nfl-27"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Madden Twitch Pack",
+     "minutes": 15,
+     "startAt": "2026-12-26T05:00:00Z",
+     "endAt": "2026-12-27T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Madden Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e898c230-b774-43d4-935e-70170d522f19.png"
+      }
+     ]
+    },
+    {
+     "name": "Madden Twitch Pack",
+     "minutes": 30,
+     "startAt": "2026-12-26T05:00:00Z",
+     "endAt": "2026-12-27T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Madden Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6788bcd6-373a-401a-bb59-51d823c0fb81.png"
       }
      ]
     }
