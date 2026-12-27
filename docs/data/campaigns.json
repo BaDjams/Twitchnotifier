@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T23:34:47Z",
+ "updatedAt": "2026-12-27T02:49:30Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
@@ -7,47 +7,37 @@
  },
  "campaigns": [
   {
-   "id": "5963f65e-5c69-4179-844d-7997386ea601",
-   "name": "December Drops",
+   "id": "6c9ea010-7987-4a03-a3e5-3b2a97f6bc18",
+   "name": "12.26 NW Numzzza",
    "status": "ACTIVE",
-   "startAt": "2026-12-26T00:00:00Z",
-   "endAt": "2026-12-26T23:59:59.999Z",
-   "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/18fe5445-879a-480b-843a-7e58f2b07b09.png",
-   "detailsURL": "https://www.quinfall.com/twitch-drops",
-   "linkURL": "https://www.quinfall.com/twitch-drops",
-   "owner": "Vawraek Technology",
+   "startAt": "2026-12-27T01:00:00Z",
+   "endAt": "2026-12-27T02:59:59.999Z",
+   "description": "Watch livestreams to claim your drops!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/60aa2290-8f4c-4d97-9a70-92f46f47750f.png",
+   "detailsURL": "https://www.narakathegame.com/news/official/20250723/32172_1249209.html",
+   "linkURL": "https://www.narakathegame.com/news/guide/20230710/35647_1097721.html",
+   "owner": "NetEase",
    "game": {
-    "id": "2128139746",
-    "name": "The Quinfall",
-    "slug": "the-quinfall",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-the-quinfall"
+    "id": "515474",
+    "name": "NARAKA: BLADEPOINT",
+    "slug": "naraka-bladepoint",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/515474_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-naraka-bladepoint"
    },
-   "channels": [],
-   "channelCount": 0,
+   "channels": [
+    "numzzza"
+   ],
+   "channelCount": 1,
    "drops": [
     {
-     "name": "Twitch Reward Chest",
-     "minutes": 150,
-     "startAt": "2026-12-26T00:00:00Z",
-     "endAt": "2026-12-26T23:59:59.999Z",
+     "name": "Naraka Weekend Gift",
+     "minutes": 30,
+     "startAt": "2026-12-27T01:00:00Z",
+     "endAt": "2026-12-27T02:59:59.999Z",
      "rewards": [
       {
-       "name": "Twitch Reward Chest",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
-      }
-     ]
-    },
-    {
-     "name": "Twitch Reward Chest",
-     "minutes": 300,
-     "startAt": "2026-12-26T00:00:00Z",
-     "endAt": "2026-12-26T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Reward Chest",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
+       "name": "Naraka Weekend Gift ",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a455574f-b1a2-4f31-ba20-ae0ee85a85d1.png"
       }
      ]
     }
@@ -2269,6 +2259,53 @@
       {
        "name": "C Card - Merry Crisis",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/62659203-ba2e-4cfd-92ef-ea6d9e1b0d80.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9b44e6d9-1e81-46e8-86b3-c8f1b2dd0c68",
+   "name": "December Drops",
+   "status": "ACTIVE",
+   "startAt": "2026-12-27T00:00:00Z",
+   "endAt": "2026-12-27T23:59:59.999Z",
+   "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/014c31ab-9106-4bde-8231-403e348c3aac.png",
+   "detailsURL": "https://www.quinfall.com/twitch-drops",
+   "linkURL": "https://www.quinfall.com/twitch-drops",
+   "owner": "Vawraek Technology",
+   "game": {
+    "id": "2128139746",
+    "name": "The Quinfall",
+    "slug": "the-quinfall",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-the-quinfall"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Twitch Reward Chest",
+     "minutes": 150,
+     "startAt": "2026-12-27T00:00:00Z",
+     "endAt": "2026-12-27T23:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Reward Chest",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
+      }
+     ]
+    },
+    {
+     "name": "Twitch Reward Chest",
+     "minutes": 300,
+     "startAt": "2026-12-27T00:00:00Z",
+     "endAt": "2026-12-27T23:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Reward Chest",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
       }
      ]
     }
