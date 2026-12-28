@@ -1,990 +1,11 @@
 {
- "updatedAt": "2026-12-27T21:23:22Z",
+ "updatedAt": "2026-12-28T01:37:30Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
   "newGames": "twitchnotifier-dz7n7k-nouveaux-jeux"
  },
  "campaigns": [
-  {
-   "id": "966d2755-3088-4370-9299-6e594d68b94a",
-   "name": "MD Drops Set 4",
-   "status": "ACTIVE",
-   "startAt": "2026-12-21T00:00:00Z",
-   "endAt": "2026-12-27T21:59:59.999Z",
-   "description": "Watch the official Mobile Dungeon stream on Twitch to obtain unique Drops.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/e26dca61-5198-427b-934f-60061753cdbc.png",
-   "detailsURL": "https://playa-games.helpshift.com/hc/faq/463-twitch-drops/",
-   "linkURL": "https://mobiledungeon.com/",
-   "owner": "Playa-Games",
-   "game": {
-    "id": "383199964",
-    "name": "Mobile Dungeon",
-    "slug": "mobile-dungeon",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/383199964_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-mobile-dungeon"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "5x Dungeon Key",
-     "minutes": 30,
-     "startAt": "2026-12-21T00:00:00Z",
-     "endAt": "2026-12-27T21:59:59.999Z",
-     "rewards": [
-      {
-       "name": "5x Dungeon Key",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b3ed194d-ac09-41c7-b313-eb5b6fb71e25.png"
-      }
-     ]
-    },
-    {
-     "name": "2x Arena Ticket",
-     "minutes": 60,
-     "startAt": "2026-12-21T00:00:00Z",
-     "endAt": "2026-12-27T21:59:59.999Z",
-     "rewards": [
-      {
-       "name": "2x Arena Ticket",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/19f8ff54-e7f3-4006-bb6f-fc5c69901945.png"
-      }
-     ]
-    },
-    {
-     "name": "50x Crystal",
-     "minutes": 90,
-     "startAt": "2026-12-21T00:00:00Z",
-     "endAt": "2026-12-27T21:59:59.999Z",
-     "rewards": [
-      {
-       "name": "50x Crystal",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/35b9a50c-c8d0-4244-ab91-90c610c115e5.png"
-      }
-     ]
-    },
-    {
-     "name": "48x Thirst for Adventure",
-     "minutes": 120,
-     "startAt": "2026-12-21T00:00:00Z",
-     "endAt": "2026-12-27T21:59:59.999Z",
-     "rewards": [
-      {
-       "name": "48x Thirst for Adventure",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/aec5e347-0289-41c6-bd7c-46cb98e9d232.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d6cec0f8-0a41-4278-b1ba-04adffef9fd7",
-   "name": "S&F Drops 2/3",
-   "status": "ACTIVE",
-   "startAt": "2026-12-23T15:00:00Z",
-   "endAt": "2026-12-27T22:58:59.999Z",
-   "description": "Watch the official Shakes & Fidget stream on Twitch to obtain unique Drops.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/1e33142e-6ff2-4c6b-bb24-d2c4e58d65d1.png",
-   "detailsURL": "https://playa-games.helpshift.com/hc/faq/255-twitch-drops/",
-   "linkURL": "https://sfgame.net/",
-   "owner": "Playa-Games",
-   "game": {
-    "id": "510389",
-    "name": "Shakes and Fidget",
-    "slug": "shakes-and-fidget",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/510389_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-shakes-and-fidget"
-   },
-   "channels": [
-    "haloxmd",
-    "lootenant",
-    "zsombey",
-    "maexel",
-    "coachingsf",
-    "knightisko",
-    "szonettisf",
-    "n3utr4lsf",
-    "karolinger",
-    "domcaofficial",
-    "niisa",
-    "tunyghost",
-    "sfgameofficial",
-    "dorzer",
-    "nayfal",
-    "bylebajlo",
-    "gilmacek",
-    "miss_hellbunny",
-    "waves",
-    "spielestyler",
-    "chaze",
-    "egoleipzig",
-    "drarteck",
-    "ricares",
-    "banditsf",
-    "sadeg_sf_official",
-    "geerzson",
-    "mozonetv",
-    "salz_live",
-    "chris2000_sf",
-    "gorgoss"
-   ],
-   "channelCount": 31,
-   "drops": [
-    {
-     "name": "Gilded Drop",
-     "minutes": 15,
-     "startAt": "2026-12-23T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Gilded Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/47c0dba2-cba2-4e95-9275-7a90e5001e7b.png"
-      }
-     ]
-    },
-    {
-     "name": "Winged Drop",
-     "minutes": 30,
-     "startAt": "2026-12-23T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Winged Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/7cb69da8-da4a-4c7f-88e3-96f8baf73835.png"
-      }
-     ]
-    },
-    {
-     "name": "Metal Drop",
-     "minutes": 45,
-     "startAt": "2026-12-23T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Metal Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c49543aa-42f0-41fe-b0f4-0ab083fb9fb7.png"
-      }
-     ]
-    },
-    {
-     "name": "Smith Drop",
-     "minutes": 60,
-     "startAt": "2026-12-23T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Smith Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/52713587-b18e-4fb5-98e7-98d18ac8a90c.png"
-      }
-     ]
-    },
-    {
-     "name": "Construction Drop",
-     "minutes": 90,
-     "startAt": "2026-12-23T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Construction Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/1ade6cce-9bc6-439e-b10a-96e316ae7ab7.png"
-      }
-     ]
-    },
-    {
-     "name": "Fruit Basket",
-     "minutes": 120,
-     "startAt": "2026-12-23T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Fruit Basket",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/532077d5-4762-4658-958d-3ce63cdda7ca.png"
-      }
-     ]
-    },
-    {
-     "name": "Random Twitch Epic",
-     "minutes": 150,
-     "startAt": "2026-12-23T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Random Twitch Epic",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/47491620-58c2-42a6-a39c-3b997717cca9.png"
-      }
-     ]
-    },
-    {
-     "name": "Drifting Drop",
-     "minutes": 180,
-     "startAt": "2026-12-23T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Drifting Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e9eceac2-d5fd-4967-b4c2-8dcd1e4d5a22.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "3a13d1c9-86a1-47a8-997e-fe30c5f8ed33",
-   "name": "S&F Drops 3/3",
-   "status": "ACTIVE",
-   "startAt": "2026-12-25T15:00:00Z",
-   "endAt": "2026-12-27T22:58:59.999Z",
-   "description": "Watch the official Shakes & Fidget stream on Twitch to obtain unique Drops.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/07737df1-fcc5-4009-a5f1-76670e1f606d.png",
-   "detailsURL": "https://playa-games.helpshift.com/hc/faq/255-twitch-drops/",
-   "linkURL": "https://sfgame.net/",
-   "owner": "Playa-Games",
-   "game": {
-    "id": "510389",
-    "name": "Shakes and Fidget",
-    "slug": "shakes-and-fidget",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/510389_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-shakes-and-fidget"
-   },
-   "channels": [
-    "haloxmd",
-    "lootenant",
-    "zsombey",
-    "maexel",
-    "coachingsf",
-    "knightisko",
-    "szonettisf",
-    "n3utr4lsf",
-    "karolinger",
-    "domcaofficial",
-    "niisa",
-    "tunyghost",
-    "sfgameofficial",
-    "dorzer",
-    "nayfal",
-    "bylebajlo",
-    "gilmacek",
-    "miss_hellbunny",
-    "waves",
-    "spielestyler",
-    "chaze",
-    "egoleipzig",
-    "drarteck",
-    "ricares",
-    "banditsf",
-    "sadeg_sf_official",
-    "geerzson",
-    "mozonetv",
-    "salz_live",
-    "chris2000_sf",
-    "gorgoss"
-   ],
-   "channelCount": 31,
-   "drops": [
-    {
-     "name": "Gilded Drop",
-     "minutes": 15,
-     "startAt": "2026-12-25T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Gilded Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/47c0dba2-cba2-4e95-9275-7a90e5001e7b.png"
-      }
-     ]
-    },
-    {
-     "name": "Clover Drop",
-     "minutes": 30,
-     "startAt": "2026-12-25T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Clover Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8200b7e8-c409-4d9a-a034-d160045b71e5.png"
-      }
-     ]
-    },
-    {
-     "name": "Allrounder Drop",
-     "minutes": 60,
-     "startAt": "2026-12-25T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Allrounder Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0a700720-5536-4e26-9e88-e7acd65fa50d.png"
-      }
-     ]
-    },
-    {
-     "name": "Achievement Drop",
-     "minutes": 90,
-     "startAt": "2026-12-25T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Achievement Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/7571baa9-06be-4a7c-953c-ddb43ffda1d8.png"
-      }
-     ]
-    },
-    {
-     "name": "Big Fruit Basket",
-     "minutes": 120,
-     "startAt": "2026-12-25T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Big Fruit Basket",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/191aa866-5c14-4d7a-b471-c43e6b1c9a08.png"
-      }
-     ]
-    },
-    {
-     "name": "Twitch Frame",
-     "minutes": 150,
-     "startAt": "2026-12-25T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Frame",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9f3efab6-2144-4d1b-b3e0-a405e6493942.png"
-      }
-     ]
-    },
-    {
-     "name": "Constitution Drop",
-     "minutes": 180,
-     "startAt": "2026-12-25T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Constitution Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/2b3d5644-13b9-4ae0-8837-29edd3d6d147.png"
-      }
-     ]
-    },
-    {
-     "name": "Gem Drop",
-     "minutes": 210,
-     "startAt": "2026-12-25T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Gem Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/de32e173-c21a-465c-af66-b39c3d1a9e29.png"
-      }
-     ]
-    },
-    {
-     "name": "Flurry Drop",
-     "minutes": 240,
-     "startAt": "2026-12-25T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Flurry Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f028aa04-7d78-4f1f-b648-2333659c37f8.png"
-      }
-     ]
-    },
-    {
-     "name": "Legendary Revival Drop",
-     "minutes": 300,
-     "startAt": "2026-12-25T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Legendary Revival Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e8bc8f67-1c74-4887-9954-0a636f2b8471.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "0c8c3f04-981d-40f9-86c5-0052397e27c2",
-   "name": "S&F Drops 1/3",
-   "status": "ACTIVE",
-   "startAt": "2026-12-21T15:00:00Z",
-   "endAt": "2026-12-27T22:58:59.999Z",
-   "description": "Watch the official Shakes & Fidget stream on Twitch to obtain unique Drops.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/a868effd-c2d9-4ff4-8115-b7169630ac7b.png",
-   "detailsURL": "https://playa-games.helpshift.com/hc/faq/255-twitch-drops/",
-   "linkURL": "https://sfgame.net/",
-   "owner": "Playa-Games",
-   "game": {
-    "id": "510389",
-    "name": "Shakes and Fidget",
-    "slug": "shakes-and-fidget",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/510389_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-shakes-and-fidget"
-   },
-   "channels": [
-    "haloxmd",
-    "lootenant",
-    "zsombey",
-    "maexel",
-    "coachingsf",
-    "knightisko",
-    "szonettisf",
-    "n3utr4lsf",
-    "karolinger",
-    "domcaofficial",
-    "niisa",
-    "tunyghost",
-    "sfgameofficial",
-    "dorzer",
-    "nayfal",
-    "bylebajlo",
-    "gilmacek",
-    "miss_hellbunny",
-    "waves",
-    "spielestyler",
-    "chaze",
-    "egoleipzig",
-    "drarteck",
-    "ricares",
-    "banditsf",
-    "sadeg_sf_official",
-    "geerzson",
-    "mozonetv",
-    "salz_live",
-    "chris2000_sf",
-    "gorgoss"
-   ],
-   "channelCount": 31,
-   "drops": [
-    {
-     "name": "Gilded Drop",
-     "minutes": 15,
-     "startAt": "2026-12-21T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Gilded Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/47c0dba2-cba2-4e95-9275-7a90e5001e7b.png"
-      }
-     ]
-    },
-    {
-     "name": "Potion Drop",
-     "minutes": 30,
-     "startAt": "2026-12-21T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Potion Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/4444d112-e29a-4a7c-ab72-d74e22bec75b.png"
-      }
-     ]
-    },
-    {
-     "name": "Soul Taker Drop",
-     "minutes": 45,
-     "startAt": "2026-12-21T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Soul Taker Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e79e0a45-6818-487b-8f82-5b07e9984c61.png"
-      }
-     ]
-    },
-    {
-     "name": "Fortification Drop",
-     "minutes": 60,
-     "startAt": "2026-12-21T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Fortification Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/49697d01-d7a2-404e-b45a-a05dec0932a2.png"
-      }
-     ]
-    },
-    {
-     "name": "Smith Drop",
-     "minutes": 90,
-     "startAt": "2026-12-21T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Smith Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/52713587-b18e-4fb5-98e7-98d18ac8a90c.png"
-      }
-     ]
-    },
-    {
-     "name": "Time Jump Drop",
-     "minutes": 120,
-     "startAt": "2026-12-21T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Time Jump Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/dc368fe3-3599-4a70-872a-d8363f300c32.png"
-      }
-     ]
-    },
-    {
-     "name": "Gem Drop",
-     "minutes": 150,
-     "startAt": "2026-12-21T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Gem Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/de32e173-c21a-465c-af66-b39c3d1a9e29.png"
-      }
-     ]
-    },
-    {
-     "name": "Dancing Drop",
-     "minutes": 180,
-     "startAt": "2026-12-21T15:00:00Z",
-     "endAt": "2026-12-27T22:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Dancing Drop",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b1ea7f9c-92f7-40b5-a610-27f879227a29.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "f92044d2-a54a-4256-b276-0d1c13e4b420",
-   "name": "Season 8 - 2",
-   "status": "ACTIVE",
-   "startAt": "2026-12-18T15:00:00Z",
-   "endAt": "2026-12-27T22:59:59.999Z",
-   "description": "Watch Poco Loco on any participating Twitch channel to earn 50 PocoPoints at 2 hours, 100 at 6 hours, and 200 at 15 hours. Buy one new subscription or gift subscription on a participating channel for a separate 200 PocoPoints bonus. Claim your Drops on Twitch and link your Poco Loco account to receive your points.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/default.png",
-   "detailsURL": "https://pocoloco.app/",
-   "linkURL": "https://pocoloco.app/twitch-drops/connect",
-   "owner": "BrokenChairMedia",
-   "game": {
-    "id": "926558106",
-    "name": "Poco Loco",
-    "slug": "poco-loco",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/926558106_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-poco-loco"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "200 PP Subscription Bonus",
-     "minutes": 0,
-     "startAt": "2026-12-18T15:00:00Z",
-     "endAt": "2026-12-27T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "200 PP Sub Bonus W52",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d4d3b0f9-69b8-4397-bc3e-464442e06562.png"
-      }
-     ]
-    },
-    {
-     "name": "50 PocoPoints",
-     "minutes": 120,
-     "startAt": "2026-12-18T15:00:00Z",
-     "endAt": "2026-12-27T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "50 PocoPoints · W52",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0a98365e-2200-4d72-a1a9-1ae3aa77c0a7.png"
-      }
-     ]
-    },
-    {
-     "name": "100 PocoPoints",
-     "minutes": 360,
-     "startAt": "2026-12-18T15:00:00Z",
-     "endAt": "2026-12-27T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "100 PocoPoints · W52",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e598131c-4aba-4490-a310-d2e03558d178.png"
-      }
-     ]
-    },
-    {
-     "name": "200 PocoPoints",
-     "minutes": 900,
-     "startAt": "2026-12-18T15:00:00Z",
-     "endAt": "2026-12-27T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "200 PocoPoints · W52",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ff26bdd7-a374-40b5-b35f-f280d73cbc5d.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "0b24fa31-1a5b-4df2-9345-4eeb6152e74f",
-   "name": "Weekly Supply Drops #47",
-   "status": "ACTIVE",
-   "startAt": "2026-12-21T00:00:00Z",
-   "endAt": "2026-12-27T23:29:59.999Z",
-   "description": "MW Weekly Supply Drops — watch Modern Warships streams and earn weekly useful bonuses with no long watch-time marathons.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/efeeea0c-79c0-4073-b535-0b4a3d90e7a0.png",
-   "detailsURL": "https://artstorm.com/news/weekly-supply-drops-on-twitch",
-   "linkURL": "https://artstorm.com/cabinet/connect-twitch",
-   "owner": "Artstorm FZE",
-   "game": {
-    "id": "423797288",
-    "name": "Modern Warships",
-    "slug": "modern-warships",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/423797288_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-modern-warships"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "1 Day of Premium",
-     "minutes": 30,
-     "startAt": "2026-12-21T00:00:00Z",
-     "endAt": "2026-12-27T23:29:59.999Z",
-     "rewards": [
-      {
-       "name": "1 Day of Premium",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/075db935-cd69-42db-a87f-d436973f45e3.png"
-      }
-     ]
-    },
-    {
-     "name": "100 UP's",
-     "minutes": 60,
-     "startAt": "2026-12-21T00:00:00Z",
-     "endAt": "2026-12-27T23:29:59.999Z",
-     "rewards": [
-      {
-       "name": "100 UP's",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8c6bf298-85b3-4521-8994-3d59e637d713.png"
-      }
-     ]
-    },
-    {
-     "name": "Tactical Consumables Set",
-     "minutes": 90,
-     "startAt": "2026-12-21T00:00:00Z",
-     "endAt": "2026-12-27T23:29:59.999Z",
-     "rewards": [
-      {
-       "name": "Tactical Consumables Set",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/203e1a32-c0fc-4a46-bbb9-0ca0a0e5e046.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2408bac4-b783-41b3-bf73-51667089e31b",
-   "name": "OSRS Nostalgia Campaign",
-   "status": "ACTIVE",
-   "startAt": "2026-12-01T00:00:00Z",
-   "endAt": "2026-12-27T23:59:59.999Z",
-   "description": "This badge was awarded to people who viewed any eligible channel in the Old School RuneScape category in December 2026 for one hour.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/1704b837-f1a7-4a81-9cec-69ac3ee144bd.png",
-   "detailsURL": "https://www.twitch.tv/drops/campaigns",
-   "linkURL": "https://www.twitch.tv",
-   "owner": "Twitch Gaming",
-   "game": {
-    "id": "459931",
-    "name": "Old School RuneScape",
-    "slug": "old-school-runescape",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/459931_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-old-school-runescape"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "RuneScape Santa Hat",
-     "minutes": 60,
-     "startAt": "2026-12-01T00:00:00Z",
-     "endAt": "2026-12-27T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "RuneScape Santa Hat",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e489073e-c75f-467b-8805-49c180b5e79a.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "58ebfa9d-fdb2-4f69-8843-a325bad3da03",
-   "name": "Cozy Winter Drops",
-   "status": "ACTIVE",
-   "startAt": "2026-12-25T00:00:00Z",
-   "endAt": "2026-12-27T23:59:59.999Z",
-   "description": "Bundle up, Operators! Cozy Winter Drops are here. Tune in to Delta Force streams with Drops enabled on Twitch to earn in-game rewards. Link your Twitch and Delta Force accounts to get started!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/0f73c481-283d-455b-9b5d-b2769999ca13.png",
-   "detailsURL": "https://www.playdeltaforce.com/act/twitchdrops/index.html",
-   "linkURL": "https://www.playdeltaforce.com/act/twitchdrops/index.html",
-   "owner": "Level Infinite",
-   "game": {
-    "id": "1282866981",
-    "name": "Delta Force",
-    "slug": "delta-force-hawk-ops",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1282866981_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-delta-force-hawk-ops"
-   },
-   "channels": [
-    "terasite",
-    "nekomitumia",
-    "ko0416",
-    "rcckmaybe",
-    "topzzs",
-    "smittystone",
-    "voet",
-    "majorpar",
-    "feneliaqtx",
-    "kaanguns",
-    "opi_pie_sunpaul",
-    "rush_runner",
-    "rolloneup",
-    "ricksaysthat",
-    "chucky_jv",
-    "stormen",
-    "gratin_siu",
-    "fenya",
-    "mikami_kon",
-    "hao226226",
-    "mikimaruuu",
-    "itzmaxiq",
-    "riuc_tv",
-    "haitang_0921",
-    "karma",
-    "chichine_",
-    "yaya6315341",
-    "pppanio",
-    "aomiyamonaka",
-    "aznslickslaya",
-    "roqueeearg",
-    "michaelwhitberry",
-    "prelbori",
-    "celestiayukihime",
-    "pestily",
-    "lennyletto",
-    "lelemochila",
-    "yamouo",
-    "tsdork",
-    "silowa",
-    "ariaarmoryyt",
-    "captainarmine",
-    "metalgunner94",
-    "gabrielmcs",
-    "cunami",
-    "sakuro_moonlit",
-    "lyon3k",
-    "miyuu1001",
-    "guirlyyy",
-    "rushgreedzz",
-    "ehot1k",
-    "aqerits",
-    "deltaforcegameofficial",
-    "richestman168",
-    "delta_fix",
-    "albralelie",
-    "kenki521",
-    "dahmien7",
-    "oshezii",
-    "imow",
-    "matamoscapuq",
-    "samui_gamer",
-    "narithekitsu",
-    "taisontv",
-    "ktvsky",
-    "garenadeltaforce",
-    "mallow_n21",
-    "cneytas",
-    "emreabiofficial",
-    "ssaab",
-    "yakuposeidon",
-    "chowh1",
-    "mrwormydf",
-    "willerz",
-    "alvaena",
-    "punishercj",
-    "ponsukech",
-    "shinichirooo",
-    "trey24k",
-    "onezeratv",
-    "000lin11",
-    "mikadoera",
-    "precision",
-    "chodumal07",
-    "crazyfacetw",
-    "sitranova",
-    "littlebigwhale",
-    "greevie",
-    "kusanohito",
-    "dedarmy1",
-    "cheng_1210",
-    "zakuna_",
-    "killin9hit",
-    "oribia999",
-    "rqsdevine",
-    "xhazmathuman",
-    "taishi0822ttv",
-    "chita_cakano",
-    "th1nk_",
-    "shukznorris"
-   ],
-   "channelCount": 814,
-   "drops": [
-    {
-     "name": "Armament Voucher",
-     "minutes": 15,
-     "startAt": "2026-12-25T00:00:00Z",
-     "endAt": "2026-12-27T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Armament Voucher",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/5b2f76bd-ddbf-48e3-9829-9ac42471326a.png"
-      }
-     ]
-    },
-    {
-     "name": "Spray Paint - Jingle Time",
-     "minutes": 30,
-     "startAt": "2026-12-25T00:00:00Z",
-     "endAt": "2026-12-27T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Spray Paint - Jingle Time",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/31ae2506-7a72-4c9a-9c1f-b0f35ba14636.png"
-      }
-     ]
-    },
-    {
-     "name": "Standard Gear Ticket",
-     "minutes": 45,
-     "startAt": "2026-12-25T00:00:00Z",
-     "endAt": "2026-12-27T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Standard Gear Ticket",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/74fcae9d-2d70-4f47-90e9-4b76d269d618.png"
-      }
-     ]
-    },
-    {
-     "name": "Space Keycard Copy Pack",
-     "minutes": 60,
-     "startAt": "2026-12-25T00:00:00Z",
-     "endAt": "2026-12-27T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Space Keycard Copy Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b09d4120-b296-4034-82a9-6360d09a17dc.png"
-      }
-     ]
-    },
-    {
-     "name": "C Card - Merry Crisis",
-     "minutes": 90,
-     "startAt": "2026-12-25T00:00:00Z",
-     "endAt": "2026-12-27T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "C Card - Merry Crisis",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/62659203-ba2e-4cfd-92ef-ea6d9e1b0d80.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "9b44e6d9-1e81-46e8-86b3-c8f1b2dd0c68",
-   "name": "December Drops",
-   "status": "ACTIVE",
-   "startAt": "2026-12-27T00:00:00Z",
-   "endAt": "2026-12-27T23:59:59.999Z",
-   "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/014c31ab-9106-4bde-8231-403e348c3aac.png",
-   "detailsURL": "https://www.quinfall.com/twitch-drops",
-   "linkURL": "https://www.quinfall.com/twitch-drops",
-   "owner": "Vawraek Technology",
-   "game": {
-    "id": "2128139746",
-    "name": "The Quinfall",
-    "slug": "the-quinfall",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-the-quinfall"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Twitch Reward Chest",
-     "minutes": 150,
-     "startAt": "2026-12-27T00:00:00Z",
-     "endAt": "2026-12-27T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Reward Chest",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
-      }
-     ]
-    },
-    {
-     "name": "Twitch Reward Chest",
-     "minutes": 300,
-     "startAt": "2026-12-27T00:00:00Z",
-     "endAt": "2026-12-27T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Reward Chest",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "5fbe34e3-528b-4c95-b090-0359e39b9205",
-   "name": "December Drops ",
-   "status": "ACTIVE",
-   "startAt": "2026-12-27T21:00:00Z",
-   "endAt": "2026-12-28T00:29:59.999Z",
-   "description": "Coryphaeus Winter Drops",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/ee13d711-6d3b-469e-be0b-19147609d799.png",
-   "detailsURL": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
-   "linkURL": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
-   "owner": "Coryphaeus Corp",
-   "game": {
-    "id": "707002701",
-    "name": "Coryphaeus Championships",
-    "slug": "coryphaeus-championships",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/707002701_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-coryphaeus-championships"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "c",
-     "minutes": 90,
-     "startAt": "2026-12-27T21:00:00Z",
-     "endAt": "2026-12-28T00:29:59.999Z",
-     "rewards": [
-      {
-       "name": "💰 500 C-Coins ",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/08aec75b-fc8a-4460-8929-1a9f49a0ad0c.png"
-      }
-     ]
-    }
-   ]
-  },
   {
    "id": "c5f27d44-e638-4c92-a872-798f91f151a2",
    "name": "Quinnetic Charity 2026",
@@ -3473,6 +2494,41 @@
       {
        "name": "Twitch mask",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/501dde93-32cd-4d67-9cd6-de2c15ca8d07.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de9627c3-61a1-459d-831a-3e025e8ef611",
+   "name": "December Drops",
+   "status": "ACTIVE",
+   "startAt": "2026-12-28T00:00:00Z",
+   "endAt": "2026-12-28T23:59:59.999Z",
+   "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/6d2cb638-ae5a-4136-8c59-8c0bafa392ea.png",
+   "detailsURL": "https://www.quinfall.com/twitch-drops",
+   "linkURL": "https://www.quinfall.com/twitch-drops",
+   "owner": "Vawraek Technology",
+   "game": {
+    "id": "2128139746",
+    "name": "The Quinfall",
+    "slug": "the-quinfall",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-the-quinfall"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Twitch Reward Chest",
+     "minutes": 180,
+     "startAt": "2026-12-28T00:00:00Z",
+     "endAt": "2026-12-28T23:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Reward Chest",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
       }
      ]
     }
@@ -9319,6 +8375,77 @@
    ]
   },
   {
+   "id": "d3dd1c07-99b3-4c27-82cc-f5fa4c4387b0",
+   "name": "MD Drops Set 1",
+   "status": "ACTIVE",
+   "startAt": "2026-12-28T00:00:00Z",
+   "endAt": "2027-01-03T21:59:59.999Z",
+   "description": "Watch the official Mobile Dungeon stream on Twitch to obtain unique Drops.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/3459841d-3f56-4243-a455-536026208063.png",
+   "detailsURL": "https://playa-games.helpshift.com/hc/faq/463-twitch-drops/",
+   "linkURL": "https://mobiledungeon.com/",
+   "owner": "Playa-Games",
+   "game": {
+    "id": "383199964",
+    "name": "Mobile Dungeon",
+    "slug": "mobile-dungeon",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/383199964_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-mobile-dungeon"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "32x Thirst for Adventure",
+     "minutes": 30,
+     "startAt": "2026-12-28T00:00:00Z",
+     "endAt": "2027-01-03T21:59:59.999Z",
+     "rewards": [
+      {
+       "name": "32x Thirst for Adventure",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/47731b49-fcad-4dce-a35f-b37a820a044a.png"
+      }
+     ]
+    },
+    {
+     "name": "2x Dungeon Key",
+     "minutes": 60,
+     "startAt": "2026-12-28T00:00:00Z",
+     "endAt": "2027-01-03T21:59:59.999Z",
+     "rewards": [
+      {
+       "name": "2x Dungeon Key",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/edf6f836-7d33-48d1-83df-bcd8fd5c4065.png"
+      }
+     ]
+    },
+    {
+     "name": "3x Arena Ticket",
+     "minutes": 90,
+     "startAt": "2026-12-28T00:00:00Z",
+     "endAt": "2027-01-03T21:59:59.999Z",
+     "rewards": [
+      {
+       "name": "3x Arena Ticket",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b7db2783-b4e1-470d-a382-40ada9907856.png"
+      }
+     ]
+    },
+    {
+     "name": "100x Crystal",
+     "minutes": 120,
+     "startAt": "2026-12-28T00:00:00Z",
+     "endAt": "2027-01-03T21:59:59.999Z",
+     "rewards": [
+      {
+       "name": "100x Crystal",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/940dd260-22a4-49c2-8e59-6253aa9daedd.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "ab30ed64-169f-4ffd-8fc1-7bbb4075e362",
    "name": "Brawl Comm. Celebration",
    "status": "ACTIVE",
@@ -9497,6 +8624,77 @@
       {
        "name": "Supervillain Title",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/d53e440e-5e8c-4a2c-b7fd-108dd0ad2068.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2da0b6a-4ece-4ef2-9d76-db80ffdf507a",
+   "name": "Season 8 - 3",
+   "status": "ACTIVE",
+   "startAt": "2026-12-27T23:00:00Z",
+   "endAt": "2027-01-03T22:59:59.999Z",
+   "description": "Watch Poco Loco on any participating Twitch channel to earn 50 PocoPoints at 2 hours, 100 at 6 hours, and 200 at 15 hours. Buy one new subscription or gift subscription on a participating channel for a separate 200 PocoPoints bonus. Claim your Drops on Twitch and link your Poco Loco account to receive your points.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/default.png",
+   "detailsURL": "https://pocoloco.app/",
+   "linkURL": "https://pocoloco.app/twitch-drops/connect",
+   "owner": "BrokenChairMedia",
+   "game": {
+    "id": "926558106",
+    "name": "Poco Loco",
+    "slug": "poco-loco",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/926558106_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-poco-loco"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "200 PP Subscription Bonus",
+     "minutes": 0,
+     "startAt": "2026-12-27T23:00:00Z",
+     "endAt": "2027-01-03T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "200 PP Sub Bonus W53",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ccccfb64-96bc-4202-a577-68176e334a6a.png"
+      }
+     ]
+    },
+    {
+     "name": "50 PocoPoints",
+     "minutes": 120,
+     "startAt": "2026-12-27T23:00:00Z",
+     "endAt": "2027-01-03T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "50 PocoPoints · W53",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/19168c7c-52ba-4643-ad64-584f0ff4bd08.png"
+      }
+     ]
+    },
+    {
+     "name": "100 PocoPoints",
+     "minutes": 360,
+     "startAt": "2026-12-27T23:00:00Z",
+     "endAt": "2027-01-03T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "100 PocoPoints · W53",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/732dd597-d82f-4517-aeb4-07cb30f83391.png"
+      }
+     ]
+    },
+    {
+     "name": "200 PocoPoints",
+     "minutes": 900,
+     "startAt": "2026-12-27T23:00:00Z",
+     "endAt": "2027-01-03T22:59:59.999Z",
+     "rewards": [
+      {
+       "name": "200 PocoPoints · W53",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/7c8c5d2b-a5a7-43f2-9db7-5c726b140505.png"
       }
      ]
     }
@@ -13451,6 +12649,43 @@
       {
        "name": "240min drop 27Jan",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/716304e6-87ab-41f8-9fb1-659bb3a83578.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8fc68941-8e12-492b-b056-c4392e83dbae",
+   "name": "Psyd0ll en Somnaworld",
+   "status": "ACTIVE",
+   "startAt": "2026-12-27T23:03:40Z",
+   "endAt": "2027-01-25T23:02:59.999Z",
+   "description": "Juega como Psyd0ll en Somnaworld.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/d0ac5a6b-e35d-4678-ab7e-dd82db3c1cc4.png",
+   "detailsURL": "https://playsomnaworld.com/drops",
+   "linkURL": "https://playsomnaworld.com/drops",
+   "owner": "Lamed² Studios",
+   "game": {
+    "id": "937501118",
+    "name": "Somnaworld",
+    "slug": "somnaworld",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/937501118_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-somnaworld"
+   },
+   "channels": [
+    "psyd0ll"
+   ],
+   "channelCount": 1,
+   "drops": [
+    {
+     "name": "Psyd0ll",
+     "minutes": 120,
+     "startAt": "2026-12-27T23:03:40Z",
+     "endAt": "2027-01-25T23:02:59.999Z",
+     "rewards": [
+      {
+       "name": "Psyd0ll",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/39889b04-1ea0-42b6-bbcc-355830642154.png"
       }
      ]
     }
