@@ -1,524 +1,11 @@
 {
- "updatedAt": "2026-12-28T20:44:34Z",
+ "updatedAt": "2026-12-29T03:36:34Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
   "newGames": "twitchnotifier-dz7n7k-nouveaux-jeux"
  },
  "campaigns": [
-  {
-   "id": "b2b4e938-c74d-40db-be9b-e5bcb87bd57c",
-   "name": "MSF | Dec Week 4",
-   "status": "ACTIVE",
-   "startAt": "2026-12-21T21:00:00Z",
-   "endAt": "2026-12-28T20:59:59.999Z",
-   "description": "Cheer on your favorite creators as they join the fight against The Serpent and earn some sweet in-game rewards for watching!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/e0da87bd-2da9-4d3a-b95d-19cb0f0c3d8c.png",
-   "detailsURL": "https://marvelstrikeforce.com/twitch",
-   "linkURL": "https://marvelstrikeforce.com/twitch",
-   "owner": "Scopely",
-   "game": {
-    "id": "504651",
-    "name": "MARVEL Strike Force",
-    "slug": "marvel-strike-force",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/504651_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-marvel-strike-force"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "1",
-     "minutes": 60,
-     "startAt": "2026-12-21T21:00:00Z",
-     "endAt": "2026-12-28T20:59:59.999Z",
-     "rewards": [
-      {
-       "name": "1M Gold",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/cddf9bc7-2d79-4a9a-ab71-c05847a7503e.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "1c72ded2-009a-4ca2-b196-43aea42b0b2e",
-   "name": "West Hunt 1.7 Update",
-   "status": "ACTIVE",
-   "startAt": "2026-12-05T18:00:00Z",
-   "endAt": "2026-12-28T21:59:59.999Z",
-   "description": "Twitch Drops are live for West Hunt 1.7! µ\nWatch your favorite streamers and claim exclusive in-game rewards.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/53c9c211-1919-41c9-a77f-25cf7ef6dd13.png",
-   "detailsURL": "https://newgen-studio.com",
-   "linkURL": "https://newgen-studio.com",
-   "owner": "NewGen",
-   "game": {
-    "id": "603089883",
-    "name": "West Hunt",
-    "slug": "west-hunt",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/603089883_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-west-hunt"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Emotes Drop",
-     "minutes": 15,
-     "startAt": "2026-12-05T18:00:00Z",
-     "endAt": "2026-12-28T21:59:59.999Z",
-     "rewards": [
-      {
-       "name": "SWING EMOTE",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/37ef50bb-ef56-4a2f-a2b1-3f6a61490615.jpeg"
-      },
-      {
-       "name": "SHUFFLING EMOTE",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/13bd37e2-690b-43b5-8ec7-edff5bbe3cb3.jpeg"
-      }
-     ]
-    },
-    {
-     "name": "Skins Drop",
-     "minutes": 45,
-     "startAt": "2026-12-05T18:00:00Z",
-     "endAt": "2026-12-28T21:59:59.999Z",
-     "rewards": [
-      {
-       "name": "SOLDIER SKIN",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/4eacc0d0-0eac-43fd-b81e-5e687d850f4c.jpeg"
-      },
-      {
-       "name": "ITALIAN DEA",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/5913420b-4f2b-440d-b847-ca6d092d05d5.jpeg"
-      }
-     ]
-    },
-    {
-     "name": "Twitcher Drop",
-     "minutes": 60,
-     "startAt": "2026-12-05T18:00:00Z",
-     "endAt": "2026-12-28T21:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Onii-chan",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/41c24e7e-c37f-4269-8db4-9af1723a8b18.jpeg"
-      },
-      {
-       "name": "Twitcher Skin",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ea0cac03-6f92-403f-8410-802bddab3cc1.png"
-      },
-      {
-       "name": "THE TWITCHER !",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/07729df0-c153-42e1-8f88-f051bf08a8c0.jpeg"
-      }
-     ]
-    },
-    {
-     "name": "Winter Skins",
-     "minutes": 90,
-     "startAt": "2026-12-05T18:00:00Z",
-     "endAt": "2026-12-28T21:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Santa Skin",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/87a6163f-de86-4d47-8125-79a1a3b56231.jpeg"
-      },
-      {
-       "name": "Gingerbread Woman ",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/bdcd2f9c-73ea-4573-a142-150029bfca21.jpeg"
-      },
-      {
-       "name": "Christmas",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/7a46eafc-c14d-43cc-90ef-e97e59985ccd.jpeg"
-      }
-     ]
-    },
-    {
-     "name": "Zombie Within skin",
-     "minutes": 120,
-     "startAt": "2026-12-05T18:00:00Z",
-     "endAt": "2026-12-28T21:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Diplodocus ",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f639536b-e70a-4cba-ac2a-20f24c67f862.jpeg"
-      },
-      {
-       "name": "Engineer",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/4e33b92b-9882-4400-bb8f-9cb31fbf4624.png"
-      },
-      {
-       "name": "Hunter",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/04cc70ac-5eb7-4efc-b45e-b65319525f78.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "0ee8b8c8-3c60-4b2c-aa21-3635bd2ca803",
-   "name": "Christmas Drops",
-   "status": "ACTIVE",
-   "startAt": "2026-12-23T08:00:00Z",
-   "endAt": "2026-12-28T22:59:59.999Z",
-   "description": "Celebrate the holiday season and the launch of Conqueror's Blade: Pharaoh — Colossi Eternal with Twitch Drops!  Watch Drop-enabled channels in the Conqueror's Blade category from December 23, 07:00 UTC to December 28, 22:59 UTC. Link your Conqueror's Blade account to Twitch before watching, and claim rewards from your Twitch Drops Inventory after reaching the required watch time.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/0462d221-b3a4-42a0-9211-83ee8afd94ff.jpeg",
-   "detailsURL": "https://www.conquerorsblade.com/en/twitch/myDrops/",
-   "linkURL": "https://www.conquerorsblade.com/en/twitch/twitchLink/",
-   "owner": "Booming Tech",
-   "game": {
-    "id": "498523",
-    "name": "Conqueror's Blade",
-    "slug": "conquerors-blade",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/498523-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-conquerors-blade"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Sleigh",
-     "minutes": 60,
-     "startAt": "2026-12-23T08:00:00Z",
-     "endAt": "2026-12-28T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Sleigh",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/700ea2f5-80be-43c7-803f-d9406c60a247.jpeg"
-      }
-     ]
-    },
-    {
-     "name": "Santa's Loot Sleigh",
-     "minutes": 90,
-     "startAt": "2026-12-23T08:00:00Z",
-     "endAt": "2026-12-28T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Santa's Loot Sleigh",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/11edefd6-3811-4ce0-8edf-808817f462b8.jpeg"
-      }
-     ]
-    },
-    {
-     "name": "Rich Drops",
-     "minutes": 120,
-     "startAt": "2026-12-23T08:00:00Z",
-     "endAt": "2026-12-28T22:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Rich Drops",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/2806758d-f563-4a16-b5a5-37177e945f84.jpeg"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "f80a972e-96af-4116-bd6b-90a61b1026db",
-   "name": "Christmas 2026",
-   "status": "ACTIVE",
-   "startAt": "2026-12-01T00:00:00Z",
-   "endAt": "2026-12-28T23:58:59.999Z",
-   "description": "Watch any Hold Your Horses stream for two hours this December to earn the Santa hat for your horse. Log in at horses.corard.tv/me to link your account and find it in your wardrobe.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/93b0ff79-fc63-483c-ae36-2aff79748fcd.png",
-   "detailsURL": "https://horses.corard.tv/guide/#viewers",
-   "linkURL": "https://horses.corard.tv/me/",
-   "owner": "Hold Your Horses",
-   "game": {
-    "id": "1370799884",
-    "name": "Hold Your Horses",
-    "slug": "hold-your-horses",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1370799884_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-hold-your-horses"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Santa Hat",
-     "minutes": 120,
-     "startAt": "2026-12-01T00:00:00Z",
-     "endAt": "2026-12-28T23:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Santa Hat",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ee9a5711-b025-4c3c-ac21-7404c18ac318.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "93fd5df5-362c-4297-bd57-a13f870d3668",
-   "name": "December 2026",
-   "status": "ACTIVE",
-   "startAt": "2026-12-01T00:00:00Z",
-   "endAt": "2026-12-28T23:59:59.999Z",
-   "description": "Unlock the limited Twitch December item! You'll need to link your Twitch account with Wolvesville for this to work.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/a61c3dd8-d7ee-465f-9329-c986bd4dfcdb.png",
-   "detailsURL": "https://wolvesville.com/",
-   "linkURL": "https://wolvesville.com/",
-   "owner": "Wolvesville",
-   "game": {
-    "id": "615993466",
-    "name": "Wolvesville",
-    "slug": "wolvesville",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/615993466_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-wolvesville"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Twitch mask",
-     "minutes": 60,
-     "startAt": "2026-12-01T00:00:00Z",
-     "endAt": "2026-12-28T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch mask",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/501dde93-32cd-4d67-9cd6-de2c15ca8d07.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "de9627c3-61a1-459d-831a-3e025e8ef611",
-   "name": "December Drops",
-   "status": "ACTIVE",
-   "startAt": "2026-12-28T00:00:00Z",
-   "endAt": "2026-12-28T23:59:59.999Z",
-   "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/6d2cb638-ae5a-4136-8c59-8c0bafa392ea.png",
-   "detailsURL": "https://www.quinfall.com/twitch-drops",
-   "linkURL": "https://www.quinfall.com/twitch-drops",
-   "owner": "Vawraek Technology",
-   "game": {
-    "id": "2128139746",
-    "name": "The Quinfall",
-    "slug": "the-quinfall",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-the-quinfall"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Twitch Reward Chest",
-     "minutes": 180,
-     "startAt": "2026-12-28T00:00:00Z",
-     "endAt": "2026-12-28T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Reward Chest",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "74dfe8ae-7aa1-443d-aac8-a79e73afaa33",
-   "name": "December Drops ",
-   "status": "ACTIVE",
-   "startAt": "2026-12-28T20:00:00Z",
-   "endAt": "2026-12-28T23:59:59.999Z",
-   "description": "Coryphaeus Winter Drops",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/5ec01f7d-d303-4fff-8409-f150683c56b8.png",
-   "detailsURL": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
-   "linkURL": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
-   "owner": "Coryphaeus Corp",
-   "game": {
-    "id": "707002701",
-    "name": "Coryphaeus Championships",
-    "slug": "coryphaeus-championships",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/707002701_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-coryphaeus-championships"
-   },
-   "channels": [
-    "coryphaeuschampionships"
-   ],
-   "channelCount": 1,
-   "drops": [
-    {
-     "name": "c",
-     "minutes": 90,
-     "startAt": "2026-12-28T20:00:00Z",
-     "endAt": "2026-12-28T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "💰 500 C-Coins ",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/08aec75b-fc8a-4460-8929-1a9f49a0ad0c.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "badcb142-f51b-488e-8d65-2afcab4c54c2",
-   "name": "Olde Tyme Winter",
-   "status": "ACTIVE",
-   "startAt": "2026-12-25T00:00:00Z",
-   "endAt": "2026-12-28T23:59:59.999Z",
-   "description": "Celebrate the magic of the holidays with Coin Pusher World's The Olde Tyme Winter Collection! From December 25–28, 2026, watch participating Coin Pusher World Twitch streams with Drops enabled to earn exclusive seasonal rewards. Watch 1 hour for 10,000 Tickets, 3 hours for Olde Tyme Father Christmas, 6 hours for Old Man Winter, 9 hours for Jack Frost, 12 hours for The Snow Queen, and 15 hours for The Spirit of Christmas. Collect all five beautifully crafted coins inspired by timeless winter folklore and Christmas magic. Watch, claim, collect and enjoy the enchantment of the season with Coin Pusher World!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/b4597e4d-c1d8-42ca-94b3-ab76fddebd43.png",
-   "detailsURL": "https://coins.coinpusherworld.co.uk/drops/index.php",
-   "linkURL": "https://coins.coinpusherworld.co.uk/drops/index.php",
-   "owner": "CPWGames",
-   "game": {
-    "id": "530998549",
-    "name": "Coin Pusher World",
-    "slug": "coin-pusher-world",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/530998549_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-coin-pusher-world"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "10K Tickets",
-     "minutes": 60,
-     "startAt": "2026-12-25T00:00:00Z",
-     "endAt": "2026-12-28T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "10K Tickets - 1hr",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a2c1e7f0-21a2-4296-a703-f57c96e10e76.png"
-      }
-     ]
-    },
-    {
-     "name": "tdrop39",
-     "minutes": 180,
-     "startAt": "2026-12-25T00:00:00Z",
-     "endAt": "2026-12-28T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "tdrop39",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/29ba7d7d-1907-44b4-add8-17d9aa07a42c.png"
-      }
-     ]
-    },
-    {
-     "name": "tdrop40",
-     "minutes": 360,
-     "startAt": "2026-12-25T00:00:00Z",
-     "endAt": "2026-12-28T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "tdrop40",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9ffdbf63-63b6-4133-a8d2-5e7284979905.png"
-      }
-     ]
-    },
-    {
-     "name": "tdrop41",
-     "minutes": 540,
-     "startAt": "2026-12-25T00:00:00Z",
-     "endAt": "2026-12-28T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "tdrop41",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/bdce0dd1-af85-45bc-a9c9-06be2223f536.png"
-      }
-     ]
-    },
-    {
-     "name": "tdrop42",
-     "minutes": 720,
-     "startAt": "2026-12-25T00:00:00Z",
-     "endAt": "2026-12-28T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "tdrop42",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/fc0e8e77-13e8-4218-8ab0-9856f3c968a7.png"
-      }
-     ]
-    },
-    {
-     "name": "tdrop43",
-     "minutes": 900,
-     "startAt": "2026-12-25T00:00:00Z",
-     "endAt": "2026-12-28T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "tdrop43",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/2326f6d9-59a3-45f8-b209-bbb40de6025a.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "beff41b4-e8ad-4a6e-b8ff-6c8a682f35a7",
-   "name": "Twitch Drops",
-   "status": "ACTIVE",
-   "startAt": "2026-12-01T03:00:00Z",
-   "endAt": "2026-12-29T02:59:59.999Z",
-   "description": "Watch now to unlock exclusive rewards, including a Twitch Exclusive Emote! Each IGG ID can redeem the drops only once.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/326af7b0-2e56-4a24-b044-8af7bb974fad.jpeg",
-   "detailsURL": "https://event.igg.com/twitch/drops?code=vr_drops",
-   "linkURL": "https://event.igg.com/twitch/drops?code=vr_drops",
-   "owner": "IGG",
-   "game": {
-    "id": "987025231",
-    "name": "Viking Rise",
-    "slug": "viking-rise",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/987025231_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-viking-rise"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "15-Minute Rewards",
-     "minutes": 15,
-     "startAt": "2026-12-01T03:00:00Z",
-     "endAt": "2026-12-29T02:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Speedup (3h) ",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/e9c50ed9-18bf-4e4b-8c4f-5a8cd5063fb4.png"
-      },
-      {
-       "name": "Blessed Soulstone",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/130ded95-02bd-4049-84d1-683696dd3517.png"
-      },
-      {
-       "name": "Oracle Soulstone",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8f0c5178-6cab-431c-b4ff-75be38185aa6.png"
-      }
-     ]
-    },
-    {
-     "name": "30-Minute Rewards",
-     "minutes": 30,
-     "startAt": "2026-12-01T03:00:00Z",
-     "endAt": "2026-12-29T02:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Oracle Soulstone*3",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/f23e77f4-32a6-4052-a29e-5b3debb0c9f0.png"
-      },
-      {
-       "name": "Ivoggers (Twitch Emote)",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/81ee3c4c-6f5f-41ff-969f-fe4526cc2894.png"
-      },
-      {
-       "name": "25 Honing Fruits",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/66d74512-1e12-4468-a8e5-5176a9b088e3.png"
-      },
-      {
-       "name": "Blessed Soulstone",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/130ded95-02bd-4049-84d1-683696dd3517.png"
-      }
-     ]
-    }
-   ]
-  },
   {
    "id": "635b89ff-ace8-43d4-ac0d-dbc305b3c6ab",
    "name": "Permafrost Open Directory",
@@ -2755,16 +2242,14 @@
     "jybrael",
     "jengibrel",
     "krecaconk",
-    "yagodnft",
     "caponecryptonft",
-    "portogatube",
     "mkakaroto",
     "jooreltv",
     "leticiamoia",
     "juanito_reis",
     "viterapara"
    ],
-   "channelCount": 92,
+   "channelCount": 90,
    "drops": [
     {
      "name": "Christmas Gift Box",
@@ -3420,6 +2905,41 @@
       {
        "name": "500 Coins",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0cf5fb89-ee43-4655-8db8-3f80e351a024.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b9ec0328-e603-4838-b550-55d5ee27f330",
+   "name": "December Drops",
+   "status": "ACTIVE",
+   "startAt": "2026-12-29T00:00:00Z",
+   "endAt": "2026-12-29T23:59:59.999Z",
+   "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/0f81d757-6b6b-4dd4-a9c5-68b9ffbcd187.png",
+   "detailsURL": "https://www.quinfall.com/twitch-drops",
+   "linkURL": "https://www.quinfall.com/twitch-drops",
+   "owner": "Vawraek Technology",
+   "game": {
+    "id": "2128139746",
+    "name": "The Quinfall",
+    "slug": "the-quinfall",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-the-quinfall"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Twitch Reward Chest",
+     "minutes": 180,
+     "startAt": "2026-12-29T00:00:00Z",
+     "endAt": "2026-12-29T23:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Reward Chest",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
       }
      ]
     }
@@ -8378,6 +7898,41 @@
       {
        "name": "PT27 Drop Bundle",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b28d880a-6871-431d-b7a4-3d8a18233468.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "23eacaa6-1d33-406d-a8b9-2f7276aed4b9",
+   "name": "MSF | Dec Week 5",
+   "status": "ACTIVE",
+   "startAt": "2026-12-28T21:00:00Z",
+   "endAt": "2027-01-04T20:59:59.999Z",
+   "description": "Cheer on your favorite creators as they join the fight against The Serpent and earn some sweet in-game rewards for watching!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/8e0b1317-a9f2-4c23-8f26-cee87306179c.png",
+   "detailsURL": "https://marvelstrikeforce.com/twitch",
+   "linkURL": "https://marvelstrikeforce.com/twitch",
+   "owner": "Scopely",
+   "game": {
+    "id": "504651",
+    "name": "MARVEL Strike Force",
+    "slug": "marvel-strike-force",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/504651_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-marvel-strike-force"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "1",
+     "minutes": 60,
+     "startAt": "2026-12-28T21:00:00Z",
+     "endAt": "2027-01-04T20:59:59.999Z",
+     "rewards": [
+      {
+       "name": "1M Gold",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/cddf9bc7-2d79-4a9a-ab71-c05847a7503e.png"
       }
      ]
     }
