@@ -1,358 +1,11 @@
 {
- "updatedAt": "2026-12-30T01:17:11Z",
+ "updatedAt": "2026-12-30T08:32:17Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
   "newGames": "twitchnotifier-dz7n7k-nouveaux-jeux"
  },
  "campaigns": [
-  {
-   "id": "5641536f-9fbe-4d11-83c8-856a6e76ff7f",
-   "name": "S8 CLOSED BETA DROPS",
-   "status": "ACTIVE",
-   "startAt": "2026-12-04T02:00:00Z",
-   "endAt": "2026-12-30T01:59:59.999Z",
-   "description": "ABI S8 Closed Beta Test is now live! To celebrate this Beta Test and MoreFun Studios Group’s 16th Anniversary, we’re bringing this exclusive Twitch Drops event featuring the MoreFun 16th Anniversary Jacket. Happy New Year! Thank you for staying with Arena Breakout: Infinite. Please link your Level Infinite Pass account and Twitch Account on the event page (https://www.arenabreakoutinfinite.com/twitchdrops ), and claim your Drops rewards in time.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/0aa5f6f2-0ab7-4310-8073-da38d35af731.png",
-   "detailsURL": "https://www.arenabreakoutinfinite.com/twitchdrops",
-   "linkURL": "https://www.arenabreakoutinfinite.com/twitchdrops",
-   "owner": "Level Infinite",
-   "game": {
-    "id": "401587136",
-    "name": "Arena Breakout: Infinite",
-    "slug": "arena-breakout-infinite",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/401587136_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-arena-breakout-infinite"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "MoreFun 16th Anniversary Jacket",
-     "minutes": 240,
-     "startAt": "2026-12-04T02:00:00Z",
-     "endAt": "2026-12-30T01:59:59.999Z",
-     "rewards": [
-      {
-       "name": "MoreFun 16th Anniv Jacket",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/57ac046c-3c26-4303-8f3e-4bce9913af40.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "e20d9b80-f7fe-48b4-9c82-05fff769888c",
-   "name": "ABI PARTNER SUB DROPS",
-   "status": "ACTIVE",
-   "startAt": "2026-12-04T02:00:00Z",
-   "endAt": "2026-12-30T01:59:59.999Z",
-   "description": "S8 Closed Beta Test is now live! Join our special ABI Partner Sub Drops event during this beta phase. Subscribe to any ABI Partner streamer to unlock the exclusive S7 ABI Partner Sticker. Come show your support for your favorite ABI streamers! Please link your Level Infinite Pass account and Twitch Account on the event page (https://www.arenabreakoutinfinite.com/twitchdrops ), and claim your Drops rewards in time.\n",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/9d4a625d-fe17-461c-8c92-7d632c9f9211.png",
-   "detailsURL": "https://www.arenabreakoutinfinite.com/twitchdrops",
-   "linkURL": "https://www.arenabreakoutinfinite.com/twitchdrops",
-   "owner": "Level Infinite",
-   "game": {
-    "id": "401587136",
-    "name": "Arena Breakout: Infinite",
-    "slug": "arena-breakout-infinite",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/401587136_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-arena-breakout-infinite"
-   },
-   "channels": [
-    "placidinh0",
-    "sergiocrac99",
-    "cpt_weng",
-    "zeegers",
-    "mechtatel_play",
-    "yoman766",
-    "kolbe52",
-    "anytimeshield",
-    "yblydk",
-    "imow",
-    "so1o",
-    "tentr4",
-    "mkingr6",
-    "samoylov___",
-    "immemofps",
-    "ilyther",
-    "sleepy_jp",
-    "calg_live",
-    "ryzme",
-    "shamixx",
-    "killuakomm",
-    "quattroace",
-    "buggy",
-    "actuallyatom",
-    "zoioogamerr",
-    "mamu1ya",
-    "polat_q",
-    "fighterpl",
-    "ni1nja_ttv",
-    "sludge",
-    "giato",
-    "j3llybag3l",
-    "gl40labsrat",
-    "jvuggy",
-    "rxckstar",
-    "kritikal",
-    "bruking",
-    "sayhelloromah",
-    "hellcr0ss",
-    "victor_leopold",
-    "surafps",
-    "dusshnila",
-    "slow",
-    "escgazm",
-    "netokssik",
-    "micavitycatyt",
-    "mayonezer",
-    "gralhaz",
-    "syraxqq",
-    "conejopsycho",
-    "hitboxking",
-    "haidtv",
-    "ankrotv",
-    "trakassinn",
-    "thesealtv",
-    "azzzest",
-    "2fadtv",
-    "bequinhafps",
-    "omnistic",
-    "muhadjan_atakuet",
-    "magavifps",
-    "ralisco",
-    "coscriptfps",
-    "onyxomg_",
-    "juxto",
-    "solibanh",
-    "elomarz",
-    "kombunikomu",
-    "andruwzi",
-    "martx_tv",
-    "deanpogaming",
-    "rave3en",
-    "ded_ivan_ded",
-    "chuckpira",
-    "r1ngo69",
-    "arven93",
-    "bakedjake",
-    "a_bububu",
-    "tedd2__",
-    "nate",
-    "foxyckk",
-    "chureba1",
-    "aminem_ghost",
-    "oxonomy",
-    "matchababe00",
-    "aib0l1t"
-   ],
-   "channelCount": 86,
-   "drops": [
-    {
-     "name": "S7 ABI PARTNER STICKERS",
-     "minutes": 0,
-     "startAt": "2026-12-04T02:00:00Z",
-     "endAt": "2026-12-30T01:59:59.999Z",
-     "rewards": [
-      {
-       "name": "S7 ABI PARTNER STICKERS",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8cb118ae-86d5-4485-97ee-905cdbe6ea4c.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d9f94888-c548-4677-bb5c-7a037359cfa8",
-   "name": "JS2 weekly 12.28",
-   "status": "ACTIVE",
-   "startAt": "2026-12-28T04:00:00Z",
-   "endAt": "2026-12-30T03:59:59.999Z",
-   "description": "Watch livestreams to claim your drops!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/6d2e2e9c-6711-4b5c-b589-a698cc8c2664.png",
-   "detailsURL": "https://www.narakathegame.com/news/official/20250723/32172_1249209.html",
-   "linkURL": "https://www.narakathegame.com/news/guide/20230710/35647_1097721.html",
-   "owner": "NetEase",
-   "game": {
-    "id": "515474",
-    "name": "NARAKA: BLADEPOINT",
-    "slug": "naraka-bladepoint",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/515474_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-naraka-bladepoint"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Special Random Gift",
-     "minutes": 60,
-     "startAt": "2026-12-28T04:00:00Z",
-     "endAt": "2026-12-30T03:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Special Random Gift",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/5e195fb4-18a8-4700-8d30-fd628324dca6.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "443f7461-30e6-417f-b88f-2681ebcfb632",
-   "name": "In The Huddle",
-   "status": "ACTIVE",
-   "startAt": "2026-12-30T01:00:00Z",
-   "endAt": "2026-12-30T03:59:59.999Z",
-   "description": "Tune into In The Huddle to earn Twitch Drops to level up your Ultimate Team.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/default.png",
-   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
-   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
-   "owner": "Electronic Arts",
-   "game": {
-    "id": "670138298",
-    "name": "Madden NFL 27",
-    "slug": "madden-nfl-27",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-madden-nfl-27"
-   },
-   "channels": [
-    "huddlegg"
-   ],
-   "channelCount": 1,
-   "drops": [
-    {
-     "name": "Twitch Pack",
-     "minutes": 30,
-     "startAt": "2026-12-30T01:00:00Z",
-     "endAt": "2026-12-30T03:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/default.png"
-      }
-     ]
-    },
-    {
-     "name": "Twitch Pack",
-     "minutes": 60,
-     "startAt": "2026-12-30T01:00:00Z",
-     "endAt": "2026-12-30T03:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/default.png"
-      }
-     ]
-    },
-    {
-     "name": "Twitch Pack",
-     "minutes": 90,
-     "startAt": "2026-12-30T01:00:00Z",
-     "endAt": "2026-12-30T03:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/default.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "4eea4191-84db-4b63-a8cd-024fd5067111",
-   "name": "Madden 27 ZC 12/29",
-   "status": "ACTIVE",
-   "startAt": "2026-12-29T05:00:00Z",
-   "endAt": "2026-12-30T04:59:59.999Z",
-   "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/31b64e29-449f-4c1d-89f9-383900e54682.png",
-   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
-   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
-   "owner": "Electronic Arts",
-   "game": {
-    "id": "670138298",
-    "name": "Madden NFL 27",
-    "slug": "madden-nfl-27",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-madden-nfl-27"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Madden Twitch Pack",
-     "minutes": 15,
-     "startAt": "2026-12-29T05:00:00Z",
-     "endAt": "2026-12-30T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Madden Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/402eae56-8045-4498-a3a7-c7d66b364cd9.png"
-      }
-     ]
-    },
-    {
-     "name": "Madden Twitch Pack",
-     "minutes": 30,
-     "startAt": "2026-12-29T05:00:00Z",
-     "endAt": "2026-12-30T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Madden Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0f9913a2-d295-461f-b3a2-47968eb8838c.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "f201c809-85e6-4268-9351-c3ecc70bf144",
-   "name": "Tfue Icon Series",
-   "status": "ACTIVE",
-   "startAt": "2026-12-19T17:00:00Z",
-   "endAt": "2026-12-30T04:59:59.999Z",
-   "description": "Watch Tfue's stream for 30 minutes to claim the Caught By Tfue Spray, for 45 minutes to claim the Winkfue Emoticon! ",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/6f39fb55-608d-49d1-bacd-c5a917fdca8b.jpeg",
-   "detailsURL": "https://www.fortnite.com/twitch-drops",
-   "linkURL": "https://www.fortnite.com/twitch-drops",
-   "owner": "Epic Games",
-   "game": {
-    "id": "33214",
-    "name": "Fortnite",
-    "slug": "fortnite",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/33214-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-fortnite"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Caught By Tfue Spray",
-     "minutes": 30,
-     "startAt": "2026-12-19T17:00:00Z",
-     "endAt": "2026-12-30T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Caught By Tfue Spray",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/47f3654e-0e14-4428-8d95-95eb92b2c82c.jpeg"
-      }
-     ]
-    },
-    {
-     "name": "Winkfue Emoticon",
-     "minutes": 45,
-     "startAt": "2026-12-19T17:00:00Z",
-     "endAt": "2026-12-30T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Winkfue Emoticon",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a1706464-2119-4913-a449-86e4fa670119.jpeg"
-      }
-     ]
-    }
-   ]
-  },
   {
    "id": "534141d8-285b-429b-a18d-9ef8a52c5a69",
    "name": "Dragonfire 18 - #2/7",
@@ -2308,6 +1961,53 @@
       {
        "name": "Twitch Reward Chest",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "97594a59-a3df-45c0-be54-73f9c098ee8c",
+   "name": "Madden 27 ZC 12/30",
+   "status": "ACTIVE",
+   "startAt": "2026-12-30T05:00:00Z",
+   "endAt": "2026-12-31T04:59:59.999Z",
+   "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/6fa14108-be5c-4b7a-9613-b9f8a217d9ff.png",
+   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
+   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
+   "owner": "Electronic Arts",
+   "game": {
+    "id": "670138298",
+    "name": "Madden NFL 27",
+    "slug": "madden-nfl-27",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-madden-nfl-27"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Madden Twitch Pack",
+     "minutes": 15,
+     "startAt": "2026-12-30T05:00:00Z",
+     "endAt": "2026-12-31T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Madden Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/fccc9d63-1d1e-4bb1-a772-69325dd157f9.png"
+      }
+     ]
+    },
+    {
+     "name": "Madden Twitch Pack",
+     "minutes": 30,
+     "startAt": "2026-12-30T05:00:00Z",
+     "endAt": "2026-12-31T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Madden Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/424e479f-ad02-476b-a512-29215c1fdc01.png"
       }
      ]
     }
@@ -5703,6 +5403,41 @@
       {
        "name": "Festive Light Hat",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/0b3d581a-e6a1-4180-83cb-912850d7ead5.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "99af92d5-f187-45ae-9518-f1a5f8127a62",
+   "name": "JS3 Weekly 12.30",
+   "status": "ACTIVE",
+   "startAt": "2026-12-30T04:00:00Z",
+   "endAt": "2027-01-04T03:59:59.999Z",
+   "description": "Watch livestreams to claim your drops!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/275d2095-b9dc-4f54-9288-7f9e193697db.png",
+   "detailsURL": "https://www.narakathegame.com/news/official/20250723/32172_1249209.html",
+   "linkURL": "https://www.narakathegame.com/news/guide/20230710/35647_1097721.html",
+   "owner": "NetEase",
+   "game": {
+    "id": "515474",
+    "name": "NARAKA: BLADEPOINT",
+    "slug": "naraka-bladepoint",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/515474_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-naraka-bladepoint"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Special Random Gift",
+     "minutes": 60,
+     "startAt": "2026-12-30T04:00:00Z",
+     "endAt": "2027-01-04T03:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Special Random Gift",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a991e445-a7da-47db-8120-a5fe773cc4e3.png"
       }
      ]
     }
