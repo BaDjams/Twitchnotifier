@@ -1,306 +1,11 @@
 {
- "updatedAt": "2026-12-31T02:59:41Z",
+ "updatedAt": "2026-12-31T10:35:46Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
   "newGames": "twitchnotifier-dz7n7k-nouveaux-jeux"
  },
  "campaigns": [
-  {
-   "id": "97594a59-a3df-45c0-be54-73f9c098ee8c",
-   "name": "Madden 27 ZC 12/30",
-   "status": "ACTIVE",
-   "startAt": "2026-12-30T05:00:00Z",
-   "endAt": "2026-12-31T04:59:59.999Z",
-   "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/6fa14108-be5c-4b7a-9613-b9f8a217d9ff.png",
-   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
-   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
-   "owner": "Electronic Arts",
-   "game": {
-    "id": "670138298",
-    "name": "Madden NFL 27",
-    "slug": "madden-nfl-27",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-madden-nfl-27"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Madden Twitch Pack",
-     "minutes": 15,
-     "startAt": "2026-12-30T05:00:00Z",
-     "endAt": "2026-12-31T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Madden Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/fccc9d63-1d1e-4bb1-a772-69325dd157f9.png"
-      }
-     ]
-    },
-    {
-     "name": "Madden Twitch Pack",
-     "minutes": 30,
-     "startAt": "2026-12-30T05:00:00Z",
-     "endAt": "2026-12-31T04:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Madden Twitch Pack",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/424e479f-ad02-476b-a512-29215c1fdc01.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "8b2b4162-b57c-4f53-a3d4-6797dc0a378a",
-   "name": "D&D Mimic Badge",
-   "status": "ACTIVE",
-   "startAt": "2026-12-09T20:00:00Z",
-   "endAt": "2026-12-31T07:58:59.999Z",
-   "description": "Subscribe or gift a sub to a Dungeons & Dragons creator during the launch of D&D Dungeon Masters: Heroes of Baldur’s Gate to earn the D&D Mimic chat badge!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/0562852f-85a4-42f0-9d4a-5442cbba97a7.png",
-   "detailsURL": "https://help.twitch.tv/s/article/twitch-chat-badges-guide ",
-   "linkURL": "https://www.twitch.tv/",
-   "owner": "Twitch Gaming",
-   "game": {
-    "id": "509577",
-    "name": "Dungeons & Dragons",
-    "slug": "dungeons-and-dragons",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/509577-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-dungeons-and-dragons"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "D&D Mimic Badge",
-     "minutes": 0,
-     "startAt": "2026-12-09T20:00:00Z",
-     "endAt": "2026-12-31T07:58:59.999Z",
-     "rewards": [
-      {
-       "name": "D&D Mimic Badge",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/b3df6c88-71b7-4172-992a-89c58b56c108.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "1433590a-3ea2-480c-95ed-92e0e5ac6c96",
-   "name": "D&D Red Dragon Badge",
-   "status": "ACTIVE",
-   "startAt": "2026-12-09T20:00:00Z",
-   "endAt": "2026-12-31T07:58:59.999Z",
-   "description": "Watch 30 minutes of Dungeon Masters on /dnd in the Dungeons & Dragons category to unlock the D&D Red Dragon chat badge!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/7bd8f7d4-bf2a-42c6-b9dc-c921204a3881.png",
-   "detailsURL": "https://help.twitch.tv/s/article/twitch-chat-badges-guide ",
-   "linkURL": "https://www.twitch.tv/",
-   "owner": "Twitch Gaming",
-   "game": {
-    "id": "509577",
-    "name": "Dungeons & Dragons",
-    "slug": "dungeons-and-dragons",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/509577-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-dungeons-and-dragons"
-   },
-   "channels": [
-    "dnd"
-   ],
-   "channelCount": 1,
-   "drops": [
-    {
-     "name": "D&D Red Dragon Badge",
-     "minutes": 30,
-     "startAt": "2026-12-09T20:00:00Z",
-     "endAt": "2026-12-31T07:58:59.999Z",
-     "rewards": [
-      {
-       "name": "D&D Red Dragon Badge",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/339b001c-4e5b-41cf-a37a-9c1fdb97410c.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "a428e28a-db1d-44ec-832e-768e98c54bf2",
-   "name": "Chijiko Badge",
-   "status": "ACTIVE",
-   "startAt": "2026-12-17T05:00:00Z",
-   "endAt": "2026-12-31T07:58:59.999Z",
-   "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Nioh 3 category during the 10th anniversary of the Nioh franchise!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/fe001341-9f28-4a11-9f3f-f4c61122353f.png",
-   "detailsURL": "https://help.twitch.tv/s/article/twitch-chat-badges-guide",
-   "linkURL": "https://www.twitch.tv/",
-   "owner": "Twitch Gaming",
-   "game": {
-    "id": "639699690",
-    "name": "Nioh 3",
-    "slug": "nioh-3",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/639699690_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-nioh-3"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Chijiko Badge",
-     "minutes": 0,
-     "startAt": "2026-12-17T05:00:00Z",
-     "endAt": "2026-12-31T07:58:59.999Z",
-     "rewards": [
-      {
-       "name": "Chijiko",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/7148a6e5-ac48-49ea-ae84-4c967759f870.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "614327a0-43eb-4af0-ae41-4c28bdd9ab81",
-   "name": "ACE COMBAT 8 Tasha",
-   "status": "ACTIVE",
-   "startAt": "2026-12-03T08:00:00Z",
-   "endAt": "2026-12-31T07:59:59.999Z",
-   "description": "This badge was earned by subscribing or gifting a sub to an ACE COMBAT streamer.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/ade10f18-8121-4c06-b7a2-15c5e687d995.png",
-   "detailsURL": "https://help.twitch.tv/s/article/twitch-chat-badges-guide",
-   "linkURL": "https://www.twitch.tv/",
-   "owner": "Twitch Gaming",
-   "game": {
-    "id": "404069058",
-    "name": "ACE COMBAT 8: WINGS OF THEVE",
-    "slug": "ace-combat-8-wings-of-theve",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/404069058_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-ace-combat-8-wings-of-theve"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "ACE COMBAT 8 Tasha",
-     "minutes": 0,
-     "startAt": "2026-12-03T08:00:00Z",
-     "endAt": "2026-12-31T07:59:59.999Z",
-     "rewards": [
-      {
-       "name": "ACE COMBAT 8 Tasha",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/2471a155-6f42-4d30-941c-3dc86fc243d5.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "920b094e-1c72-4bca-b318-fd372da93ce3",
-   "name": "Dragonfire 18 - #3/7",
-   "status": "ACTIVE",
-   "startAt": "2026-12-30T10:00:00Z",
-   "endAt": "2026-12-31T09:29:59.999Z",
-   "description": "Earn exclusive rewards by watching Albion Online livestreams!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/21c27906-abe5-44eb-a138-dd3c6c50b5c9.png",
-   "detailsURL": "https://forum.albiononline.com/index.php/Thread/214756-New-Twitch-Drops-Launching-Monday-July-28-2025/",
-   "linkURL": "https://albiononline.com/twitch",
-   "owner": "Sandbox Interactive",
-   "game": {
-    "id": "417528",
-    "name": "Albion Online",
-    "slug": "albion-online",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/417528_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-albion-online"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Dragonfire Chest",
-     "minutes": 180,
-     "startAt": "2026-12-30T10:00:00Z",
-     "endAt": "2026-12-31T09:29:59.999Z",
-     "rewards": [
-      {
-       "name": "Dragonfire Chest",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/528cc0ce-24c3-436f-8377-c0bf317bb9bf.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "97a4540b-e1f1-441a-8bcc-303fc75eb86c",
-   "name": "Launch Drops: Pre-Season",
-   "status": "ACTIVE",
-   "startAt": "2026-12-03T10:00:00Z",
-   "endAt": "2026-12-31T09:59:59.999Z",
-   "description": "This event runs as a series of consecutive Drops campaigns under the same name. Watch progress resets when each new campaign begins, but each reward can only be received once per account across all campaigns. Drops rewards that have already been received will not be granted again in-game, even if claimed again.",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/c9b7ff13-fbe5-43de-aa7c-dd35fbcdb70a.png",
-   "detailsURL": "https://freestylefootball2.com",
-   "linkURL": "https://freestylefootball2.com",
-   "owner": "JOYCITY",
-   "game": {
-    "id": "1433501237",
-    "name": "Freestyle Football 2",
-    "slug": "freestyle-football-2",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1433501237_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-freestyle-football-2"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "300 Reyal",
-     "minutes": 30,
-     "startAt": "2026-12-03T10:00:00Z",
-     "endAt": "2026-12-31T09:59:59.999Z",
-     "rewards": [
-      {
-       "name": "300 Reyal",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/90146193-d550-4f01-9315-53f76ff02147.png"
-      }
-     ]
-    },
-    {
-     "name": "SoccerBall1",
-     "minutes": 60,
-     "startAt": "2026-12-03T10:00:00Z",
-     "endAt": "2026-12-31T09:59:59.999Z",
-     "rewards": [
-      {
-       "name": "SoccerBall1",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/816681ca-6916-4aab-b3d0-44485f36c054.png"
-      }
-     ]
-    },
-    {
-     "name": "600 Reyal",
-     "minutes": 120,
-     "startAt": "2026-12-03T10:00:00Z",
-     "endAt": "2026-12-31T09:59:59.999Z",
-     "rewards": [
-      {
-       "name": "600 Reyal",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8b305a05-f9f2-4651-af17-15743064837c.png"
-      }
-     ]
-    },
-    {
-     "name": "100 Prism",
-     "minutes": 180,
-     "startAt": "2026-12-03T10:00:00Z",
-     "endAt": "2026-12-31T09:59:59.999Z",
-     "rewards": [
-      {
-       "name": "100 Prism",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6b58f93b-3364-4d54-bf29-17742fe1569d.png"
-      }
-     ]
-    }
-   ]
-  },
   {
    "id": "d27c5646-8a5a-4fa6-a49a-24ba490b449d",
    "name": "Agent Awakening (Dec. 30)",
@@ -549,6 +254,43 @@
       {
        "name": "PT27 Silver Pack",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ff039d2e-c867-4180-9949-41a1e7eb64ff.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0606f984-3fb4-4c4d-b72a-466716333ac1",
+   "name": "December Drops ",
+   "status": "ACTIVE",
+   "startAt": "2026-12-31T10:29:03Z",
+   "endAt": "2026-12-31T13:59:59.999Z",
+   "description": "Coryphaeus Winter Drops",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/9133390e-538c-48f1-9f75-99dd72d9769d.png",
+   "detailsURL": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
+   "linkURL": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
+   "owner": "Coryphaeus Corp",
+   "game": {
+    "id": "707002701",
+    "name": "Coryphaeus Championships",
+    "slug": "coryphaeus-championships",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/707002701_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-coryphaeus-championships"
+   },
+   "channels": [
+    "coryphaeuschampionships"
+   ],
+   "channelCount": 1,
+   "drops": [
+    {
+     "name": "c",
+     "minutes": 90,
+     "startAt": "2026-12-31T10:29:03Z",
+     "endAt": "2026-12-31T13:59:59.999Z",
+     "rewards": [
+      {
+       "name": "💰 500 C-Coins ",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/08aec75b-fc8a-4460-8929-1a9f49a0ad0c.png"
       }
      ]
     }
@@ -2208,6 +1950,53 @@
    ]
   },
   {
+   "id": "5a93d33c-6e68-4b1e-866b-ac55d306e63e",
+   "name": "Madden 27 ZC 12/31",
+   "status": "ACTIVE",
+   "startAt": "2026-12-31T05:00:00Z",
+   "endAt": "2027-01-01T04:59:59.999Z",
+   "description": "Celebrate Zero Chill by watching your favorite creators play Madden NFL 27 Daily and earn drops to power up your ultimate team! ",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/0839718a-d181-4b18-9764-7ef425bae26d.png",
+   "detailsURL": "https://help.twitch.tv/s/article/mission-based-drops?language=en_US",
+   "linkURL": "https://signin.ea.com/p/thirdparty/login?client_id=twitch_client&platformId=twitch",
+   "owner": "Electronic Arts",
+   "game": {
+    "id": "670138298",
+    "name": "Madden NFL 27",
+    "slug": "madden-nfl-27",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/670138298_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-madden-nfl-27"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Madden Twitch Pack",
+     "minutes": 15,
+     "startAt": "2026-12-31T05:00:00Z",
+     "endAt": "2027-01-01T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Madden Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/2e5250ac-d7ea-40be-bd46-d714e987ab3f.png"
+      }
+     ]
+    },
+    {
+     "name": "Madden Twitch Pack",
+     "minutes": 30,
+     "startAt": "2026-12-31T05:00:00Z",
+     "endAt": "2027-01-01T04:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Madden Twitch Pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/716bf54b-fa41-4a4b-8ed9-3f5af9fff2d5.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "9e1e4816-11a4-41c5-bc30-5f83005947f2",
    "name": "Marvel Rivals Frogjolnir",
    "status": "ACTIVE",
@@ -2450,6 +2239,41 @@
       {
        "name": "RGB Dress",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/27d7a9b6-a1d9-49b7-a53c-e63ad2867acf.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "141eaaa0-643f-427d-955c-4d57abe537e8",
+   "name": "Dragonfire 18 - #4/7",
+   "status": "ACTIVE",
+   "startAt": "2026-12-31T10:00:00Z",
+   "endAt": "2027-01-01T09:29:59.999Z",
+   "description": "Earn exclusive rewards by watching Albion Online livestreams!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/2bc9177d-1a16-4531-94e1-0fc99ff777fc.png",
+   "detailsURL": "https://forum.albiononline.com/index.php/Thread/214756-New-Twitch-Drops-Launching-Monday-July-28-2025/",
+   "linkURL": "https://albiononline.com/twitch",
+   "owner": "Sandbox Interactive",
+   "game": {
+    "id": "417528",
+    "name": "Albion Online",
+    "slug": "albion-online",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/417528_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-albion-online"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Dragonfire Chest",
+     "minutes": 180,
+     "startAt": "2026-12-31T10:00:00Z",
+     "endAt": "2027-01-01T09:29:59.999Z",
+     "rewards": [
+      {
+       "name": "Dragonfire Chest",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/528cc0ce-24c3-436f-8377-c0bf317bb9bf.png"
       }
      ]
     }
@@ -2800,6 +2624,43 @@
       {
        "name": "Dominix Navy Halcyon SKIN",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6782c313-5345-4890-8e91-f79ccbae4497.jpeg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ec728571-9bd4-4ef1-850b-bdaf26bdc980",
+   "name": "NYE 2027 Party Hat",
+   "status": "ACTIVE",
+   "startAt": "2026-12-31T07:00:00Z",
+   "endAt": "2027-01-01T12:29:59.999Z",
+   "description": "Join us for a special New Years Celebration in VRChat! You'll collect an exclusive accessory for watching!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/9e4f759e-8ee1-4dd3-835a-036b0e23e8c9.png",
+   "detailsURL": "https://x.com/VRChat/status/2131071784569213380",
+   "linkURL": "https://vrchat.com/home/profile#link-twitch",
+   "owner": "VRChat",
+   "game": {
+    "id": "499003",
+    "name": "VRChat",
+    "slug": "vrchat",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/499003_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-vrchat"
+   },
+   "channels": [
+    "vrchat"
+   ],
+   "channelCount": 1,
+   "drops": [
+    {
+     "name": "NYE 2027 Party Hat",
+     "minutes": 30,
+     "startAt": "2026-12-31T07:00:00Z",
+     "endAt": "2027-01-01T12:29:59.999Z",
+     "rewards": [
+      {
+       "name": "NYE 2027 Party Hat",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/fb37e069-c425-4308-8b26-3ac949f405b6.png"
       }
      ]
     }
@@ -7314,6 +7175,89 @@
    ]
   },
   {
+   "id": "7458051b-e64b-46cb-b3f3-ba856c0c6ac9",
+   "name": "Jan #1 ",
+   "status": "ACTIVE",
+   "startAt": "2026-12-31T09:00:00Z",
+   "endAt": "2027-01-06T23:58:59.999Z",
+   "description": "Watch any channel with drops enabled on Twitch in the UFL category and get cool rewards!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/7fd388de-dcf6-472b-9791-7276cf10bbdb.png",
+   "detailsURL": "https://portal.uflgame.com/twitch/drops",
+   "linkURL": "https://portal.uflgame.com/twitch",
+   "owner": "XTEN LIMITED",
+   "game": {
+    "id": "1471416868",
+    "name": "UFL",
+    "slug": "ufl",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1471416868_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-ufl"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "1",
+     "minutes": 60,
+     "startAt": "2026-12-31T09:00:00Z",
+     "endAt": "2027-01-06T23:58:59.999Z",
+     "rewards": [
+      {
+       "name": "Enhanced CP",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/160b680d-d9c4-4294-bfc3-bdb3fc3cb907.png"
+      }
+     ]
+    },
+    {
+     "name": "2",
+     "minutes": 120,
+     "startAt": "2026-12-31T09:00:00Z",
+     "endAt": "2027-01-06T23:58:59.999Z",
+     "rewards": [
+      {
+       "name": "Enhanced LP Pack Lite",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/a28e5f5b-5234-4b5a-85af-d410f22bf673.png"
+      }
+     ]
+    },
+    {
+     "name": "3",
+     "minutes": 180,
+     "startAt": "2026-12-31T09:00:00Z",
+     "endAt": "2027-01-06T23:58:59.999Z",
+     "rewards": [
+      {
+       "name": "GC Mix Pack Lite",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/7263bb59-c997-49a3-a9ba-942d25c55ce8.png"
+      }
+     ]
+    },
+    {
+     "name": "4",
+     "minutes": 240,
+     "startAt": "2026-12-31T09:00:00Z",
+     "endAt": "2027-01-06T23:58:59.999Z",
+     "rewards": [
+      {
+       "name": "Supreme Team Pack Lite",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/65fc33b8-f33a-4f20-add2-57f321e2c80e.png"
+      }
+     ]
+    },
+    {
+     "name": "5",
+     "minutes": 300,
+     "startAt": "2026-12-31T09:00:00Z",
+     "endAt": "2027-01-06T23:58:59.999Z",
+     "rewards": [
+      {
+       "name": "GC Dec w3 pack",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9b4450a6-4fad-40d8-9b3f-2979a0a2c5cd.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "eea83e12-6255-4b41-8aba-87982834200d",
    "name": "Aniimo Season 2",
    "status": "ACTIVE",
@@ -9341,6 +9285,77 @@
       {
        "name": "Spectator's Cloak",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/5b76d484-6c5c-4fb4-b234-8df9ece0be54.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "83201f6c-4432-4acd-b3cb-df76b4b4f1c1",
+   "name": "Launch Drops: Pre-Season",
+   "status": "ACTIVE",
+   "startAt": "2026-12-31T10:00:00Z",
+   "endAt": "2027-01-28T09:59:59.999Z",
+   "description": "This event runs as a series of consecutive Drops campaigns under the same name. Watch progress resets when each new campaign begins, but each reward can only be received once per account across all campaigns. Drops rewards that have already been received will not be granted again in-game, even if claimed again.",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/1c44ca77-e5f1-413f-93c7-666c0a11e33e.png",
+   "detailsURL": "https://freestylefootball2.com",
+   "linkURL": "https://freestylefootball2.com",
+   "owner": "JOYCITY",
+   "game": {
+    "id": "1433501237",
+    "name": "Freestyle Football 2",
+    "slug": "freestyle-football-2",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/1433501237_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-freestyle-football-2"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "300 Reyal",
+     "minutes": 30,
+     "startAt": "2026-12-31T10:00:00Z",
+     "endAt": "2027-01-28T09:59:59.999Z",
+     "rewards": [
+      {
+       "name": "300 Reyal",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/90146193-d550-4f01-9315-53f76ff02147.png"
+      }
+     ]
+    },
+    {
+     "name": "SoccerBall1",
+     "minutes": 60,
+     "startAt": "2026-12-31T10:00:00Z",
+     "endAt": "2027-01-28T09:59:59.999Z",
+     "rewards": [
+      {
+       "name": "SoccerBall1",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/816681ca-6916-4aab-b3d0-44485f36c054.png"
+      }
+     ]
+    },
+    {
+     "name": "600 Reyal",
+     "minutes": 120,
+     "startAt": "2026-12-31T10:00:00Z",
+     "endAt": "2027-01-28T09:59:59.999Z",
+     "rewards": [
+      {
+       "name": "600 Reyal",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8b305a05-f9f2-4651-af17-15743064837c.png"
+      }
+     ]
+    },
+    {
+     "name": "100 Prism",
+     "minutes": 180,
+     "startAt": "2026-12-31T10:00:00Z",
+     "endAt": "2027-01-28T09:59:59.999Z",
+     "rewards": [
+      {
+       "name": "100 Prism",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/6b58f93b-3364-4d54-bf29-17742fe1569d.png"
       }
      ]
     }
