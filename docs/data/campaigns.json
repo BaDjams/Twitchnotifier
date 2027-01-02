@@ -1,119 +1,11 @@
 {
- "updatedAt": "2027-01-01T21:48:12Z",
+ "updatedAt": "2027-01-02T02:37:58Z",
  "ntfy": {
   "server": "https://ntfy.sh",
   "prefix": "twitchnotifier-dz7n7k",
   "newGames": "twitchnotifier-dz7n7k-nouveaux-jeux"
  },
  "campaigns": [
-  {
-   "id": "f8777505-6f48-4e44-9210-50b06596ed75",
-   "name": "2027 Drops ",
-   "status": "ACTIVE",
-   "startAt": "2027-01-01T18:00:00Z",
-   "endAt": "2027-01-01T21:59:59.999Z",
-   "description": "Coryphaeus Winter Drops",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/f8d73467-8b0f-426d-b37f-5f422faa7ec1.png",
-   "detailsURL": "https://sites.google.com/view/playcoryphaeus/twitch-drops-info",
-   "linkURL": "https://id.twitch.tv/oauth2/authorize?response_type=token&client_id=qkxawi9g89zrh5p6kyzzxsysgq7g3h&redirect_uri=https%3A%2F%2Fwww.playcoryphaeus.com/twitch-drops&scope=channel%3Amanage%3Aredemptions+channel%3Aread%3Aredemptions+channel%3Aread%3Asubscriptions+moderator%3Aread%3Achatters+channel%3Aread%3Ahype_train+bits%3Aread",
-   "owner": "Coryphaeus Corp",
-   "game": {
-    "id": "707002701",
-    "name": "Coryphaeus Championships",
-    "slug": "coryphaeus-championships",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/707002701_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-coryphaeus-championships"
-   },
-   "channels": [
-    "coryphaeuschampionships"
-   ],
-   "channelCount": 1,
-   "drops": [
-    {
-     "name": "c",
-     "minutes": 90,
-     "startAt": "2027-01-01T18:00:00Z",
-     "endAt": "2027-01-01T21:59:59.999Z",
-     "rewards": [
-      {
-       "name": "💰 500 C-Coins ",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/08aec75b-fc8a-4460-8929-1a9f49a0ad0c.png"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "5c1b7f9c-6959-4dbf-a4c1-fac2f7b66280",
-   "name": "New Year Drops",
-   "status": "ACTIVE",
-   "startAt": "2027-01-01T00:00:00Z",
-   "endAt": "2027-01-01T23:59:59.999Z",
-   "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
-   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/08958f18-0378-422c-ac18-e839d07691b7.png",
-   "detailsURL": "https://www.quinfall.com/twitch-drops",
-   "linkURL": "https://www.quinfall.com/twitch-drops",
-   "owner": "Vawraek Technology",
-   "game": {
-    "id": "2128139746",
-    "name": "The Quinfall",
-    "slug": "the-quinfall",
-    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
-    "topic": "twitchnotifier-dz7n7k-the-quinfall"
-   },
-   "channels": [],
-   "channelCount": 0,
-   "drops": [
-    {
-     "name": "Twitch Reward Chest",
-     "minutes": 60,
-     "startAt": "2027-01-01T00:00:00Z",
-     "endAt": "2027-01-01T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Reward Chest",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
-      }
-     ]
-    },
-    {
-     "name": "Twitch Reward Chest",
-     "minutes": 120,
-     "startAt": "2027-01-01T00:00:00Z",
-     "endAt": "2027-01-01T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Reward Chest",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
-      }
-     ]
-    },
-    {
-     "name": "Twitch Reward Chest",
-     "minutes": 180,
-     "startAt": "2027-01-01T00:00:00Z",
-     "endAt": "2027-01-01T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Reward Chest",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
-      }
-     ]
-    },
-    {
-     "name": "Twitch Reward Chest",
-     "minutes": 240,
-     "startAt": "2027-01-01T00:00:00Z",
-     "endAt": "2027-01-01T23:59:59.999Z",
-     "rewards": [
-      {
-       "name": "Twitch Reward Chest",
-       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
-      }
-     ]
-    }
-   ]
-  },
   {
    "id": "16fbb083-db7d-4aeb-9477-53eb6ad0982a",
    "name": "Madden 27 ZC 1/1",
@@ -1561,6 +1453,53 @@
       {
        "name": "1x Royal Chest",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/8e087c7f-6ff9-4868-b492-25897bff4858.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9221baf8-b413-4b73-8f2c-82e4223fb3a1",
+   "name": "January Drops",
+   "status": "ACTIVE",
+   "startAt": "2027-01-02T00:00:00Z",
+   "endAt": "2027-01-02T23:59:59.999Z",
+   "description": "Watch Twitch streams under The Quinfall category and earn special in-game rewards!",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/105cdcfa-279d-400a-8d8e-f8267fe66071.png",
+   "detailsURL": "https://www.quinfall.com/twitch-drops",
+   "linkURL": "https://www.quinfall.com/twitch-drops",
+   "owner": "Vawraek Technology",
+   "game": {
+    "id": "2128139746",
+    "name": "The Quinfall",
+    "slug": "the-quinfall",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/2128139746_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-the-quinfall"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "Twitch Reward Chest",
+     "minutes": 120,
+     "startAt": "2027-01-02T00:00:00Z",
+     "endAt": "2027-01-02T23:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Reward Chest",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
+      }
+     ]
+    },
+    {
+     "name": "Twitch Reward Chest",
+     "minutes": 240,
+     "startAt": "2027-01-02T00:00:00Z",
+     "endAt": "2027-01-02T23:59:59.999Z",
+     "rewards": [
+      {
+       "name": "Twitch Reward Chest",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/ba6e111d-8838-4c14-b8a6-3e3a6bd0dad2.png"
       }
      ]
     }
@@ -8488,6 +8427,77 @@
       {
        "name": "Coins Stream",
        "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/837c6d8f-5935-4b9c-9d4b-d057e52d0521.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d8347588-f1cd-4b4b-b4eb-a1021a37863f",
+   "name": "Season 1 Right Meow",
+   "status": "ACTIVE",
+   "startAt": "2027-01-02T01:58:51Z",
+   "endAt": "2027-01-15T23:59:59.999Z",
+   "description": "<3",
+   "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/CAMPAIGN/c786d3af-8845-4ccc-8a51-d76d3cf7c492.png",
+   "detailsURL": "https://cc42.net",
+   "linkURL": "https://cc42.net",
+   "owner": "Meowmind LLC",
+   "game": {
+    "id": "856072301",
+    "name": "Captain's Call",
+    "slug": "captains-call",
+    "boxArt": "https://static-cdn.jtvnw.net/ttv-boxart/856072301_IGDB-120x160.jpg",
+    "topic": "twitchnotifier-dz7n7k-captains-call"
+   },
+   "channels": [],
+   "channelCount": 0,
+   "drops": [
+    {
+     "name": "42 Catnip",
+     "minutes": 0,
+     "startAt": "2027-01-02T01:58:51Z",
+     "endAt": "2027-01-15T23:59:59.999Z",
+     "rewards": [
+      {
+       "name": "42 Catnip",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/2ca12de2-2d99-4486-9b8b-c54b2e856e8b.png"
+      }
+     ]
+    },
+    {
+     "name": "42 Gold",
+     "minutes": 60,
+     "startAt": "2027-01-02T01:58:51Z",
+     "endAt": "2027-01-15T23:59:59.999Z",
+     "rewards": [
+      {
+       "name": "42 Gold",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/c5096ea4-abcf-46ec-8135-a4c978912e10.png"
+      }
+     ]
+    },
+    {
+     "name": "42 Potions",
+     "minutes": 270,
+     "startAt": "2027-01-02T01:58:51Z",
+     "endAt": "2027-01-15T23:59:59.999Z",
+     "rewards": [
+      {
+       "name": "42 Potions",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/9308c2c4-1eb7-4838-bba1-2580c37d0776.png"
+      }
+     ]
+    },
+    {
+     "name": "24 Catnip",
+     "minutes": 900,
+     "startAt": "2027-01-02T01:58:51Z",
+     "endAt": "2027-01-15T23:59:59.999Z",
+     "rewards": [
+      {
+       "name": "24 Catnip",
+       "image": "https://static-cdn.jtvnw.net/twitch-quests-assets/REWARD/191390a0-4bdb-495f-ad69-adb2636e6674.png"
       }
      ]
     }
